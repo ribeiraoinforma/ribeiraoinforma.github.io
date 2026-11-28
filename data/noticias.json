@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-11-28-palmeiras-vence-o-estudiantes-e-e-tetracampeao-da-libertador",
+      "data": "2026-11-28",
+      "editoria": "FUTEBOL-BRASIL",
+      "titulo": "Palmeiras vence o Estudiantes e é tetracampeão da Libertadores",
+      "resumo": "O Palmeiras bateu o Estudiantes por 1 a 0 neste sábado (28), no Estádio Centenário, em Montevidéu, e conquistou a Libertadores pela quarta vez (1999, 2020, 2021 e 2026). O gol foi de Ramón Sosa, aos 6 minutos do segundo tempo, depois de cruzamento de Arthur.",
+      "texto": [
+        "O Palmeiras bateu o Estudiantes por 1 a 0 neste sábado (28), no Estádio Centenário, em Montevidéu, e conquistou a Libertadores pela quarta vez (1999, 2020, 2021 e 2026). O gol foi de Ramón Sosa, aos 6 minutos do segundo tempo, depois de cruzamento de Arthur.",
+        "É o 12º título de Abel Ferreira no comando do Palmeiras. Com a taça, o Brasil chega a 26 conquistas na história da competição."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+      "credito_foto": "Estádio Centenário: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
+    },
+    {
       "id": "2026-11-28-concerto-de-natal-gratis-em-frente-a-catedral-no-centro-de-r",
       "data": "2026-11-28",
       "editoria": "CULTURA",
