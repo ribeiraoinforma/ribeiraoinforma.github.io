@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-11-29-alison-dos-santos-o-piu-da-regiao-de-ribeirao-e-eleito-o-mel",
+      "data": "2026-11-29",
+      "editoria": "ESPORTE",
+      "titulo": "Alison dos Santos, o Piu, da região de Ribeirão, é eleito o melhor atleta do mundo em 2026",
+      "resumo": "Alison dos Santos, o Piu, natural de São Joaquim da Barra, na região de Ribeirão Preto, foi eleito o melhor atleta masculino do mundo em 2026 pela World Athletics. O prêmio foi entregue neste domingo (29), em Mônaco. Na final da votação, ele superou o sueco Armand Duplantis, do salto com vara, e o queniano Sabastian Sawe, da maratona.",
+      "texto": [
+        "Alison dos Santos, o Piu, natural de São Joaquim da Barra, na região de Ribeirão Preto, foi eleito o melhor atleta masculino do mundo em 2026 pela World Athletics. O prêmio foi entregue neste domingo (29), em Mônaco. Na final da votação, ele superou o sueco Armand Duplantis, do salto com vara, e o queniano Sabastian Sawe, da maratona.",
+        "Aos 26 anos, o atleta do Pinheiros terminou a temporada invicto nas 11 provas de 400 metros com barreiras que disputou. Em 2026 ele quebrou o recorde mundial da prova, com 45s80, e venceu a final da Diamond League e o Ultimate Championship."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/atleta-da-regiao-de-ribeirao-preto-alison-dos-santos-vence-premio-de-melhor-do-mundo-em-2026/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-29/fotos/alison-dos-santos-2022.jpg",
+      "credito_foto": "Alison dos Santos no Mundial de 2022: Erik van Leeuwen / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true
+    },
+    {
+      "id": "2026-11-29-inmet-emite-alerta-de-chuva-forte-e-ventania-para-ribeirao-a",
+      "data": "2026-11-29",
+      "editoria": "CIDADE",
+      "titulo": "Inmet emite alerta de chuva forte e ventania para Ribeirão até o fim deste domingo",
+      "resumo": "O Inmet (Instituto Nacional de Meteorologia) colocou Ribeirão Preto em alerta de \"perigo potencial\" para chuva e ventos até as 23h59 deste domingo (29). A previsão é de 20 a 30 milímetros de chuva por hora, com até 50 milímetros no dia, e rajadas de vento de 40 a 60 km/h. Há risco de falta de energia, queda de galhos, alagamentos e raios.",
+      "texto": [
+        "O Inmet (Instituto Nacional de Meteorologia) colocou Ribeirão Preto em alerta de \"perigo potencial\" para chuva e ventos até as 23h59 deste domingo (29). A previsão é de 20 a 30 milímetros de chuva por hora, com até 50 milímetros no dia, e rajadas de vento de 40 a 60 km/h. Há risco de falta de energia, queda de galhos, alagamentos e raios.",
+        "A orientação é não ficar embaixo de árvores, não estacionar perto de torres e placas e evitar aparelhos ligados na tomada durante os raios. Em emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193)."
+      ],
+      "fonte": "ACidade ON, com dados do Inmet",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-publica-aviso-de-perigo-potencial-para-chuva-e-rajadas-de-vento-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ribeir%C3%A3o_Preto_-_2018.jpg",
+      "credito_foto": "Imagem ilustrativa: Ribeirão Preto, Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 4.0",
+      "notificar": true
+    },
+    {
       "id": "2026-11-29-jandaia-vence-o-gremio-avelino-nos-penaltis-e-e-campeao-do-a",
       "data": "2026-11-29",
       "editoria": "ESPORTE",
