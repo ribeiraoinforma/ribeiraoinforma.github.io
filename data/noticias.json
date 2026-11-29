@@ -1,6 +1,28 @@
 {
   "noticias": [
     {
+      "id": "2026-11-29-caravana-de-natal-da-coca-cola-passa-por-ribeirao-neste-domi",
+      "data": "2026-11-29",
+      "editoria": "LAZER",
+      "titulo": "Caravana de Natal da Coca-Cola passa por Ribeirão neste domingo (29), a partir das 18h",
+      "resumo": "Os caminhões iluminados da Caravana de Natal da Coca-Cola, com o Papai Noel, desfilam por Ribeirão Preto neste domingo (29). A saída está marcada para as 18h na avenida Maurilio Biagi, perto do cruzamento com a avenida Leão XIII, e o trajeto passa por bairros como Ribeirânia, Santa Cruz, Alto da Boa Vista e Vila Virgínia. Dá para acompanhar a localização dos caminhões em tempo real pelo site oficial da caravana.",
+      "texto": [
+        "Os caminhões iluminados da Caravana de Natal da Coca-Cola, com o Papai Noel, desfilam por Ribeirão Preto neste domingo (29). A saída está marcada para as 18h na avenida Maurilio Biagi, perto do cruzamento com a avenida Leão XIII, e o trajeto passa por bairros como Ribeirânia, Santa Cruz, Alto da Boa Vista e Vila Virgínia. Dá para acompanhar a localização dos caminhões em tempo real pelo site oficial da caravana.",
+        "A caravana volta à cidade mais duas vezes: em 20 de dezembro, às 19h (avenidas Barão do Bananal e Presidente Castelo Branco, Jardim Palmares, Antônio Marincek, Adelino Simioni e Quintino Facci II), e em 23 de dezembro, às 19h (Ipiranga, avenidas Caramuru, Professor João Fiúsa e Independência, Jardim Canadá, Jardim João Rossi e Nova Aliança). Os trajetos podem mudar sem aviso."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/caravana-da-coca-cola-em-ribeirao-preto-veja-o-horario-e-como-acompanhar-o-trajeto-ao-vivo-hoje/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-29/fotos/luzes-natal-ilustrativa.jpg",
+      "credito_foto": "Imagem ilustrativa: luzes de Natal, Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "evento": {
+        "data": "2026-11-29",
+        "hora": "18:00",
+        "local": "Av. Maurilio Biagi com av. Leão XIII (saída)"
+      }
+    },
+    {
       "id": "2026-11-28-mega-da-virada-2026-apostas-abertas-e-premio-estimado-em-mai",
       "data": "2026-11-28",
       "editoria": "ECONOMIA",
