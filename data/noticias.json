@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-11-29-jandaia-vence-o-gremio-avelino-nos-penaltis-e-e-campeao-do-a",
+      "data": "2026-11-29",
+      "editoria": "ESPORTE",
+      "titulo": "Jandaia vence o Grêmio Avelino nos pênaltis e é campeão do Amador de Ribeirão",
+      "resumo": "O Jandaia é o campeão do Campeonato Amador de Ribeirão Preto de 2026. Na final, disputada na manhã deste domingo (29) no campo do Hawai, na Vila Elisa, zona Norte, o time empatou por 0 a 0 com o Grêmio Avelino no tempo normal e venceu nos pênaltis por 4 a 1.",
+      "texto": [
+        "O Jandaia é o campeão do Campeonato Amador de Ribeirão Preto de 2026. Na final, disputada na manhã deste domingo (29) no campo do Hawai, na Vila Elisa, zona Norte, o time empatou por 0 a 0 com o Grêmio Avelino no tempo normal e venceu nos pênaltis por 4 a 1.",
+        "O goleiro Wendel foi o nome do título: segurou o Grêmio Avelino, que teve as melhores chances no jogo, e ainda defendeu duas cobranças na disputa de pênaltis."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/jandaia-bate-gremio-avelino-nos-penaltis-e-conquista-o-amador-de-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-29/fotos/bola-ilustrativa.jpg",
+      "credito_foto": "Imagem ilustrativa: bola de futebol, U.S. Army Japan / Wikimedia Commons, CC BY 2.0"
+    },
+    {
       "id": "2026-11-29-caravana-de-natal-da-coca-cola-passa-por-ribeirao-neste-domi",
       "data": "2026-11-29",
       "editoria": "LAZER",
@@ -879,8 +895,8 @@
       "fonte": "CBN Ribeirão",
       "link": "https://cbnribeirao.com.br/moura-lacerda-dragons-disputa-titulo-nacional-da-superliga-d2-em-ribeirao-preto/",
       "imagem": "",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/American_Football_EM_2014_-_AUT-DEU_-_068.JPG/1280px-American_Football_EM_2014_-_AUT-DEU_-_068.JPG",
-      "credito_foto": "Imagem ilustrativa: bola de futebol americano, AleXXw / Wikimedia Commons, CC BY-SA 3.0 AT",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Vista_a%C3%A9rea_Ribeir%C3%A3o_Preto_2025.jpg/1280px-Vista_a%C3%A9rea_Ribeir%C3%A3o_Preto_2025.jpg",
+      "credito_foto": "Imagem ilustrativa: vista aérea de Ribeirão Preto, And Ribeirão 1980 / Wikimedia Commons, CC0",
       "evento": {
         "data": "2026-12-05",
         "hora": "16:00",
