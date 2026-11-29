@@ -1,65 +1,65 @@
 {
-  "data": "2026-11-28",
+  "data": "2026-11-29",
   "signos": [
     {
       "nome": "Áries",
       "emoji": "♈",
-      "texto": "Sábado com disposição para sair de casa. Um passeio ao ar livre ou um programa com amigos renova as energias."
+      "texto": "Domingo pede pausa antes da nova semana. Um programa simples com quem você gosta recarrega as energias."
     },
     {
       "nome": "Touro",
       "emoji": "♉",
-      "texto": "Dia bom para curtir o conforto de casa e uma boa refeição. Aproveite o ritmo mais lento."
+      "texto": "Dia ótimo para um almoço caprichado e conversa sem pressa. Aproveite o conforto de casa."
     },
     {
       "nome": "Gêmeos",
       "emoji": "♊",
-      "texto": "A agenda social está cheia. Escolha o programa que mais combina com você e aproveite sem pressa."
+      "texto": "A curiosidade fala alto: um passeio diferente pela cidade ou uma boa leitura rendem boas ideias."
     },
     {
       "nome": "Câncer",
       "emoji": "♋",
-      "texto": "Momento de carinho com a família. Um almoço ou uma ligação para quem está longe faz bem ao coração."
+      "texto": "Clima de família. Uma ligação ou visita a alguém querido deixa o dia mais leve."
     },
     {
       "nome": "Leão",
       "emoji": "♌",
-      "texto": "Seu brilho pede palco: música, dança e festa combinam com o seu sábado."
+      "texto": "Seu brilho chama atenção hoje. Aproveite para animar a turma e propor um programa ao ar livre."
     },
     {
       "nome": "Virgem",
       "emoji": "♍",
-      "texto": "Arrumar a casa ou planejar a semana traz uma sensação boa de ordem. Depois, reserve um tempo só seu."
+      "texto": "Organizar a semana que vem traz tranquilidade. Depois, reserve um tempo só para descansar."
     },
     {
       "nome": "Libra",
       "emoji": "♎",
-      "texto": "Encontros e conversas leves marcam o dia. Boa hora para reaproximar quem anda distante."
+      "texto": "Dia de harmonia nas relações. Um gesto gentil abre portas e aproxima as pessoas."
     },
     {
       "nome": "Escorpião",
       "emoji": "♏",
-      "texto": "A intuição está afiada. Confie no que sente ao escolher companhias e programas para o fim de semana."
+      "texto": "Boa hora para refletir sobre o que você quer para dezembro. Confie na sua intuição."
     },
     {
       "nome": "Sagitário",
       "emoji": "♐",
-      "texto": "Vontade de novidade: um lugar diferente na cidade pode render boas histórias."
+      "texto": "Espírito aventureiro em alta. Um passeio novo ou um plano de viagem animam o domingo."
     },
     {
       "nome": "Capricórnio",
       "emoji": "♑",
-      "texto": "Depois de uma semana puxada, desacelerar também é produtivo. Descanse sem culpa."
+      "texto": "Desacelerar também é produtivo. Curta o dia sem cobranças e volte com força na segunda."
     },
     {
       "nome": "Aquário",
       "emoji": "♒",
-      "texto": "Ideias criativas surgem em grupo. Um bate-papo com amigos pode virar um bom plano."
+      "texto": "Ideias criativas aparecem em conversas com amigos. Anote tudo o que inspirar você."
     },
     {
       "nome": "Peixes",
       "emoji": "♓",
-      "texto": "Dia sensível e inspirado. Música e arte ajudam a recarregar as energias."
+      "texto": "Domingo sensível e acolhedor. Música, filme ou um momento de calma fazem bem ao coração."
     }
   ]
 }
