@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-11-28-botafogo-sp-tem-pre-contrato-com-zagueiro-argentino-campeao",
+      "data": "2026-11-28",
+      "editoria": "ESPORTE",
+      "titulo": "Botafogo-SP tem pré-contrato com zagueiro argentino campeão da Série B",
+      "resumo": "O Botafogo anunciou neste sábado (28) pré-contrato com o argentino Iván Alvariño, de 25 anos, zagueiro que também joga de volante. Formado na base do Boca Juniors, ele passou por Guarani, Amazonas e Remo e foi campeão da Série B de 2026 pelo Novorizontino, onde tem contrato até 31 de dezembro.",
+      "texto": [
+        "O Botafogo anunciou neste sábado (28) pré-contrato com o argentino Iván Alvariño, de 25 anos, zagueiro que também joga de volante. Formado na base do Boca Juniors, ele passou por Guarani, Amazonas e Remo e foi campeão da Série B de 2026 pelo Novorizontino, onde tem contrato até 31 de dezembro.",
+        "É o quarto reforço do Tricolor para 2027, depois dos laterais Reverson e Heron e do meia Gustavo Barreto. A pré-temporada começa em 7 de dezembro, e a estreia no Paulistão está prevista para 10 de janeiro, contra o Primavera, fora de casa."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/argentino-com-passagem-pelo-boca-juniors-e-campeao-da-serie-b-tem-pre-contrato-com-o-botafogo/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Est%C3%A1dio_Santa_Cruz_BFC.JPG/1280px-Est%C3%A1dio_Santa_Cruz_BFC.JPG",
+      "credito_foto": "Estádio Santa Cruz: Anderson Bueno Pereira / Wikimedia Commons, domínio público"
+    },
+    {
       "id": "2026-11-28-palmeiras-vence-o-estudiantes-e-e-tetracampeao-da-libertador",
       "data": "2026-11-28",
       "editoria": "FUTEBOL-BRASIL",
