@@ -1,6 +1,59 @@
 {
   "noticias": [
     {
+      "id": "2026-11-30-meninos-cantores-da-cia-minaz-cantam-nas-janelas-do-pinguim",
+      "data": "2026-11-30",
+      "editoria": "CULTURA",
+      "titulo": "Meninos Cantores da Cia. Minaz cantam nas janelas do Pinguim em 13 de dezembro",
+      "resumo": "O tradicional concerto de Natal \"Meninos Cantores da Cia. Minaz nas Janelas do Pinguim\" será no domingo, 13 de dezembro, às 20h, nas janelas da Chopperia Pinguim, em Ribeirão Preto. A apresentação chega à 29ª edição, com canções natalinas e participação do Papai Noel.",
+      "texto": [
+        "O tradicional concerto de Natal \"Meninos Cantores da Cia. Minaz nas Janelas do Pinguim\" será no domingo, 13 de dezembro, às 20h, nas janelas da Chopperia Pinguim, em Ribeirão Preto. A apresentação chega à 29ª edição, com canções natalinas e participação do Papai Noel.",
+        "Sobem às janelas os corais Minaz Infantil I e II e Juvenil I e II, com instrumentistas e solistas. A Cia. Minaz, fundada em 1990, forma crianças, jovens e adultos no canto coral em Ribeirão e região."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/coral-dos-meninos-cantores-ja-tem-data-para-cantar-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-29/fotos/luzes-natal-ilustrativa.jpg",
+      "credito_foto": "Imagem ilustrativa: luzes de Natal, Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0",
+      "evento": {
+        "data": "2026-12-13",
+        "hora": "20h",
+        "local": "Chopperia Pinguim"
+      }
+    },
+    {
+      "id": "2026-11-30-usp-de-ribeirao-procura-voluntarias-de-60-a-75-anos-para-pro",
+      "data": "2026-11-30",
+      "editoria": "BEM-ESTAR",
+      "titulo": "USP de Ribeirão procura voluntárias de 60 a 75 anos para programa gratuito de exercício e alimentação",
+      "resumo": "A Faculdade de Medicina de Ribeirão Preto (FMRP-USP) está recrutando voluntárias para uma pesquisa que combina exercício físico com educação alimentar e nutricional. O estudo vai avaliar a composição corporal, a capacidade física e indicadores de saúde de mulheres com e sem obesidade.",
+      "texto": [
+        "A Faculdade de Medicina de Ribeirão Preto (FMRP-USP) está recrutando voluntárias para uma pesquisa que combina exercício físico com educação alimentar e nutricional. O estudo vai avaliar a composição corporal, a capacidade física e indicadores de saúde de mulheres com e sem obesidade.",
+        "Podem participar mulheres de 60 a 75 anos que, nos últimos seis meses, não tenham praticado atividade física regular nem feito acompanhamento nutricional ou processo de emagrecimento. É preciso preencher um formulário on-line (o link está na matéria original) e ter disponibilidade para todas as etapas, de janeiro a agosto de 2027."
+      ],
+      "fonte": "ACidade ON / Jornal da USP",
+      "link": "https://www.acidadeon.com/ribeiraopreto/saude/usp-procura-voluntarias-para-participar-de-programa-gratuito-que-une-exercicios-e-alimentacao-saudavel/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/fmrp-predio.jpg",
+      "credito_foto": "FMRP-USP: Renato M.E. Sabbatini / Wikimedia Commons, CC BY-SA 2.5"
+    },
+    {
+      "id": "2026-11-30-movimento-de-policiais-e-ambulancias-no-aeroporto-de-ribeira",
+      "data": "2026-11-30",
+      "editoria": "CIDADE",
+      "titulo": "Movimento de policiais e ambulâncias no aeroporto de Ribeirão era simulado de emergência",
+      "resumo": "A movimentação de policiais armados, viaturas, ambulâncias do Samu e equipes do Corpo de Bombeiros no Aeroporto Estadual Doutor Leite Lopes, nesta segunda-feira (30), foi um treinamento. Era o Exercício Simulado de Emergência Aeroportuária (ESEA) 2026, organizado pela Rede VOA, concessionária que administra o terminal.",
+      "texto": [
+        "A movimentação de policiais armados, viaturas, ambulâncias do Samu e equipes do Corpo de Bombeiros no Aeroporto Estadual Doutor Leite Lopes, nesta segunda-feira (30), foi um treinamento. Era o Exercício Simulado de Emergência Aeroportuária (ESEA) 2026, organizado pela Rede VOA, concessionária que administra o terminal.",
+        "O simulado reproduziu uma situação de crise para testar a comunicação e a atuação conjunta do aeroporto, das forças de segurança e das equipes de socorro, e preparar os profissionais para ocorrências reais. O Aeroporto de Jundiaí, também da Rede VOA, participa do mesmo exercício."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/entenda-a-movimentacao-de-policiais-armados-viaturas-e-equipes-de-resgate-no-aeroporto-de-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/aeroporto-embarque.jpg",
+      "credito_foto": "Aeroporto Leite Lopes: Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-11-30-jon-secada-e-marina-elali-fazem-show-em-ribeirao-no-dia-9-de",
       "data": "2026-11-30",
       "editoria": "CULTURA",
