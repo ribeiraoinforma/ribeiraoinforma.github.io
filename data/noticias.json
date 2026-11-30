@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-11-30-hospital-santa-lydia-abre-10-leitos-exclusivos-para-moradore",
+      "data": "2026-11-30",
+      "editoria": "SAÚDE",
+      "titulo": "Hospital Santa Lydia abre 10 leitos exclusivos para moradores de Ribeirão",
+      "resumo": "O Hospital Santa Lydia inaugurou nesta segunda-feira (30) a Unidade de Cuidados Especiais (UCE), com 10 leitos para pacientes que chegam das UPAs e precisam de monitoramento contínuo. Com isso, os leitos de internação para urgência e emergência na cidade passam de 8 para 18. A unidade funciona 24 horas, e um dos leitos é para isolamento respiratório.",
+      "texto": [
+        "O Hospital Santa Lydia inaugurou nesta segunda-feira (30) a Unidade de Cuidados Especiais (UCE), com 10 leitos para pacientes que chegam das UPAs e precisam de monitoramento contínuo. Com isso, os leitos de internação para urgência e emergência na cidade passam de 8 para 18. A unidade funciona 24 horas, e um dos leitos é para isolamento respiratório.",
+        "Segundo o prefeito Ricardo Silva (PSD), as vagas ficam fora da central de regulação do Estado e atendem só moradores de Ribeirão. De acordo com o secretário da Saúde, Mauricio Godinho, em janeiro de 2027 começam as obras para mais 10 leitos ao lado da UCE, e há previsão de outras ampliações depois."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/saude/hospital-santa-lydia-abre-10-leitos-exclusivos-em-ribeirao/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/santa-lydia.jpg",
+      "credito_foto": "Hospital Santa Lydia: Anderson Bueno Pereira / Wikimedia Commons, domínio público",
+      "destaque": true
+    },
+    {
       "id": "2026-11-30-meninos-cantores-da-cia-minaz-cantam-nas-janelas-do-pinguim",
       "data": "2026-11-30",
       "editoria": "CULTURA",
