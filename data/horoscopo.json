@@ -1,65 +1,65 @@
 {
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "signos": [
     {
       "nome": "Áries",
       "emoji": "♈",
-      "texto": "Domingo pede pausa antes da nova semana. Um programa simples com quem você gosta recarrega as energias."
+      "texto": "Segunda começa com energia: organize as tarefas cedo e o dia rende mais do que você espera."
     },
     {
       "nome": "Touro",
       "emoji": "♉",
-      "texto": "Dia ótimo para um almoço caprichado e conversa sem pressa. Aproveite o conforto de casa."
+      "texto": "Ritmo constante é o seu trunfo hoje. Termine o que começou antes de abrir novas frentes."
     },
     {
       "nome": "Gêmeos",
       "emoji": "♊",
-      "texto": "A curiosidade fala alto: um passeio diferente pela cidade ou uma boa leitura rendem boas ideias."
+      "texto": "Boa conversa abre portas nesta segunda. Vale mandar aquela mensagem que você vinha adiando."
     },
     {
       "nome": "Câncer",
       "emoji": "♋",
-      "texto": "Clima de família. Uma ligação ou visita a alguém querido deixa o dia mais leve."
+      "texto": "Dia de cuidar do seu canto: um ajuste simples na rotina traz mais tranquilidade para a semana."
     },
     {
       "nome": "Leão",
       "emoji": "♌",
-      "texto": "Seu brilho chama atenção hoje. Aproveite para animar a turma e propor um programa ao ar livre."
+      "texto": "Seu brilho chama atenção no trabalho. Aproveite para apresentar ideias com confiança."
     },
     {
       "nome": "Virgem",
       "emoji": "♍",
-      "texto": "Organizar a semana que vem traz tranquilidade. Depois, reserve um tempo só para descansar."
+      "texto": "Planejar a semana com calma faz diferença. Uma lista bem feita vale ouro hoje."
     },
     {
       "nome": "Libra",
       "emoji": "♎",
-      "texto": "Dia de harmonia nas relações. Um gesto gentil abre portas e aproxima as pessoas."
+      "texto": "Equilíbrio é a palavra: reserve um tempo para você entre os compromissos do dia."
     },
     {
       "nome": "Escorpião",
       "emoji": "♏",
-      "texto": "Boa hora para refletir sobre o que você quer para dezembro. Confie na sua intuição."
+      "texto": "Foco total rende bons resultados. Uma conversa sincera resolve uma pendência antiga."
     },
     {
       "nome": "Sagitário",
       "emoji": "♐",
-      "texto": "Espírito aventureiro em alta. Um passeio novo ou um plano de viagem animam o domingo."
+      "texto": "Último dia de novembro com clima de recomeço. Pense nos planos para dezembro."
     },
     {
       "nome": "Capricórnio",
       "emoji": "♑",
-      "texto": "Desacelerar também é produtivo. Curta o dia sem cobranças e volte com força na segunda."
+      "texto": "Disciplina em alta: pequenas metas cumpridas hoje deixam a semana mais leve."
     },
     {
       "nome": "Aquário",
       "emoji": "♒",
-      "texto": "Ideias criativas aparecem em conversas com amigos. Anote tudo o que inspirar você."
+      "texto": "Criatividade à solta. Uma solução diferente para um problema do dia a dia pode surpreender."
     },
     {
       "nome": "Peixes",
       "emoji": "♓",
-      "texto": "Domingo sensível e acolhedor. Música, filme ou um momento de calma fazem bem ao coração."
+      "texto": "Intuição afiada nesta segunda. Escute o que sente antes de decidir algo importante."
     }
   ]
 }
