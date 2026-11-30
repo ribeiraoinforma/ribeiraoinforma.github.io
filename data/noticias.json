@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2026-11-30-semana-de-chuva-forte-em-ribeirao-previsao-de-temporal-nesta",
+      "data": "2026-11-30",
+      "editoria": "TEMPO",
+      "titulo": "Semana de chuva forte em Ribeirão: previsão de temporal nesta segunda e até 200 mm até sexta",
+      "resumo": "Ribeirão Preto tem previsão de pancadas de chuva entre o fim da manhã e a tarde desta segunda-feira (30) e de temporal à noite, segundo a Climatempo. A temperatura varia entre 21°C e 30°C, com acumulado estimado de 22,4 mm no dia.",
+      "texto": [
+        "Ribeirão Preto tem previsão de pancadas de chuva entre o fim da manhã e a tarde desta segunda-feira (30) e de temporal à noite, segundo a Climatempo. A temperatura varia entre 21°C e 30°C, com acumulado estimado de 22,4 mm no dia.",
+        "É o começo do primeiro episódio de ZCAS (Zona de Convergência do Atlântico Sul) da temporada, um corredor de umidade que mantém nuvens carregadas por vários dias. Para o centro e o norte do estado, faixa onde fica Ribeirão, a estimativa é de 150 a 200 mm de chuva entre 29 de novembro e 5 de dezembro. Em emergência: Defesa Civil 199, Bombeiros 193."
+      ],
+      "fonte": "ACidade ON / Climatempo",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-tem-previsao-de-temporal-e-semana-com-ate-200-mm-de-chuva-veja-como-fica-o-tempo/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/aerea.jpg",
+      "credito_foto": "Imagem ilustrativa: vista aérea de Ribeirão Preto, And Ribeirão 1980 / Wikimedia Commons, CC0",
+      "destaque": true
+    },
+    {
+      "id": "2026-11-29-transito-matou-uma-pessoa-a-cada-quatro-dias-em-ribeirao-em",
+      "data": "2026-11-29",
+      "editoria": "TRÂNSITO",
+      "titulo": "Trânsito matou uma pessoa a cada quatro dias em Ribeirão em 2026",
+      "resumo": "Ribeirão Preto registrou 80 mortes no trânsito entre janeiro e outubro de 2026, média de oito por mês, segundo levantamento do Infosiga-SP (sistema do governo do estado) publicado pela Tribuna Ribeirão. A conta inclui ruas, avenidas, estradas municipais e rodovias estaduais que passam pela cidade.",
+      "texto": [
+        "Ribeirão Preto registrou 80 mortes no trânsito entre janeiro e outubro de 2026, média de oito por mês, segundo levantamento do Infosiga-SP (sistema do governo do estado) publicado pela Tribuna Ribeirão. A conta inclui ruas, avenidas, estradas municipais e rodovias estaduais que passam pela cidade.",
+        "Se a média se mantiver em novembro e dezembro, 2026 pode terminar entre os anos mais letais da história do trânsito de Ribeirão. Respeite a velocidade, use cinto e capacete e não dirija depois de beber."
+      ],
+      "fonte": "Tribuna Ribeirão / Infosiga-SP",
+      "link": "https://www.tribunaribeirao.com.br/transito-matou-um-a-cada-quatro-dias-em-rp/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/centro.jpg",
+      "credito_foto": "Imagem ilustrativa: Centro de Ribeirão Preto, And Ribeirão 1980 / Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-11-29-alison-dos-santos-o-piu-da-regiao-de-ribeirao-e-eleito-o-mel",
       "data": "2026-11-29",
       "editoria": "ESPORTE",
