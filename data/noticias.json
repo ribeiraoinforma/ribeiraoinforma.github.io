@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-11-30-ultimo-dia-1a-parcela-do-13o-salario-tem-que-cair-na-conta-a",
+      "data": "2026-11-30",
+      "editoria": "ECONOMIA",
+      "titulo": "Último dia: 1ª parcela do 13º salário tem que cair na conta até hoje",
+      "resumo": "Termina nesta segunda-feira (30) o prazo para empresas e órgãos públicos pagarem a primeira parcela do 13º salário de 2026. Ela corresponde à metade do valor e vem sem descontos. Segundo o Dieese, o benefício vai chegar a 99,7 milhões de brasileiros e injetar R$ 399,1 bilhões na economia, com média de R$ 3.720 por trabalhador somando as duas parcelas.",
+      "texto": [
+        "Termina nesta segunda-feira (30) o prazo para empresas e órgãos públicos pagarem a primeira parcela do 13º salário de 2026. Ela corresponde à metade do valor e vem sem descontos. Segundo o Dieese, o benefício vai chegar a 99,7 milhões de brasileiros e injetar R$ 399,1 bilhões na economia, com média de R$ 3.720 por trabalhador somando as duas parcelas.",
+        "A segunda parcela, com desconto de INSS e Imposto de Renda, tem que ser paga até sexta, 18 de dezembro, já que o dia 20 cai num domingo. Quem entrou na empresa em 2026 recebe proporcional: 1/12 do salário por mês com pelo menos 15 dias trabalhados."
+      ],
+      "fonte": "ACidade ON / Dieese",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/ultimo-dia-1-parcela-do-13o-salario-cai-hoje-saiba-o-que-fazer-se-atrasar/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/r200.jpg",
+      "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-30-pat-de-ribeirao-tem-95-vagas-de-emprego-para-40-profissoes-n",
+      "data": "2026-11-30",
+      "editoria": "EMPREGO",
+      "titulo": "PAT de Ribeirão tem 95 vagas de emprego para 40 profissões nesta segunda",
+      "resumo": "O PAT (Posto de Atendimento ao Trabalhador) de Ribeirão Preto oferece 95 vagas para 40 profissões nesta segunda-feira (30). Há oportunidades para atendente balconista, auxiliar de cozinha, carpinteiro, motorista de caminhão, caldeireiro, eletricista de instalações e projetista na construção civil, entre outras; algumas pedem curso ou graduação.",
+      "texto": [
+        "O PAT (Posto de Atendimento ao Trabalhador) de Ribeirão Preto oferece 95 vagas para 40 profissões nesta segunda-feira (30). Há oportunidades para atendente balconista, auxiliar de cozinha, carpinteiro, motorista de caminhão, caldeireiro, eletricista de instalações e projetista na construção civil, entre outras; algumas pedem curso ou graduação.",
+        "Para se candidatar, leve RG, CPF e Carteira de Trabalho ao PAT, na rua Visconde do Rio Branco, 943, no Centro, de segunda a sexta, das 8h às 12h e das 13h às 16h. As vagas podem ser preenchidas a qualquer momento. Também dá para procurar vagas e cursos no Portal Trampolim, do Governo de SP."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/emprego-em-ribeirao-preto-pat-tem-95-vagas-para-40-profissoes-confira/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/carteira.jpg",
+      "credito_foto": "Imagem ilustrativa: Marcello Casal Jr / Agência Brasil, CC BY 3.0 BR"
+    },
+    {
       "id": "2026-11-30-semana-de-chuva-forte-em-ribeirao-previsao-de-temporal-nesta",
       "data": "2026-11-30",
       "editoria": "TEMPO",
