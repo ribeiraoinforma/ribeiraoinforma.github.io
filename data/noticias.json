@@ -1,6 +1,63 @@
 {
   "noticias": [
     {
+      "id": "2026-11-30-jon-secada-e-marina-elali-fazem-show-em-ribeirao-no-dia-9-de",
+      "data": "2026-11-30",
+      "editoria": "CULTURA",
+      "titulo": "Jon Secada e Marina Elali fazem show em Ribeirão no dia 9 de dezembro",
+      "resumo": "O cantor cubano-americano Jon Secada e a cantora Marina Elali se apresentam em Ribeirão Preto em 9 de dezembro, no Alcans Hall, com a turnê \"Canções Eternas\". Os ingressos custam de R$ 300 a R$ 700 e são vendidos só pela internet, na plataforma Ticketbolt.",
+      "texto": [
+        "O cantor cubano-americano Jon Secada e a cantora Marina Elali se apresentam em Ribeirão Preto em 9 de dezembro, no Alcans Hall, com a turnê \"Canções Eternas\". Os ingressos custam de R$ 300 a R$ 700 e são vendidos só pela internet, na plataforma Ticketbolt.",
+        "Jon Secada tem mais de 30 anos de carreira, três prêmios Grammy e 20 milhões de discos vendidos, e fez sucesso nos anos 1990 cantando em inglês e espanhol. Marina Elali ficou conhecida no Brasil em 2004, no programa Fama, da TV Globo."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/ribeirao-preto-recebe-show-de-jon-secada-e-marina-elali-em-dezembro/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/jon-secada.jpg",
+      "credito_foto": "Jon Secada em 2011: Luigi Novi / Wikimedia Commons, CC BY 3.0",
+      "evento": {
+        "data": "2026-12-09",
+        "local": "Alcans Hall"
+      }
+    },
+    {
+      "id": "2026-11-30-feira-do-coletivo-faz-edicao-de-natal-gratis-na-praca-7-de-s",
+      "data": "2026-11-30",
+      "editoria": "LAZER",
+      "titulo": "Feira do Coletivo faz edição de Natal grátis na Praça 7 de Setembro neste domingo (6)",
+      "resumo": "A Praça 7 de Setembro, no Centro de Ribeirão Preto, recebe neste domingo (6) a última edição de 2026 da Feira do Coletivo, com marcas autorais, comida, chope, música ao vivo, oficinas criativas e recreação para as crianças. A programação tem clima de Natal e é pensada para toda a família.",
+      "texto": [
+        "A Praça 7 de Setembro, no Centro de Ribeirão Preto, recebe neste domingo (6) a última edição de 2026 da Feira do Coletivo, com marcas autorais, comida, chope, música ao vivo, oficinas criativas e recreação para as crianças. A programação tem clima de Natal e é pensada para toda a família.",
+        "A entrada é gratuita e a feira vai das 14h às 21h. Criada em Ribeirão, a Feira do Coletivo completou oito anos em 2026 e reúne pequenos empreendedores da economia criativa."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/praca-recebe-feira-gratuita-de-natal-com-marcas-autorais-chope-comida-e-musica-ao-vivo/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-29/fotos/luzes-natal-ilustrativa.jpg",
+      "credito_foto": "Imagem ilustrativa: luzes de Natal, Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0",
+      "evento": {
+        "data": "2026-12-06",
+        "hora": "14h às 21h",
+        "local": "Praça 7 de Setembro, Centro"
+      }
+    },
+    {
+      "id": "2026-11-30-construtora-mrv-abre-91-vagas-em-ribeirao-89-para-corretor-d",
+      "data": "2026-11-30",
+      "editoria": "EMPREGO",
+      "titulo": "Construtora MRV abre 91 vagas em Ribeirão: 89 para corretor de imóveis",
+      "resumo": "A construtora MRV está com 91 vagas abertas em Ribeirão Preto: 89 para corretor de imóveis e 2 para gerente de vendas. A seleção faz parte de um processo nacional da empresa, que procura cerca de 3 mil corretores e 50 gerentes em 22 estados e no Distrito Federal.",
+      "texto": [
+        "A construtora MRV está com 91 vagas abertas em Ribeirão Preto: 89 para corretor de imóveis e 2 para gerente de vendas. A seleção faz parte de um processo nacional da empresa, que procura cerca de 3 mil corretores e 50 gerentes em 22 estados e no Distrito Federal.",
+        "É preciso ter ensino médio completo e se inscrever pela internet. Para corretor, também é necessário ter concluído ou estar cursando o Técnico em Transações Imobiliárias (TTI) e ter o registro da profissão; o ganho é por comissão sobre as vendas. Gerentes recebem salário fixo mais variável e benefícios como plano de saúde e vale-refeição. A empresa aceita candidatos com ou sem experiência."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/construtora-abre-91-vagas-de-emprego-em-ribeirao-preto-saiba-como-participar/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-11-30/fotos/centro.jpg",
+      "credito_foto": "Imagem ilustrativa: Centro de Ribeirão Preto, And Ribeirão 1980 / Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-11-30-ultimo-dia-1a-parcela-do-13o-salario-tem-que-cair-na-conta-a",
       "data": "2026-11-30",
       "editoria": "ECONOMIA",
