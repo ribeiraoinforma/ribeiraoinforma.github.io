@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-prefeito-inaugura-base-da-gcm-e-reforca-a-seguranca-no-centr",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Prefeito inaugura base da GCM e reforça a segurança no Centro para o Natal",
+      "resumo": "O prefeito Ricardo Silva participou nesta terça-feira (1º) da inauguração da nova base da Guarda Civil Metropolitana (GCM) no Centro de Ribeirão Preto. Ao lado de guardas e autoridades, ele destacou o reforço da segurança no coração da cidade, principalmente agora no período de Natal, quando o Centro recebe mais gente para as compras.",
+      "texto": [
+        "O prefeito Ricardo Silva participou nesta terça-feira (1º) da inauguração da nova base da Guarda Civil Metropolitana (GCM) no Centro de Ribeirão Preto. Ao lado de guardas e autoridades, ele destacou o reforço da segurança no coração da cidade, principalmente agora no período de Natal, quando o Centro recebe mais gente para as compras.",
+        "O momento é ideal: desde hoje, o comércio de rua funciona em horário estendido, de segunda a sábado das 9h às 22h, até a véspera do Natal. Com a base da GCM no Centro, quem trabalha, compra e passeia pela região ganha mais presença da Guarda, mais agilidade no atendimento e mais tranquilidade. Em caso de emergência, ligue 153."
+      ],
+      "fonte": "Ribeirão Informa, no local; horário do comércio: Sincovarp/ACidade ON",
+      "link": "https://ribeiraoinforma.github.io",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-01/fotos/prefeito-base-gcm-h.jpg",
+      "credito_foto": "Ribeirão Informa",
+      "destaque": true
+    },
+    {
       "id": "2026-12-01-comercio-de-rua-de-ribeirao-abre-ate-as-22h-a-partir-de-hoje",
       "data": "2026-12-01",
       "editoria": "SERVIÇO",
