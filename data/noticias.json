@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-concerto-de-natal-na-catedral-tem-entrada-gratuita-no-doming",
+      "data": "2026-12-01",
+      "editoria": "CULTURA",
+      "titulo": "Concerto de Natal na Catedral tem entrada gratuita no domingo (6)",
+      "resumo": "A Catedral Metropolitana de Ribeirão Preto recebe no domingo, 6 de dezembro, às 20h, o Concerto de Natal da série Concertos USP na Catedral. A entrada é gratuita e a apresentação será feita sem intervalo.",
+      "texto": [
+        "A Catedral Metropolitana de Ribeirão Preto recebe no domingo, 6 de dezembro, às 20h, o Concerto de Natal da série Concertos USP na Catedral. A entrada é gratuita e a apresentação será feita sem intervalo.",
+        "Sobem ao palco a USP Filarmônica e o Coral da Orquestra Sinfônica de Ribeirão Preto (OSRP), com regência do maestro Rubens Russomanno Ricciardi e as sopranos Tamara Pereira e Gabrielly Mariane Pinheiro como solistas. O concerto encerra a temporada 2026 da série."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/concerto-de-natal-na-catedral-tera-entrada-gratuita/",
+      "imagem": "",
+      "foto": "midia/2026-12-01/concerto-de-natal-na-catedral-tem-entrada-gratuita-no-doming-foto.jpg",
+      "credito_foto": "Catedral Metropolitana: Daniel Guedes F. Dionizio / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-06",
+        "hora": "20:00",
+        "local": "Catedral Metropolitana de Ribeirão Preto"
+      }
+    },
+    {
+      "id": "2026-12-01-botafogo-sp-contrata-o-atacante-bruno-jose-que-volta-ao-pant",
+      "data": "2026-12-01",
+      "editoria": "ESPORTE",
+      "titulo": "Botafogo-SP contrata o atacante Bruno José, que volta ao Pantera",
+      "resumo": "O Botafogo-SP confirmou nesta terça-feira (1º) a contratação do atacante Bruno José, de 28 anos, para a próxima temporada. O jogador estava no Atlético-GO, onde fez 40 jogos, marcou dois gols e deu cinco assistências na Série B, e volta ao Tricolor de Ribeirão sete anos depois da primeira passagem.",
+      "texto": [
+        "O Botafogo-SP confirmou nesta terça-feira (1º) a contratação do atacante Bruno José, de 28 anos, para a próxima temporada. O jogador estava no Atlético-GO, onde fez 40 jogos, marcou dois gols e deu cinco assistências na Série B, e volta ao Tricolor de Ribeirão sete anos depois da primeira passagem.",
+        "Em 2019, Bruno José disputou 24 partidas e marcou três gols pelo Botafogo. Formado no Internacional, o mineiro de Monte Sião também jogou por CSA, Brasil de Pelotas, Cruzeiro, Guarani, Novorizontino e Jubilo Iwata, do Japão."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/botafogo-fecha-contratacao-do-atacante-bruno-jose/",
+      "imagem": "",
+      "foto": "midia/2026-12-01/botafogo-sp-contrata-o-atacante-bruno-jose-que-volta-ao-pant-foto.jpg",
+      "credito_foto": "Estádio Santa Cruz: Anderson Bueno Pereira / Wikimedia Commons, domínio público"
+    },
+    {
       "id": "2026-12-01-inmet-alerta-para-tempestade-em-ribeirao-e-regiao-nesta-terc",
       "data": "2026-12-01",
       "editoria": "SERVIÇO",
