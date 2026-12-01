@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-centro-de-ribeirao-ganha-nova-base-da-guarda-civil-metropoli",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Centro de Ribeirão ganha nova base da Guarda Civil Metropolitana",
+      "resumo": "O Centro de Ribeirão Preto ganhou nesta terça-feira (1º) uma nova base da Guarda Civil Metropolitana (GCM). A inauguração reuniu guardas, autoridades e moradores na manhã de hoje, em frente à nova estrutura, toda nas cores azuis da corporação, com a identificação da GCM e o telefone de emergência 153.",
+      "texto": [
+        "O Centro de Ribeirão Preto ganhou nesta terça-feira (1º) uma nova base da Guarda Civil Metropolitana (GCM). A inauguração reuniu guardas, autoridades e moradores na manhã de hoje, em frente à nova estrutura, toda nas cores azuis da corporação, com a identificação da GCM e o telefone de emergência 153.",
+        "A base deixa a Guarda mais perto de quem circula, trabalha e faz compras no coração da cidade, uma das regiões de maior movimento de Ribeirão. É mais presença, mais agilidade no atendimento e mais tranquilidade para o dia a dia no Centro. Em caso de emergência, ligue 153."
+      ],
+      "fonte": "Ribeirão Informa, no local",
+      "link": "https://ribeiraoinforma.github.io",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-01/fotos/base-gcm-praca.jpg",
+      "credito_foto": "Ribeirão Informa",
+      "destaque": true
+    },
+    {
       "id": "2026-12-01-e-hoje-concerto-gratuito-no-theatro-pedro-ii-as-20h",
       "data": "2026-12-01",
       "editoria": "CULTURA",
