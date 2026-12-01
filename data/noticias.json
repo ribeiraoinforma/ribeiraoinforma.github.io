@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-inmet-alerta-para-tempestade-em-ribeirao-e-regiao-nesta-terc",
+      "data": "2026-12-01",
+      "editoria": "SERVIÇO",
+      "titulo": "Inmet alerta para tempestade em Ribeirão e região nesta terça",
+      "resumo": "O Inmet (Instituto Nacional de Meteorologia) emitiu alerta amarelo de tempestade, de \"perigo potencial\", para todo o estado de São Paulo, incluindo a região de Ribeirão Preto, válido até o fim da noite desta terça-feira (1º). É o primeiro nível de uma escala de três.",
+      "texto": [
+        "O Inmet (Instituto Nacional de Meteorologia) emitiu alerta amarelo de tempestade, de \"perigo potencial\", para todo o estado de São Paulo, incluindo a região de Ribeirão Preto, válido até o fim da noite desta terça-feira (1º). É o primeiro nível de uma escala de três.",
+        "A previsão é de chuva entre 20 e 30 milímetros por hora, ou até 50 milímetros no dia, ventos de 40 a 60 km/h e possibilidade de granizo. O risco de falta de energia, queda de galhos e alagamentos é considerado baixo.",
+        "Orientações: durante rajadas de vento, não fique embaixo de árvores e não estacione perto de torres de transmissão e placas de propaganda. Evite usar aparelhos ligados na tomada. Em emergência, ligue para a Defesa Civil (199) ou o Corpo de Bombeiros (193)."
+      ],
+      "fonte": "Inmet, via ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-alerta-estado-de-sp-para-tempestade-nesta-terca-feira/",
+      "imagem": "",
+      "foto": "midia/2026-12-01/inmet-alerta-para-tempestade-em-ribeirao-e-regiao-nesta-terc-foto.jpg",
+      "credito_foto": "Ribeirão Preto em dia de chuva (arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-01-prefeito-inaugura-base-da-gcm-e-reforca-a-seguranca-no-centr",
       "data": "2026-12-01",
       "editoria": "CIDADE",
