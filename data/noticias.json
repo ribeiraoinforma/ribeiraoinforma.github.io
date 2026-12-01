@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-e-hoje-concerto-gratuito-no-theatro-pedro-ii-as-20h",
+      "data": "2026-12-01",
+      "editoria": "CULTURA",
+      "titulo": "É hoje: concerto gratuito no Theatro Pedro II, às 20h",
+      "resumo": "A abertura dos Concertos EPTV 2026 acontece nesta terça-feira (1º), às 20h, no Theatro Pedro II. A entrada é gratuita e os ingressos devem ser retirados na bilheteria do teatro a partir das 14h. Quem quiser pode doar 1 quilo de alimento não perecível na entrada.",
+      "texto": [
+        "A abertura dos Concertos EPTV 2026 acontece nesta terça-feira (1º), às 20h, no Theatro Pedro II. A entrada é gratuita e os ingressos devem ser retirados na bilheteria do teatro a partir das 14h. Quem quiser pode doar 1 quilo de alimento não perecível na entrada.",
+        "A apresentação marca o encerramento do Ano Brasil-China, com repertório que mistura música clássica e tradicional chinesa."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/concertos-eptv-chegam-ao-theatro-pedro-ii-nesta-terca-entrada-e-gratuita/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-01/fotos/pedro2.jpg",
+      "credito_foto": "Theatro Pedro II: Mtvdanilo / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-01",
+        "hora": "20:00",
+        "local": "Theatro Pedro II"
+      }
+    },
+    {
+      "id": "2026-11-30-franco-ferro-e-eleito-presidente-da-camara-de-ribeirao-para",
+      "data": "2026-11-30",
+      "editoria": "POLÍTICA",
+      "titulo": "Franco Ferro é eleito presidente da Câmara de Ribeirão para 2027",
+      "resumo": "O vereador Franco Ferro (PP) foi eleito na sessão desta segunda-feira (30) para presidir a Câmara Municipal de Ribeirão Preto em 2027. Ele recebeu 13 votos, contra 9 do atual presidente, Daniel Gobbi (PP), que tentava continuar no cargo. Será o segundo mandato de Franco no comando do Legislativo: ele já presidiu a Casa em 2023.",
+      "texto": [
+        "O vereador Franco Ferro (PP) foi eleito na sessão desta segunda-feira (30) para presidir a Câmara Municipal de Ribeirão Preto em 2027. Ele recebeu 13 votos, contra 9 do atual presidente, Daniel Gobbi (PP), que tentava continuar no cargo. Será o segundo mandato de Franco no comando do Legislativo: ele já presidiu a Casa em 2023.",
+        "A nova Mesa Diretora terá Matheus Moreno (MDB) como 1º vice-presidente, Sargento Lopes (PL) como 2º vice, Daniel do Busão (PL) como 1º secretário e Maurício Vila Abranches (PSDB) como 2º secretário. A Mesa é responsável por conduzir os trabalhos legislativos e a administração da Câmara."
+      ],
+      "fonte": "Câmara Municipal de Ribeirão Preto e Tribuna Ribeirão",
+      "link": "https://www.camararibeiraopreto.sp.gov.br/noticias/node/franco-ferro-pp-eleito-presidente-da-mesa-diretora-2027",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-01/fotos/mesa-camara-2027.jpg",
+      "credito_foto": "Mesa Diretora 2027: Thaisa Coroado / Câmara Municipal de Ribeirão Preto",
+      "destaque": true
+    },
+    {
       "id": "2026-11-30-hospital-santa-lydia-abre-10-leitos-exclusivos-para-moradore",
       "data": "2026-11-30",
       "editoria": "SAÚDE",
