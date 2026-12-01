@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-comercio-de-rua-de-ribeirao-abre-ate-as-22h-a-partir-de-hoje",
+      "data": "2026-12-01",
+      "editoria": "SERVIÇO",
+      "titulo": "Comércio de rua de Ribeirão abre até as 22h a partir de hoje",
+      "resumo": "O comércio de rua de Ribeirão Preto começou nesta terça-feira (1º) o horário especial de Natal. De segunda a sábado, as lojas podem abrir das 9h às 22h. Nos domingos 6, 13 e 20 de dezembro, o horário é das 10h às 17h. Na véspera de Natal (24), o comércio funciona das 9h às 18h, e no dia 25 todas as lojas fecham. A escala foi definida em convenção entre o Sincovarp e o Sincomerciários RP.",
+      "texto": [
+        "O comércio de rua de Ribeirão Preto começou nesta terça-feira (1º) o horário especial de Natal. De segunda a sábado, as lojas podem abrir das 9h às 22h. Nos domingos 6, 13 e 20 de dezembro, o horário é das 10h às 17h. Na véspera de Natal (24), o comércio funciona das 9h às 18h, e no dia 25 todas as lojas fecham. A escala foi definida em convenção entre o Sincovarp e o Sincomerciários RP.",
+        "Para a criançada, o Papai Noel e a Mamãe Noel começam a receber visitas nesta quarta-feira (2), no Centro Cultural Palace: de segunda a sexta, das 15h às 21h, e aos sábados e domingos, das 10h às 16h, até o dia 23 de dezembro."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/comercio-de-rua-fica-aberto-ate-mais-tarde-a-partir-de-hoje/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-01/fotos/luzes-natal-ilustrativa.jpg",
+      "credito_foto": "Imagem ilustrativa: Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-01-centro-de-ribeirao-ganha-nova-base-da-guarda-civil-metropoli",
       "data": "2026-12-01",
       "editoria": "CIDADE",
