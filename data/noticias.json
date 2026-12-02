@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-prefeitura-notifica-consorcio-por-atraso-na-troca-da-ilumina",
+      "data": "2026-12-02",
+      "editoria": "CIDADE",
+      "titulo": "Prefeitura notifica consórcio por atraso na troca da iluminação pública de Ribeirão",
+      "resumo": "A Prefeitura de Ribeirão Preto notificou o consórcio Conecta Ribeirão pelo atraso na modernização da iluminação pública. A empresa descumpriu o prazo do Marco II da concessão, que prevê lâmpadas novas nas principais vias da cidade e a implantação completa do sistema de telegestão. Até 26 de novembro, tinham sido modernizados 16.169 dos 21.655 pontos previstos, ou 74,67% do total. A notificação foi emitida pela Secretaria de Administração na sexta-feira (27).",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto notificou o consórcio Conecta Ribeirão pelo atraso na modernização da iluminação pública. A empresa descumpriu o prazo do Marco II da concessão, que prevê lâmpadas novas nas principais vias da cidade e a implantação completa do sistema de telegestão. Até 26 de novembro, tinham sido modernizados 16.169 dos 21.655 pontos previstos, ou 74,67% do total. A notificação foi emitida pela Secretaria de Administração na sexta-feira (27).",
+        "O consórcio tem 15 dias úteis para apresentar justificativas e um novo plano. Se não responder ou se as explicações não tiverem base técnica, pode pagar multa diária de 2% sobre o valor mensal do contrato. Segundo a concessionária, a etapa das vias secundárias, bairros e praças (Marco I) já foi concluída, mas ainda depende de vistoria do verificador independente."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto / ACidade ON",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-notifica-conecta-ribeirao-por-atraso-na-modernizacao-da-iluminacao-publica",
+      "imagem": "",
+      "foto": "midia/2026-12-02/prefeitura-notifica-consorcio-por-atraso-na-troca-da-ilumina-foto.jpg",
+      "credito_foto": "Fernando Gonzaga / Prefeitura de Ribeirão Preto"
+    },
+    {
       "id": "2026-12-02-alerta-laranja-tempestade-com-ventos-de-ate-100-km-h-em-ribe",
       "data": "2026-12-02",
       "editoria": "SERVIÇO",
