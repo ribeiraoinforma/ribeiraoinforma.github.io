@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-alerta-laranja-tempestade-com-ventos-de-ate-100-km-h-em-ribe",
+      "data": "2026-12-02",
+      "editoria": "SERVIÇO",
+      "titulo": "ALERTA LARANJA: tempestade com ventos de até 100 km/h em Ribeirão nesta quarta",
+      "resumo": "O Inmet (Instituto Nacional de Meteorologia) colocou a região de Ribeirão Preto em alerta laranja de tempestade, de \"perigo\", o segundo nível de uma escala de três, válido o dia todo nesta quarta-feira (2), até as 23h59. A previsão é de chuva de 30 a 60 milímetros por hora, podendo chegar a 100 milímetros no dia, ventos de 60 a 100 km/h e possibilidade de granizo.",
+      "texto": [
+        "O Inmet (Instituto Nacional de Meteorologia) colocou a região de Ribeirão Preto em alerta laranja de tempestade, de \"perigo\", o segundo nível de uma escala de três, válido o dia todo nesta quarta-feira (2), até as 23h59. A previsão é de chuva de 30 a 60 milímetros por hora, podendo chegar a 100 milímetros no dia, ventos de 60 a 100 km/h e possibilidade de granizo.",
+        "Há risco de falta de energia, queda de árvores, alagamentos e estragos em plantações. Evite ficar embaixo de árvores e perto de placas e torres de transmissão, não atravesse ruas alagadas e tire aparelhos da tomada durante os raios. Emergência: Defesa Civil 199 e Corpo de Bombeiros 193."
+      ],
+      "fonte": "Inmet, via ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/regiao-tem-alerta-de-tempestade-com-ventos-de-ate-100-km-h/",
+      "imagem": "",
+      "foto": "midia/2026-12-02/alerta-laranja-tempestade-com-ventos-de-ate-100-km-h-em-ribe-foto.jpg",
+      "credito_foto": "Ribeirão Preto em dia de chuva (arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-01-concerto-de-natal-na-catedral-tem-entrada-gratuita-no-doming",
       "data": "2026-12-01",
       "editoria": "CULTURA",
