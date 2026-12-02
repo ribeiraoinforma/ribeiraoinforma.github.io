@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-caminhao-sem-freio-atinge-carros-e-invade-posto-uma-mulher-m",
+      "data": "2026-12-02",
+      "editoria": "CIDADE",
+      "titulo": "Caminhão sem freio atinge carros e invade posto; uma mulher morre na Francisco Junqueira",
+      "resumo": "Uma mulher morreu na manhã desta quarta-feira (2) depois que um caminhão desgovernado desceu a avenida Plínio de Castro Prado, passou pela fila de carros parados no semáforo, seguiu pela contramão e atingiu três veículos no cruzamento com a avenida Francisco Junqueira, na Vila Seixas, zona Leste de Ribeirão Preto. O caminhão só parou dentro de um posto de combustíveis que está em obras. A vítima estava em um dos carros, que foi prensado pelo caminhão, e morreu ainda no local. Outras três pessoas foram socorridas, entre elas o motorista do caminhão.",
+      "texto": [
+        "Uma mulher morreu na manhã desta quarta-feira (2) depois que um caminhão desgovernado desceu a avenida Plínio de Castro Prado, passou pela fila de carros parados no semáforo, seguiu pela contramão e atingiu três veículos no cruzamento com a avenida Francisco Junqueira, na Vila Seixas, zona Leste de Ribeirão Preto. O caminhão só parou dentro de um posto de combustíveis que está em obras. A vítima estava em um dos carros, que foi prensado pelo caminhão, e morreu ainda no local. Outras três pessoas foram socorridas, entre elas o motorista do caminhão.",
+        "Segundo o relato do motorista às equipes de socorro, o caminhão perdeu os freios na descida. A perícia vai apurar a causa. A Polícia Militar isolou a área e a RP Mobi desviou o trânsito nas duas avenidas, nos dois sentidos, o que provocou congestionamento na região durante o dia."
+      ],
+      "fonte": "ACidade ON / Tribuna Ribeirão",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/video-mostra-caminhao-sem-freio-descendo-avenida-uma-pessoa-morreu/",
+      "imagem": "",
+      "foto": "midia/2026-12-02/caminhao-sem-freio-atinge-carros-e-invade-posto-uma-mulher-m-foto.jpg",
+      "credito_foto": "Avenida Francisco Junqueira (arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-02-abertas-as-inscricoes-para-o-agente-mirim-de-transito-em-rib",
       "data": "2026-12-02",
       "editoria": "SERVIÇO",
