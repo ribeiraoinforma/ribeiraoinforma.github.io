@@ -1,6 +1,77 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-cinema-de-graca-com-pipoca-na-praca-do-jardim-zara-no-doming",
+      "data": "2026-12-03",
+      "editoria": "AGENDA",
+      "titulo": "Cinema de graça com pipoca na praça do Jardim Zara no domingo (6)",
+      "resumo": "O projeto Cine Praça RP faz uma sessão de cinema ao ar livre neste domingo (6), a partir das 18h, na Praça Professor Miguel Rolando Covian, no Jardim Zara. O filme é \"Chico Bento e a Goiabeira Maraviósa\", com classificação livre, e a entrada, a pipoca e o refrigerante são de graça.",
+      "texto": [
+        "O projeto Cine Praça RP faz uma sessão de cinema ao ar livre neste domingo (6), a partir das 18h, na Praça Professor Miguel Rolando Covian, no Jardim Zara. O filme é \"Chico Bento e a Goiabeira Maraviósa\", com classificação livre, e a entrada, a pipoca e o refrigerante são de graça.",
+        "A dica é levar cadeira ou canga para ficar no gramado. Se chover, mudanças serão avisadas no Instagram do projeto (@cinepracarp). Há outra sessão marcada no mesmo lugar em 20 de dezembro."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/cinema-de-graca-com-pipoca-agita-praca-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/cinema-de-graca-com-pipoca-na-praca-do-jardim-zara-no-doming-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Wikimedia Commons, CC0",
+      "evento": {
+        "data": "2026-12-06",
+        "hora": "18:00",
+        "local": "Praça Prof. Miguel Rolando Covian, Jardim Zara"
+      }
+    },
+    {
+      "id": "2026-12-03-estudantes-ja-podem-renovar-ou-pedir-o-cartao-de-onibus-para",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Estudantes já podem renovar ou pedir o cartão de ônibus para 2027",
+      "resumo": "A RP Mobi abriu o prazo para estudantes renovarem ou pedirem o cartão de ônibus do ano letivo de 2027, que dá passe livre ou desconto de 50% na tarifa. O cadastro é pela internet: o aluno cria uma conta, envia os documentos e faz uma foto do rosto no sistema. Quem já tem o cartão faz tudo on-line.",
+      "texto": [
+        "A RP Mobi abriu o prazo para estudantes renovarem ou pedirem o cartão de ônibus do ano letivo de 2027, que dá passe livre ou desconto de 50% na tarifa. O cadastro é pela internet: o aluno cria uma conta, envia os documentos e faz uma foto do rosto no sistema. Quem já tem o cartão faz tudo on-line.",
+        "Quem pede pela primeira vez agenda no sistema e, depois da aprovação, retira o cartão na Central de Atendimento, na rua Tibiriçá, 600, no Centro. A RP Mobi pede que ninguém espere a volta às aulas, quando a procura aumenta."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto / RP Mobi",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/estudantes-ja-podem-renovar-ou-solicitar-cartao-de-onibus-para-2027",
+      "imagem": "",
+      "foto": "midia/2026-12-03/estudantes-ja-podem-renovar-ou-pedir-o-cartao-de-onibus-para-foto.jpg",
+      "credito_foto": "Divulgação / Prefeitura de Ribeirão Preto"
+    },
+    {
+      "id": "2026-12-03-troca-de-bomba-pode-deixar-7-bairros-sem-agua-nesta-quinta",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Troca de bomba pode deixar 7 bairros sem água nesta quinta",
+      "resumo": "A Saerp avisou que a troca da bomba do Poço Delboux pode causar falta d'água ou intermitência no abastecimento nesta quinta-feira (3) em sete bairros das zonas Oeste e Sul: Vila Virgínia, Vila Guiomar (Delboux), Jardim Marchesi, Parque Ribeirão, Jardim Centenário, Jardim Sumaré e Alto da Boa Vista. A previsão é terminar o serviço até o fim da noite.",
+      "texto": [
+        "A Saerp avisou que a troca da bomba do Poço Delboux pode causar falta d'água ou intermitência no abastecimento nesta quinta-feira (3) em sete bairros das zonas Oeste e Sul: Vila Virgínia, Vila Guiomar (Delboux), Jardim Marchesi, Parque Ribeirão, Jardim Centenário, Jardim Sumaré e Alto da Boa Vista. A previsão é terminar o serviço até o fim da noite.",
+        "Se faltar água no seu bairro, o contato da Saerp é o 0800 115 0115."
+      ],
+      "fonte": "Saerp / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/troca-de-bomba-pode-deixar-bairros-sem-agua-veja-quais/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/troca-de-bomba-pode-deixar-7-bairros-sem-agua-nesta-quinta-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Fourteenzerozero / Wikimedia Commons, CC0"
+    },
+    {
+      "id": "2026-12-03-familias-da-barragem-santa-tereza-terao-auxilio-por-ate-2-an",
+      "data": "2026-12-03",
+      "editoria": "CIDADE",
+      "titulo": "Famílias da Barragem Santa Tereza terão auxílio por até 2 anos e casa definitiva",
+      "resumo": "A Prefeitura de Ribeirão Preto anunciou nesta quinta-feira (3) que o auxílio de R$ 810 por mês pago às 84 famílias da Comunidade Vida Nova, que vivem na faixa de inundação da Barragem Santa Tereza, vai passar de um para até dois anos. Somado, o apoio pode chegar a R$ 19.440 por família. Para isso, a Prefeitura vai mandar à Câmara um projeto que altera a lei do programa, criada em novembro.",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto anunciou nesta quinta-feira (3) que o auxílio de R$ 810 por mês pago às 84 famílias da Comunidade Vida Nova, que vivem na faixa de inundação da Barragem Santa Tereza, vai passar de um para até dois anos. Somado, o apoio pode chegar a R$ 19.440 por família. Para isso, a Prefeitura vai mandar à Câmara um projeto que altera a lei do programa, criada em novembro.",
+        "As famílias também serão encaminhadas para conjuntos habitacionais definitivos, com obras previstas para começar em 2027 e entrega estimada entre 18 e 24 meses. As medidas foram apresentadas ao Ministério Público em audiência nesta quinta. Segundo a Prefeitura, o valor é uma ajuda de custo temporária enquanto os moradores deixam a área de risco."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto / ACidade ON",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-de-ribeirao-anuncia-ampliacao-de-programa-socioassistencial-e-plano-de-moradia-definitiva",
+      "imagem": "",
+      "foto": "midia/2026-12-03/familias-da-barragem-santa-tereza-terao-auxilio-por-ate-2-an-foto.jpg",
+      "credito_foto": "Marcelo Moraes / Prefeitura de Ribeirão Preto",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-03-hoje-e-o-ultimo-dia-para-justificar-a-falta-no-1o-turno",
       "data": "2026-12-03",
       "editoria": "SERVIÇO",
