@@ -1,6 +1,61 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-ultimo-viva-a-nove-do-ano-tem-circo-musica-e-artesanato-no-d",
+      "data": "2026-12-03",
+      "editoria": "AGENDA",
+      "titulo": "Último Viva a Nove do ano tem circo, música e artesanato no domingo (6)",
+      "resumo": "A Avenida Nove de Julho recebe neste domingo (6), das 16h às 20h, a 12ª e última edição do ano do Viva a Nove, com programação gratuita da Secretaria Municipal da Cultura e Turismo. O destaque é o espetáculo Malgranda Cirko, da Cia. Suno, das 17h às 18h30: um minicirco com picadeiro próprio, sessões de cerca de 20 minutos para 20 pessoas cada, com mágica, contorcionismo, malabarismo e acrobacia.",
+      "texto": [
+        "A Avenida Nove de Julho recebe neste domingo (6), das 16h às 20h, a 12ª e última edição do ano do Viva a Nove, com programação gratuita da Secretaria Municipal da Cultura e Turismo. O destaque é o espetáculo Malgranda Cirko, da Cia. Suno, das 17h às 18h30: um minicirco com picadeiro próprio, sessões de cerca de 20 minutos para 20 pessoas cada, com mágica, contorcionismo, malabarismo e acrobacia.",
+        "Das 17h às 20h tem música com a DJ Cláudia Parra e Enzo The Dude. A Feira de Artesanato, com peças de produtores locais, também funciona durante o evento."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/ultimo-viva-a-nove-do-ano-reune-atracoes-circenses-musica-e-artesanato-neste-domingo-6",
+      "imagem": "",
+      "foto": "midia/2026-12-03/ultimo-viva-a-nove-do-ano-tem-circo-musica-e-artesanato-no-d-foto.jpg",
+      "credito_foto": "Divulgação / Prefeitura de Ribeirão Preto",
+      "evento": {
+        "data": "2026-12-06",
+        "hora": "16:00",
+        "local": "Avenida Nove de Julho"
+      }
+    },
+    {
+      "id": "2026-12-03-alunos-da-rede-municipal-tem-oficina-de-samba-e-pagode-com-o",
+      "data": "2026-12-03",
+      "editoria": "CULTURA",
+      "titulo": "Alunos da rede municipal têm oficina de samba e pagode com o Repique do Amanhã",
+      "resumo": "A Escola Municipal Profa. Neuza Michelutti Marzola recebe nesta quinta-feira (3), das 16h às 18h, uma ação do Repique do Amanhã, projeto social do Festival Repique. Sessenta alunos do 7º ano, com cerca de 13 anos, vão conhecer a história do samba e do pagode e ter aula de percussão com tan-tan, pandeiro e tamborim.",
+      "texto": [
+        "A Escola Municipal Profa. Neuza Michelutti Marzola recebe nesta quinta-feira (3), das 16h às 18h, uma ação do Repique do Amanhã, projeto social do Festival Repique. Sessenta alunos do 7º ano, com cerca de 13 anos, vão conhecer a história do samba e do pagode e ter aula de percussão com tan-tan, pandeiro e tamborim.",
+        "A oficina é conduzida por músicos do grupo Samba 71 e será dividida em duas turmas de 30 estudantes, uma das 16h às 17h e outra das 17h às 18h. A proposta é aproximar crianças e adolescentes da cultura do samba."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/projeto-social-repique-do-amanha-leva-oficina-de-samba-e-pagode-a-alunos-da-rede-municipal",
+      "imagem": "",
+      "foto": "midia/2026-12-03/alunos-da-rede-municipal-tem-oficina-de-samba-e-pagode-com-o-foto.jpg",
+      "credito_foto": "Pedru Teixeira / Prefeitura de Ribeirão Preto"
+    },
+    {
+      "id": "2026-12-03-ribeirao-fica-fora-de-repasse-extra-do-fundeb-para-a-educaca",
+      "data": "2026-12-03",
+      "editoria": "CIDADE",
+      "titulo": "Ribeirão fica fora de repasse extra do Fundeb para a educação em 2027",
+      "resumo": "Ribeirão Preto não está na lista de cidades que vão receber em 2027 a complementação VAAR do Fundeb, verba extra que o governo federal repassa às redes de ensino que cumprem metas de gestão e de aprendizagem. Segundo portaria do FNDE publicada no Diário Oficial da União, a cidade cumpriu quatro das cinco condições exigidas, mas não atingiu a que trata da redução das desigualdades educacionais socioeconômicas e raciais. No país, 4.695 redes foram habilitadas, e o governo prevê distribuir R$ 8,1 bilhões por essa modalidade.",
+      "texto": [
+        "Ribeirão Preto não está na lista de cidades que vão receber em 2027 a complementação VAAR do Fundeb, verba extra que o governo federal repassa às redes de ensino que cumprem metas de gestão e de aprendizagem. Segundo portaria do FNDE publicada no Diário Oficial da União, a cidade cumpriu quatro das cinco condições exigidas, mas não atingiu a que trata da redução das desigualdades educacionais socioeconômicas e raciais. No país, 4.695 redes foram habilitadas, e o governo prevê distribuir R$ 8,1 bilhões por essa modalidade.",
+        "Em nota, a Secretaria Municipal de Educação disse que o resultado considera a evolução dos indicadores entre 2023 e 2025, incluindo os efeitos da pandemia, e citou ações como avaliações diagnósticas, acompanhamento dos indicadores por raça/cor e a plataforma MAPA. Para 2027, a Prefeitura prevê o Projeto Professor de Apoio Pedagógico, com reforço em sala de aula."
+      ],
+      "fonte": "ACidade ON / FNDE",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/ribeirao-fica-de-fora-de-repasse-milionario-da-educacao-entenda/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/ribeirao-fica-fora-de-repasse-extra-do-fundeb-para-a-educaca-foto.jpg",
+      "credito_foto": "Alunos da rede municipal (arquivo): Pedru Teixeira / Prefeitura de Ribeirão Preto",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-02-caminhao-sem-freio-atinge-carros-e-invade-posto-uma-mulher-m",
       "data": "2026-12-02",
       "editoria": "CIDADE",
