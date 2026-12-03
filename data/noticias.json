@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-hoje-e-o-ultimo-dia-para-justificar-a-falta-no-1o-turno",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Hoje é o último dia para justificar a falta no 1º turno",
+      "resumo": "Quem não votou no 1º turno das Eleições 2026 tem até esta quinta-feira (3) para justificar a ausência. A justificativa pode ser feita pelo aplicativo e-Título, pelos sites do TSE e do TRE ou no cartório eleitoral de Ribeirão Preto, na rua José Pierri, 487, Nova Ribeirânia.",
+      "texto": [
+        "Quem não votou no 1º turno das Eleições 2026 tem até esta quinta-feira (3) para justificar a ausência. A justificativa pode ser feita pelo aplicativo e-Título, pelos sites do TSE e do TRE ou no cartório eleitoral de Ribeirão Preto, na rua José Pierri, 487, Nova Ribeirânia.",
+        "Quem perder o prazo fica sujeito a multa e pode ter problemas para tirar passaporte, entre outras restrições."
+      ],
+      "fonte": "ACidade ON / TSE",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/ultimo-dia-para-justificar-voto-do-1o-turno-veja-como-fazer/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/hoje-e-o-ultimo-dia-para-justificar-a-falta-no-1o-turno-foto.jpg",
+      "credito_foto": "Arquivo: Antonio Augusto / Secom TSE, domínio público"
+    },
+    {
+      "id": "2026-12-03-alunos-da-rede-municipal-recebem-kit-de-natal-veja-como-reti",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Alunos da rede municipal recebem kit de Natal: veja como retirar",
+      "resumo": "Cerca de 50 mil alunos da rede municipal de Ribeirão Preto, da Educação Infantil (incluindo as creches conveniadas), do Ensino Fundamental e da EJA, vão receber um kit de Natal com ave natalina, picanha suína e uma bolsa térmica.",
+      "texto": [
+        "Cerca de 50 mil alunos da rede municipal de Ribeirão Preto, da Educação Infantil (incluindo as creches conveniadas), do Ensino Fundamental e da EJA, vão receber um kit de Natal com ave natalina, picanha suína e uma bolsa térmica.",
+        "Os vales são entregues nas escolas nesta quinta (3) e sexta-feira (4). Da creche ao 5º ano, só pais ou responsáveis recebem o vale; do 6º ao 9º ano e na EJA, o próprio aluno recebe.",
+        "A retirada dos alimentos será nos dias 7, 8 e 9 de dezembro, das 7h às 18h, em 21 escolas municipais, com caminhões refrigerados. Só maiores de 18 anos podem retirar, levando o vale, um documento com foto do aluno (certidão de nascimento para quem não tem RG) e o documento do responsável."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-como-retirar-kit-de-natal-para-alunos-em-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/alunos-da-rede-municipal-recebem-kit-de-natal-veja-como-reti-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-03-ribeirao-segue-sob-alerta-de-tempestade-nesta-quinta-feira",
       "data": "2026-12-03",
       "editoria": "SERVIÇO",
