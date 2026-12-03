@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-ribeirao-segue-sob-alerta-de-tempestade-nesta-quinta-feira",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Ribeirão segue sob alerta de tempestade nesta quinta-feira",
+      "resumo": "O Inmet emitiu alerta amarelo de tempestade (perigo potencial) para todo o estado de São Paulo, incluindo a região de Ribeirão Preto, válido durante toda esta quinta-feira (3). A previsão é de chuva de 20 a 30 mm por hora, ou até 50 mm no dia, ventos de 40 a 60 km/h e chance de granizo. Parte do leste do estado, como Campinas e a Grande São Paulo, está em alerta laranja.",
+      "texto": [
+        "O Inmet emitiu alerta amarelo de tempestade (perigo potencial) para todo o estado de São Paulo, incluindo a região de Ribeirão Preto, válido durante toda esta quinta-feira (3). A previsão é de chuva de 20 a 30 mm por hora, ou até 50 mm no dia, ventos de 40 a 60 km/h e chance de granizo. Parte do leste do estado, como Campinas e a Grande São Paulo, está em alerta laranja.",
+        "Durante rajadas de vento, não fique embaixo de árvores e não estacione perto de torres de transmissão e placas de propaganda. Em emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193)."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-alerta-estado-de-sp-para-tempestade-nesta-quinta-feira/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/ribeirao-segue-sob-alerta-de-tempestade-nesta-quinta-feira-foto.jpg",
+      "credito_foto": "Chuva em Ribeirão Preto (arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-03-rio-pardo-sobe-mais-de-3-metros-e-clube-regatas-fecha-as-por",
+      "data": "2026-12-03",
+      "editoria": "CIDADE",
+      "titulo": "Rio Pardo sobe mais de 3 metros e Clube Regatas fecha as portas",
+      "resumo": "O Clube Regatas, em Ribeirão Preto, fechou temporariamente nesta quinta-feira (3) depois que a cheia do rio Pardo alagou parte das suas dependências. Segundo nota da direção, o nível do rio subiu 3,39 metros por causa do grande volume de chuva e da abertura das comportas das hidrelétricas de Caconde, Euclides da Cunha (São José do Rio Pardo) e Limoeiro, ao longo do rio.",
+      "texto": [
+        "O Clube Regatas, em Ribeirão Preto, fechou temporariamente nesta quinta-feira (3) depois que a cheia do rio Pardo alagou parte das suas dependências. Segundo nota da direção, o nível do rio subiu 3,39 metros por causa do grande volume de chuva e da abertura das comportas das hidrelétricas de Caconde, Euclides da Cunha (São José do Rio Pardo) e Limoeiro, ao longo do rio.",
+        "O clube diz que o fechamento é para garantir a segurança de associados e funcionários e que ainda não há previsão de reabertura. A região está sob alerta de tempestade do Inmet nesta quinta-feira."
+      ],
+      "fonte": "ACidade ON / Clube Regatas",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/nivel-do-rio-pardo-sobe-3-metros-e-alaga-o-clube-regatas/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/rio-pardo-sobe-mais-de-3-metros-e-clube-regatas-fecha-as-por-foto.jpg",
+      "credito_foto": "Rio Pardo ao lado do Clube Regatas (arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-03-ultimo-viva-a-nove-do-ano-tem-circo-musica-e-artesanato-no-d",
       "data": "2026-12-03",
       "editoria": "AGENDA",
