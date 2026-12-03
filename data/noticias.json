@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-raizen-suspende-etanol-de-segunda-geracao-em-guariba-e-morro",
+      "data": "2026-12-03",
+      "editoria": "ECONOMIA",
+      "titulo": "Raízen suspende etanol de segunda geração em Guariba e Morro Agudo",
+      "resumo": "A Raízen anunciou nesta quinta-feira (3) que vai concentrar a produção de etanol de segunda geração (E2G) na unidade de Valparaíso, na região de Araçatuba, e suspender o programa nas plantas de Guariba e Morro Agudo, na região de Ribeirão Preto. Segundo a empresa, as duas plantas serão preservadas e os acordos comerciais seguem, com possíveis ajustes.",
+      "texto": [
+        "A Raízen anunciou nesta quinta-feira (3) que vai concentrar a produção de etanol de segunda geração (E2G) na unidade de Valparaíso, na região de Araçatuba, e suspender o programa nas plantas de Guariba e Morro Agudo, na região de Ribeirão Preto. Segundo a empresa, as duas plantas serão preservadas e os acordos comerciais seguem, com possíveis ajustes.",
+        "Em Morro Agudo, onde a planta operava em caráter experimental, a prefeitura reuniu as áreas jurídica e técnica para avaliar a lei de isenção fiscal concedida à empresa e evitar perdas para a cidade."
+      ],
+      "fonte": "ACidade ON / Raízen",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/raizen-suspende-e2g-na-regiao-de-ribeirao-cidade-avalia-lei/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/raizen-suspende-etanol-de-segunda-geracao-em-guariba-e-morro-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-03-frente-fria-ribeirao-tem-novo-alerta-de-tempestade-nesta-sex",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Frente fria: Ribeirão tem novo alerta de tempestade nesta sexta",
+      "resumo": "O Inmet manteve o alerta amarelo de tempestade para Ribeirão Preto e região nesta sexta-feira (4), válido o dia todo. A previsão é de chuva de 20 a 30 mm por hora, ou até 50 mm no dia, ventos de 40 a 60 km/h e chance de granizo, com baixo risco de queda de galhos, alagamentos e falta de luz.",
+      "texto": [
+        "O Inmet manteve o alerta amarelo de tempestade para Ribeirão Preto e região nesta sexta-feira (4), válido o dia todo. A previsão é de chuva de 20 a 30 mm por hora, ou até 50 mm no dia, ventos de 40 a 60 km/h e chance de granizo, com baixo risco de queda de galhos, alagamentos e falta de luz.",
+        "A chegada de uma frente fria derruba as temperaturas no estado, e o tempo mais ameno deve seguir no fim de semana. Em emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193)."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/previsao-do-tempo-indica-mudanca-em-ribeirao-preto-e-regiao/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/frente-fria-ribeirao-tem-novo-alerta-de-tempestade-nesta-sex-foto.jpg",
+      "credito_foto": "Arquivo: Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-03-cinema-de-graca-com-pipoca-na-praca-do-jardim-zara-no-doming",
       "data": "2026-12-03",
       "editoria": "AGENDA",
