@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-troque-reciclaveis-por-mudas-de-arvore-neste-sabado-5-no-emi",
+      "data": "2026-12-04",
+      "editoria": "AGENDA",
+      "titulo": "Troque recicláveis por mudas de árvore neste sábado (5) no Emir Garcia",
+      "resumo": "A Prefeitura faz neste sábado (5), das 9h às 12h, um evento gratuito de educação ambiental na praça do Parque Residencial Emir Garcia, na região Oeste. Quem levar materiais recicláveis pode trocá-los por mudas de árvores.",
+      "texto": [
+        "A Prefeitura faz neste sábado (5), das 9h às 12h, um evento gratuito de educação ambiental na praça do Parque Residencial Emir Garcia, na região Oeste. Quem levar materiais recicláveis pode trocá-los por mudas de árvores.",
+        "A programação tem contação de histórias, teatro interativo, a apresentação do projeto Toque na Lata (instrumentos de percussão feitos com recicláveis) e uma exposição sobre os ecopontos da cidade."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-realiza-evento-gratuito-de-educacao-ambiental-na-regiao-oeste-neste-sabado-5",
+      "imagem": "",
+      "foto": "midia/2026-12-04/troque-reciclaveis-por-mudas-de-arvore-neste-sabado-5-no-emi-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: divulgação / Prefeitura de Ribeirão Preto",
+      "evento": {
+        "data": "2026-12-05",
+        "hora": "09:00",
+        "local": "Praça do Pq. Residencial Emir Garcia"
+      }
+    },
+    {
+      "id": "2026-12-04-ubs-do-adao-do-carmo-reabre-reformada-apos-estragos-do-tempo",
+      "data": "2026-12-04",
+      "editoria": "CIDADE",
+      "titulo": "UBS do Adão do Carmo reabre reformada após estragos do temporal de julho",
+      "resumo": "A UBS Dr. Luiz Philipe Tinoco Cabral, no bairro Adão do Carmo Leonel, foi entregue reformada nesta quinta-feira (3). A unidade foi a mais danificada pelo temporal de 24 de julho, que estragou coberturas, forros, instalações elétricas e acabamentos, e estava fechada desde então. Nesse período, os atendimentos foram feitos em contêineres instalados na UBS da Vila Virgínia.",
+      "texto": [
+        "A UBS Dr. Luiz Philipe Tinoco Cabral, no bairro Adão do Carmo Leonel, foi entregue reformada nesta quinta-feira (3). A unidade foi a mais danificada pelo temporal de 24 de julho, que estragou coberturas, forros, instalações elétricas e acabamentos, e estava fechada desde então. Nesse período, os atendimentos foram feitos em contêineres instalados na UBS da Vila Virgínia.",
+        "A obra foi feita com doações de empresas e pessoas captadas pela ONG Movimento União BR, que recuperou telhado, calhas, forros e parte elétrica. A Prefeitura investiu R$ 243 mil em paisagismo, pintura do piso, iluminação, muro e concertinas."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-e-movimento-uniao-br-entregam-reforma-da-ubs-do-bairro-adao-do-carmo",
+      "imagem": "",
+      "foto": "midia/2026-12-04/ubs-do-adao-do-carmo-reabre-reformada-apos-estragos-do-tempo-foto.jpg",
+      "credito_foto": "Fernando Gonzaga / Prefeitura de Ribeirão Preto",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-03-noel-movel-da-acirp-passa-por-22-pontos-de-ribeirao-ate-21-1",
       "data": "2026-12-03",
       "editoria": "AGENDA",
