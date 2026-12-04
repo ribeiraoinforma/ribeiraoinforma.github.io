@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-caixa-vai-pagar-r-13-4-milhoes-a-151-bancarios-da-regiao-de",
+      "data": "2026-12-04",
+      "editoria": "ECONOMIA",
+      "titulo": "Caixa vai pagar R$ 13,4 milhões a 151 bancários da região de Ribeirão",
+      "resumo": "A Justiça do Trabalho validou na quarta-feira (2) um acordo de R$ 13.413.030,77 entre a Caixa Econômica Federal e o Sindicato dos Bancários de Ribeirão Preto e Região. O dinheiro beneficia 151 funcionários do banco e deve ser pago em parcela única até 21 de dezembro.",
+      "texto": [
+        "A Justiça do Trabalho validou na quarta-feira (2) um acordo de R$ 13.413.030,77 entre a Caixa Econômica Federal e o Sindicato dos Bancários de Ribeirão Preto e Região. O dinheiro beneficia 151 funcionários do banco e deve ser pago em parcela única até 21 de dezembro.",
+        "O processo cobrava o \"intervalo do digitador\", pausa de 10 minutos a cada 50 trabalhados prevista em regra interna do banco. O valor inclui o que vai para os trabalhadores, depósitos de FGTS e contribuições ao INSS. A Caixa repassa a parte líquida ao sindicato, que divide entre os beneficiados; o FGTS cai direto na conta de cada um."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/caixa-fecha-acordo-de-134-milhoes-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-04/caixa-vai-pagar-r-13-4-milhoes-a-151-bancarios-da-regiao-de-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Moacir Ximenes / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-12-04-gusttavo-lima-faz-show-gratis-hoje-em-sertaozinho",
+      "data": "2026-12-04",
+      "editoria": "AGENDA",
+      "titulo": "Gusttavo Lima faz show grátis hoje em Sertãozinho",
+      "resumo": "O cantor Gusttavo Lima se apresenta nesta sexta-feira (4), com entrada gratuita, na Prainha de Sertãozinho (Parque Ecológico e de Lazer Gustavo Simioni, av. Dr. Romeu Bonini, bairro Água Vermelha). O show faz parte da festa de 130 anos da cidade, e os portões abrem às 19h.",
+      "texto": [
+        "O cantor Gusttavo Lima se apresenta nesta sexta-feira (4), com entrada gratuita, na Prainha de Sertãozinho (Parque Ecológico e de Lazer Gustavo Simioni, av. Dr. Romeu Bonini, bairro Água Vermelha). O show faz parte da festa de 130 anos da cidade, e os portões abrem às 19h.",
+        "Quem vai sair de Ribeirão deve se planejar: a previsão é de chuva para esta sexta na região, então vale levar capa e chegar cedo."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/fim-de-semana-tem-gusttavo-lima-festival-repique-e-lagum-veja-o-que-fazer-em-ribeirao-e-regiao/",
+      "imagem": "",
+      "foto": "midia/2026-12-04/gusttavo-lima-faz-show-gratis-hoje-em-sertaozinho-foto.jpg",
+      "credito_foto": "Foto de arquivo: Record Goiás / Wikimedia Commons, CC BY 3.0",
+      "evento": {
+        "data": "2026-12-04",
+        "hora": "19:00",
+        "local": "Prainha de Sertãozinho"
+      }
+    },
+    {
       "id": "2026-12-04-troque-reciclaveis-por-mudas-de-arvore-neste-sabado-5-no-emi",
       "data": "2026-12-04",
       "editoria": "AGENDA",
