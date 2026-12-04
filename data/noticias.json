@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-noel-movel-da-acirp-passa-por-22-pontos-de-ribeirao-ate-21-1",
+      "data": "2026-12-03",
+      "editoria": "AGENDA",
+      "titulo": "Noel Móvel da Acirp passa por 22 pontos de Ribeirão até 21/12; veja o roteiro",
+      "resumo": "O Noel Móvel do Natal Luz da Acirp vai visitar 22 praças, parques e espaços comerciais de Ribeirão Preto até 21 de dezembro, com entrada gratuita. Nesta sexta (4), a parada é às 18h30 no Novo Mercadão (av. Lygia Latuf Salomão, 605, João Rossi). No sábado (5), às 9h, no Cristo Redentor (rua 23, 80), e no domingo (6) às 9h na Praça José Mortari (Vila Tibério) e às 16h30 na Praça 7 de Setembro (Centro).",
+      "texto": [
+        "O Noel Móvel do Natal Luz da Acirp vai visitar 22 praças, parques e espaços comerciais de Ribeirão Preto até 21 de dezembro, com entrada gratuita. Nesta sexta (4), a parada é às 18h30 no Novo Mercadão (av. Lygia Latuf Salomão, 605, João Rossi). No sábado (5), às 9h, no Cristo Redentor (rua 23, 80), e no domingo (6) às 9h na Praça José Mortari (Vila Tibério) e às 16h30 na Praça 7 de Setembro (Centro).",
+        "Na semana que vem, as paradas são às 18h30: dia 7 no Parque Tom Jobim (Jardim Procópio), dia 8 na Praça Tancredo Neves (Simioni), dia 9 na Praça Abraão Assed (Ipiranga), dia 10 na Praça Leopoldo Lima (Manoel Pena) e dia 11 na Praça de Bonfim Paulista. A Casinha do Noel também está aberta, de graça, no Centro Cultural Palace, no Quarteirão Paulista."
+      ],
+      "fonte": "ACidade ON / Acirp",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/veja-onde-noel-movel-da-acirp-vai-passar-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-03/noel-movel-da-acirp-passa-por-22-pontos-de-ribeirao-ate-21-1-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0",
+      "evento": {
+        "data": "2026-12-04",
+        "hora": "18:30",
+        "local": "Novo Mercadão, av. Lygia Latuf Salomão, 605"
+      }
+    },
+    {
       "id": "2026-12-03-raizen-suspende-etanol-de-segunda-geracao-em-guariba-e-morro",
       "data": "2026-12-03",
       "editoria": "ECONOMIA",
