@@ -1,6 +1,75 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-defesa-civil-de-ribeirao-tem-novo-chefe-pesquisador-do-el-ni",
+      "data": "2026-12-04",
+      "editoria": "CIDADE",
+      "titulo": "Defesa Civil de Ribeirão tem novo chefe, pesquisador do El Niño",
+      "resumo": "O major da Polícia Militar Sander da Rocha Nascimento assumiu na quinta-feira (3) a chefia da Divisão de Defesa Civil de Ribeirão Preto, no lugar de Otávio Seminate, que deixou o cargo por motivos pessoais. Segundo a Prefeitura, a escolha levou em conta a formação técnica do oficial para reforçar o planejamento, o monitoramento do clima e a resposta da cidade aos temporais.",
+      "texto": [
+        "O major da Polícia Militar Sander da Rocha Nascimento assumiu na quinta-feira (3) a chefia da Divisão de Defesa Civil de Ribeirão Preto, no lugar de Otávio Seminate, que deixou o cargo por motivos pessoais. Segundo a Prefeitura, a escolha levou em conta a formação técnica do oficial para reforçar o planejamento, o monitoramento do clima e a resposta da cidade aos temporais.",
+        "Sander é bacharel em Geografia pela Unesp e pesquisa climatologia, com foco no fenômeno El Niño. Ele já atuou no 3º BPM/I, em Ribeirão. A troca acontece num fim de semana com alerta laranja do Inmet para temporais. Emergências da Defesa Civil: 199."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/especialista-em-el-nino-assume-a-defesa-civil-de-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-04/defesa-civil-de-ribeirao-tem-novo-chefe-pesquisador-do-el-ni-foto.jpg",
+      "credito_foto": "Palácio Rio Branco (Prefeitura): Leandro Maranghetti Lourenço / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-04-produz-queijo-mel-ou-embutidos-prefeitura-da-curso-gratis-so",
+      "data": "2026-12-04",
+      "editoria": "SERVIÇO",
+      "titulo": "Produz queijo, mel ou embutidos? Prefeitura dá curso grátis sobre selos sanitários",
+      "resumo": "A Prefeitura de Ribeirão Preto promove na terça-feira (8), das 9h às 16h30, um curso gratuito sobre os selos de inspeção sanitária SIM (municipal) e SISBI-POA (federal), exigidos para vender produtos de origem animal. Será no auditório do Complexo Fuad Hana, rua Jacira, 50, Jardim Macedo.",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto promove na terça-feira (8), das 9h às 16h30, um curso gratuito sobre os selos de inspeção sanitária SIM (municipal) e SISBI-POA (federal), exigidos para vender produtos de origem animal. Será no auditório do Complexo Fuad Hana, rua Jacira, 50, Jardim Macedo.",
+        "O curso é aberto ao público e voltado a empreendedores do ramo de alimentos, responsáveis técnicos, consultores e estudantes. Quem participar recebe certificado de seis horas."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-realiza-curso-sobre-os-selos-sim-e-sisbi-poa",
+      "imagem": "",
+      "foto": "midia/2026-12-04/produz-queijo-mel-ou-embutidos-prefeitura-da-curso-gratis-so-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Divulgação / Prefeitura de Ribeirão Preto",
+      "evento": {
+        "data": "2026-12-08",
+        "hora": "09:00",
+        "local": "Complexo Fuad Hana, rua Jacira, 50, Jardim Macedo"
+      }
+    },
+    {
+      "id": "2026-12-04-passarela-do-parque-maurilio-biagi-comeca-a-ser-recuperada-n",
+      "data": "2026-12-04",
+      "editoria": "CIDADE",
+      "titulo": "Passarela do Parque Maurílio Biagi começa a ser recuperada na segunda (7)",
+      "resumo": "A Prefeitura começa na segunda-feira (7) a manutenção da passarela do Parque Maurílio Biagi, danificada pelo vendaval de 24 de julho e interditada desde então. Ainda não há prazo para a conclusão. A Secretaria de Infraestrutura e Zeladoria também vai trocar bancos de madeira estragados, consertar a pista de skate e pintar o piso da área da cantina.",
+      "texto": [
+        "A Prefeitura começa na segunda-feira (7) a manutenção da passarela do Parque Maurílio Biagi, danificada pelo vendaval de 24 de julho e interditada desde então. Ainda não há prazo para a conclusão. A Secretaria de Infraestrutura e Zeladoria também vai trocar bancos de madeira estragados, consertar a pista de skate e pintar o piso da área da cantina.",
+        "O parque continua aberto durante as obras, sem interferir nos outros pontos de visitação."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-inicia-servicos-de-manutencao-no-parque-maurilio-biagi-na-proxima-segunda-feira-7",
+      "imagem": "",
+      "foto": "midia/2026-12-04/passarela-do-parque-maurilio-biagi-comeca-a-ser-recuperada-n-foto.jpg",
+      "credito_foto": "Foto de arquivo: Anderson Bueno Pereira / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-12-04-ribeirao-e-premiada-pelo-ministerio-da-saude-por-teste-que-s",
+      "data": "2026-12-04",
+      "editoria": "CIDADE",
+      "titulo": "Ribeirão é premiada pelo Ministério da Saúde por teste que substitui o Papanicolau",
+      "resumo": "Ribeirão Preto foi a única cidade paulista premiada em um seminário nacional do Ministério da Saúde sobre câncer do colo do útero, realizado em Brasília em 1º e 2 de dezembro. Duas ações da cidade com o teste de DNA-HPV ficaram entre as 15 experiências escolhidas no país: o Projeto Cuida, que levou o exame a toda a rede municipal, ficou em 4º lugar, com 91 de 100 pontos; e o rastreamento feito com cerca de 400 mulheres na Penitenciária Feminina, em junho, ficou em 8º.",
+      "texto": [
+        "Ribeirão Preto foi a única cidade paulista premiada em um seminário nacional do Ministério da Saúde sobre câncer do colo do útero, realizado em Brasília em 1º e 2 de dezembro. Duas ações da cidade com o teste de DNA-HPV ficaram entre as 15 experiências escolhidas no país: o Projeto Cuida, que levou o exame a toda a rede municipal, ficou em 4º lugar, com 91 de 100 pontos; e o rastreamento feito com cerca de 400 mulheres na Penitenciária Feminina, em junho, ficou em 8º.",
+        "O teste de DNA-HPV identifica o material genético dos tipos de vírus que podem causar câncer antes de surgirem lesões, e substitui o Papanicolau no rastreamento. Desde outubro, o exame é oferecido em todos os distritos de saúde de Ribeirão."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/ribeirao-preto-e-a-unica-cidade-paulista-premiada-em-seminario-nacional-sobre-cancer-do-colo-do-uter",
+      "imagem": "",
+      "foto": "midia/2026-12-04/ribeirao-e-premiada-pelo-ministerio-da-saude-por-teste-que-s-foto.jpg",
+      "credito_foto": "Fernando Gonzaga / Prefeitura de Ribeirão Preto"
+    },
+    {
       "id": "2026-12-04-botafogo-sp-anuncia-o-atacante-derek-para-2027",
       "data": "2026-12-04",
       "editoria": "ESPORTE",
