@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-botafogo-sp-anuncia-o-atacante-derek-para-2027",
+      "data": "2026-12-04",
+      "editoria": "ESPORTE",
+      "titulo": "Botafogo-SP anuncia o atacante Derek para 2027",
+      "resumo": "O Botafogo-SP anunciou nesta sexta-feira (4) a contratação do atacante Derek, de 28 anos. Ele chega emprestado pelo Atlético-GO, dono dos direitos econômicos, com contrato até o fim da temporada de 2027.",
+      "texto": [
+        "O Botafogo-SP anunciou nesta sexta-feira (4) a contratação do atacante Derek, de 28 anos. Ele chega emprestado pelo Atlético-GO, dono dos direitos econômicos, com contrato até o fim da temporada de 2027.",
+        "Em 2026, Derek fez 40 jogos: 10 pelo Atlético-GO e 30 pelo Náutico na Série B, com três gols. Natural de Duque de Caxias (RJ), já passou por Guarani, onde foi o 4º artilheiro da Série B de 2023 com dez gols, Fluminense, Madureira e Chapecoense, além de clubes da Ucrânia e do Japão."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/botafogo-anuncia-atacante-derek-para-a-temporada-2027/",
+      "imagem": "",
+      "foto": "midia/2026-12-04/botafogo-sp-anuncia-o-atacante-derek-para-2027-foto.jpg",
+      "credito_foto": "Estádio Santa Cruz: Anderson Bueno Pereira / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-12-04-prefeitura-cancela-o-viva-a-nove-de-domingo-por-risco-de-tem",
+      "data": "2026-12-04",
+      "editoria": "SERVIÇO",
+      "titulo": "Prefeitura cancela o Viva a Nove de domingo por risco de temporal",
+      "resumo": "A Prefeitura de Ribeirão Preto cancelou a edição do Viva a Nove marcada para este domingo (6) na Avenida Nove de Julho. A programação do Cultura em Movimento, prevista para o mesmo dia, também foi suspensa. Segundo a administração, a decisão foi tomada por causa da previsão de temporais e para garantir a segurança do público, dos artistas e dos expositores. As novas datas ainda não foram definidas. O espetáculo Malgranda Cirko será apresentado na área de convivência do Sesc Ribeirão.",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto cancelou a edição do Viva a Nove marcada para este domingo (6) na Avenida Nove de Julho. A programação do Cultura em Movimento, prevista para o mesmo dia, também foi suspensa. Segundo a administração, a decisão foi tomada por causa da previsão de temporais e para garantir a segurança do público, dos artistas e dos expositores. As novas datas ainda não foram definidas. O espetáculo Malgranda Cirko será apresentado na área de convivência do Sesc Ribeirão.",
+        "O Inmet emitiu dois alertas laranja, de grau \"Perigo\", para sábado (5) e domingo (6), que incluem Ribeirão Preto. Nesta sexta (4) a região está sob alerta amarelo de tempestade. Em caso de temporal, evite áreas alagadas e não se abrigue debaixo de árvores; emergências da Defesa Civil pelo 199."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/prefeitura-cancela-viva-a-nove-deste-domingo-em-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-04/prefeitura-cancela-o-viva-a-nove-de-domingo-por-risco-de-tem-foto.jpg",
+      "credito_foto": "Foto de arquivo: Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-04-caixa-vai-pagar-r-13-4-milhoes-a-151-bancarios-da-regiao-de",
       "data": "2026-12-04",
       "editoria": "ECONOMIA",
@@ -273,8 +307,8 @@
       "id": "2026-12-03-ultimo-viva-a-nove-do-ano-tem-circo-musica-e-artesanato-no-d",
       "data": "2026-12-03",
       "editoria": "AGENDA",
-      "titulo": "Último Viva a Nove do ano tem circo, música e artesanato no domingo (6)",
-      "resumo": "A Avenida Nove de Julho recebe neste domingo (6), das 16h às 20h, a 12ª e última edição do ano do Viva a Nove, com programação gratuita da Secretaria Municipal da Cultura e Turismo. O destaque é o espetáculo Malgranda Cirko, da Cia. Suno, das 17h às 18h30: um minicirco com picadeiro próprio, sessões de cerca de 20 minutos para 20 pessoas cada, com mágica, contorcionismo, malabarismo e acrobacia.",
+      "titulo": "CANCELADO: Último Viva a Nove do ano tem circo, música e artesanato no domingo (6)",
+      "resumo": "ATUALIZAÇÃO (4/12): a Prefeitura cancelou o Viva a Nove de domingo (6) por causa do alerta de temporais; novas datas ainda serão divulgadas. A Avenida Nove de Julho recebe neste domingo (6), das 16h às 20h, a 12ª e última edição do ano do Viva a Nove, com programação gratuita da Secretaria Municipal da Cultura e Turismo. O destaque é o espetáculo Malgranda Cirko, da Cia. Suno, das 17h às 18h30: um minicirco com picadeiro próprio, sessões de cerca de 20 minutos para 20 pessoas cada, com mágica, contorcionismo, malabarismo e acrobacia.",
       "texto": [
         "A Avenida Nove de Julho recebe neste domingo (6), das 16h às 20h, a 12ª e última edição do ano do Viva a Nove, com programação gratuita da Secretaria Municipal da Cultura e Turismo. O destaque é o espetáculo Malgranda Cirko, da Cia. Suno, das 17h às 18h30: um minicirco com picadeiro próprio, sessões de cerca de 20 minutos para 20 pessoas cada, com mágica, contorcionismo, malabarismo e acrobacia.",
         "Das 17h às 20h tem música com a DJ Cláudia Parra e Enzo The Dude. A Feira de Artesanato, com peças de produtores locais, também funciona durante o evento."
