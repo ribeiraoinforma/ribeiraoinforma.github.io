@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-05-alerta-laranja-fim-de-semana-com-risco-de-temporal-em-ribeir",
+      "data": "2026-12-05",
+      "editoria": "SERVIÇO",
+      "titulo": "Alerta laranja: fim de semana com risco de temporal em Ribeirão",
+      "resumo": "O Inmet mantém aviso laranja, de \"perigo\", para tempestades em Ribeirão Preto e região neste sábado (5) e domingo (6). A previsão é de chuva de 30 a 60 mm por hora ou de 50 a 100 mm no dia, rajadas de vento de 60 a 100 km/h e possibilidade de granizo.",
+      "texto": [
+        "O Inmet mantém aviso laranja, de \"perigo\", para tempestades em Ribeirão Preto e região neste sábado (5) e domingo (6). A previsão é de chuva de 30 a 60 mm por hora ou de 50 a 100 mm no dia, rajadas de vento de 60 a 100 km/h e possibilidade de granizo.",
+        "Por causa da previsão, a Prefeitura cancelou o Viva a Nove e o Cultura em Movimento deste domingo; as novas datas ainda não foram definidas. Durante o temporal, não se abrigue debaixo de árvores, não estacione perto de torres e placas e evite atravessar ruas alagadas. Emergências: Defesa Civil 199 e Bombeiros 193."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/prefeitura-cancela-viva-a-nove-deste-domingo-em-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-05/alerta-laranja-fim-de-semana-com-risco-de-temporal-em-ribeir-foto.jpg",
+      "credito_foto": "Arquivo / Marco Aurélio Esparza, Wikimedia Commons",
+      "destaque": true
+    },
+    {
       "id": "2026-12-04-defesa-civil-de-ribeirao-tem-novo-chefe-pesquisador-do-el-ni",
       "data": "2026-12-04",
       "editoria": "CIDADE",
