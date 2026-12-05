@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-05-parques-raya-e-tom-jobim-ganham-casa-do-papai-noel-e-atracoe",
+      "data": "2026-12-05",
+      "editoria": "LAZER",
+      "titulo": "Parques Raya e Tom Jobim ganham Casa do Papai Noel e atrações de Natal grátis",
+      "resumo": "O Parque Luiz Carlos Raya recebe até 22 de dezembro a Casa do Papai Noel, com Papai Noel, Mamãe Noel e distribuição de doces e brindes para as crianças. O espaço funciona de segunda a sexta, das 17h às 20h, e aos sábados e domingos, das 8h às 11h. A programação é gratuita e uma apresentação do coral da Academia Livre de Música e Artes (ALMA) ainda terá data anunciada.",
+      "texto": [
+        "O Parque Luiz Carlos Raya recebe até 22 de dezembro a Casa do Papai Noel, com Papai Noel, Mamãe Noel e distribuição de doces e brindes para as crianças. O espaço funciona de segunda a sexta, das 17h às 20h, e aos sábados e domingos, das 8h às 11h. A programação é gratuita e uma apresentação do coral da Academia Livre de Música e Artes (ALMA) ainda terá data anunciada.",
+        "No Parque Tom Jobim, a decoração natalina e uma casinha temática para fotos ficam abertas a partir de terça (8), no horário do parque. O Papai Noel chega de trenó nos dias 12, 13, 19 e 20, com doces e sessão de fotos; os horários ainda serão divulgados. A ação é da Necta Gás Natural com a Prefeitura, pela Secretaria da Cidadania."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/parques-de-ribeirao-terao-atracoes-especiais-de-natal/",
+      "imagem": "",
+      "foto": "midia/2026-12-05/parques-raya-e-tom-jobim-ganham-casa-do-papai-noel-e-atracoe-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-05-alerta-laranja-fim-de-semana-com-risco-de-temporal-em-ribeir",
       "data": "2026-12-05",
       "editoria": "SERVIÇO",
