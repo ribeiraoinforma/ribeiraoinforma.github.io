@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-05-prefeitura-abre-selecao-para-professores-temporarios-inscric",
+      "data": "2026-12-05",
+      "editoria": "SERVIÇO",
+      "titulo": "Prefeitura abre seleção para professores temporários; inscrição começa segunda",
+      "resumo": "A Prefeitura de Ribeirão Preto publicou dois editais de processo seletivo simplificado para contratar professores temporários e formar cadastro reserva na rede municipal. O pagamento é de R$ 29,39 por hora-aula, mais vale-alimentação. As inscrições são feitas pela internet, no site da Secretaria Municipal de Educação, das 8h de segunda-feira (7) até as 23h59 de 14 de dezembro.",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto publicou dois editais de processo seletivo simplificado para contratar professores temporários e formar cadastro reserva na rede municipal. O pagamento é de R$ 29,39 por hora-aula, mais vale-alimentação. As inscrições são feitas pela internet, no site da Secretaria Municipal de Educação, das 8h de segunda-feira (7) até as 23h59 de 14 de dezembro.",
+        "Depois do cadastro, o candidato recebe por e-mail, em até 24 horas, um link para enviar os documentos, com prazo até 21 de dezembro. A seleção considera a análise de documentos e o tempo de experiência: é preciso comprovar pelo menos 180 dias na função até 30 de novembro. A seleção vale por um ano, prorrogável por mais um."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/prefeitura-de-ribeirao-publica-editais-para-selecao-de-professores/",
+      "imagem": "",
+      "foto": "midia/2026-12-05/prefeitura-abre-selecao-para-professores-temporarios-inscric-foto.jpg",
+      "credito_foto": "Arquivo / Pedru Teixeira, Prefeitura de Ribeirão Preto"
+    },
+    {
+      "id": "2026-12-05-novo-hospital-da-rede-d-or-abre-mais-de-100-vagas-em-ribeira",
+      "data": "2026-12-05",
+      "editoria": "ECONOMIA",
+      "titulo": "Novo hospital da Rede D'Or abre mais de 100 vagas em Ribeirão",
+      "resumo": "O Hospital Atlântica D'Or, que está sendo construído no complexo do Ribeirão Shopping, na zona Sul, abriu mais de 100 vagas de emprego. Há oportunidades para recepcionista, concierge, telefonista, mensageiro, auxiliar de governança, assistente e auxiliar administrativo, analista e auxiliar de contas médicas, assistente de relacionamento médico e analista de suporte júnior.",
+      "texto": [
+        "O Hospital Atlântica D'Or, que está sendo construído no complexo do Ribeirão Shopping, na zona Sul, abriu mais de 100 vagas de emprego. Há oportunidades para recepcionista, concierge, telefonista, mensageiro, auxiliar de governança, assistente e auxiliar administrativo, analista e auxiliar de contas médicas, assistente de relacionamento médico e analista de suporte júnior.",
+        "A seleção é feita pela Carpediem RH, com cadastro pela internet ou presencial na rua Américo Brasiliense, 284, no Centro, de segunda a sexta, das 9h às 16h. O hospital deve gerar cerca de 700 empregos, com 500 vagas abertas até o primeiro trimestre de 2027. O investimento é de R$ 250 milhões, com 138 leitos na primeira fase."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/novo-hospital-abre-mais-de-100-vagas-de-emprego-veja-oportunidades/",
+      "imagem": "",
+      "foto": "midia/2026-12-05/novo-hospital-da-rede-d-or-abre-mais-de-100-vagas-em-ribeira-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Marcello Casal Jr / Agência Brasil, CC BY 3.0 BR",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-05-parques-raya-e-tom-jobim-ganham-casa-do-papai-noel-e-atracoe",
       "data": "2026-12-05",
       "editoria": "LAZER",
