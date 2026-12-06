@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-moura-lacerda-dragons-de-ribeirao-preto-e-campeao-nacional-d",
+      "data": "2026-12-06",
+      "editoria": "ESPORTE",
+      "titulo": "Moura Lacerda Dragons, de Ribeirão Preto, é campeão nacional da 2ª divisão do futebol americano",
+      "resumo": "O Moura Lacerda Dragons venceu o Arapongas Golden Phoenix por 24 a 16 neste sábado (5), na Casa do Dragão, em Ribeirão Preto, e conquistou o Nacional Bowl 2026, a final da 2ª divisão do futebol americano brasileiro. O time de Ribeirão já tinha garantido o acesso à 1ª divisão em 2027 e o título da Conferência Norte da Superliga D2.",
+      "texto": [
+        "O Moura Lacerda Dragons venceu o Arapongas Golden Phoenix por 24 a 16 neste sábado (5), na Casa do Dragão, em Ribeirão Preto, e conquistou o Nacional Bowl 2026, a final da 2ª divisão do futebol americano brasileiro. O time de Ribeirão já tinha garantido o acesso à 1ª divisão em 2027 e o título da Conferência Norte da Superliga D2.",
+        "A campanha foi perfeita: cinco vitórias em cinco jogos, somando a fase regular e os playoffs. Na final, os Dragons enfrentaram o campeão da Conferência Sul."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/time-de-ribeirao-preto-e-campeao-nacional-de-futebol-americano/",
+      "imagem": "",
+      "foto": "midia/2026-12-06/moura-lacerda-dragons-de-ribeirao-preto-e-campeao-nacional-d-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Anderson Mancini / Wikimedia Commons, CC BY 2.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-06-serie-de-walter-salles-sobre-socrates-idolo-de-ribeirao-most",
       "data": "2026-12-06",
       "editoria": "ESPORTE",
