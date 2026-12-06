@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-projeto-da-usp-ribeirao-e-premiado-por-tecnologia-que-dispen",
+      "data": "2026-12-06",
+      "editoria": "CIDADE",
+      "titulo": "Projeto da USP Ribeirão é premiado por tecnologia que dispensa raio X em sondas",
+      "resumo": "Um projeto desenvolvido na USP de Ribeirão Preto ficou em 3º lugar na categoria de projetos universitários do Santander X Award 2026, escolhido entre mais de 1.400 iniciativas de todo o país. A NasoGuide criou um aparelho portátil que torna mais segura a colocação de sondas de alimentação em pacientes internados.",
+      "texto": [
+        "Um projeto desenvolvido na USP de Ribeirão Preto ficou em 3º lugar na categoria de projetos universitários do Santander X Award 2026, escolhido entre mais de 1.400 iniciativas de todo o país. A NasoGuide criou um aparelho portátil que torna mais segura a colocação de sondas de alimentação em pacientes internados.",
+        "A tecnologia combina magnetismo e ultrassom para guiar, em tempo real e sem raio X, a inserção das sondas nasoenterais, usadas por quem não consegue se alimentar pela boca. Segundo a Sociedade Brasileira de Nutrição Parenteral e Enteral, uma grande parte dos adultos internados no Brasil precisa desse tipo de alimentação."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/projeto-da-usp-ribeirao-preto-e-premiado-por-inovacao/",
+      "imagem": "",
+      "foto": "midia/2026-12-06/projeto-da-usp-ribeirao-e-premiado-por-tecnologia-que-dispen-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-06-fuvest-2a-fase-tem-prova-tambem-nesta-segunda-com-portoes-fe",
+      "data": "2026-12-06",
+      "editoria": "SERVIÇO",
+      "titulo": "Fuvest: 2ª fase tem prova também nesta segunda, com portões fechando às 13h",
+      "resumo": "A segunda fase da Fuvest 2027 começou neste domingo (6) e termina na segunda-feira (7), com 31.682 candidatos disputando 8.147 vagas na USP. Ribeirão Preto é uma das 23 cidades com locais de prova, e os candidatos de Barretos foram transferidos para cá. Os portões abrem às 12h e fecham pontualmente às 13h, quando começa o exame, e cada prova dura até quatro horas.",
+      "texto": [
+        "A segunda fase da Fuvest 2027 começou neste domingo (6) e termina na segunda-feira (7), com 31.682 candidatos disputando 8.147 vagas na USP. Ribeirão Preto é uma das 23 cidades com locais de prova, e os candidatos de Barretos foram transferidos para cá. Os portões abrem às 12h e fecham pontualmente às 13h, quando começa o exame, e cada prova dura até quatro horas.",
+        "Na segunda, são 12 questões discursivas de duas a quatro disciplinas, conforme a carreira escolhida. É obrigatório levar documento de identificação (físico ou digital) e caneta esferográfica azul ou preta de corpo transparente. A Fuvest lembra que o local pode ser diferente do da primeira fase."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/fuvest-2027-2a-fase-sera-neste-domingo-e-segunda-feira/",
+      "imagem": "",
+      "foto": "midia/2026-12-06/fuvest-2a-fase-tem-prova-tambem-nesta-segunda-com-portoes-fe-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-05-prefeitura-abre-selecao-para-professores-temporarios-inscric",
       "data": "2026-12-05",
       "editoria": "SERVIÇO",
