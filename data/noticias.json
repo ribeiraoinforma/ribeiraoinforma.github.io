@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-serie-de-walter-salles-sobre-socrates-idolo-de-ribeirao-most",
+      "data": "2026-12-06",
+      "editoria": "ESPORTE",
+      "titulo": "Série de Walter Salles sobre Sócrates, ídolo de Ribeirão, mostra a origem do Doutor no Botafogo",
+      "resumo": "Estreou na sexta-feira (4) no Globoplay a série documental \"Sócrates Brasileiro\", dirigida por Walter Salles. São cinco episódios sobre a trajetória do ex-jogador, que cresceu em Ribeirão Preto, se formou em medicina na cidade e começou no Botafogo antes de brilhar no Corinthians e na Seleção, incluindo a Copa de 1982 e a atuação política fora dos campos.",
+      "texto": [
+        "Estreou na sexta-feira (4) no Globoplay a série documental \"Sócrates Brasileiro\", dirigida por Walter Salles. São cinco episódios sobre a trajetória do ex-jogador, que cresceu em Ribeirão Preto, se formou em medicina na cidade e começou no Botafogo antes de brilhar no Corinthians e na Seleção, incluindo a Copa de 1982 e a atuação política fora dos campos.",
+        "A produção usa imagens de arquivo, entre elas registros do acervo da EPTV Ribeirão, para contar a ligação do Doutor com a cidade. A estreia coincidiu com os 15 anos da morte de Sócrates, em 4 de dezembro de 2011."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/documentario-de-walter-salles-sobre-socrates-estreia-hoje/",
+      "imagem": "",
+      "foto": "midia/2026-12-06/serie-de-walter-salles-sobre-socrates-idolo-de-ribeirao-most-foto.jpg",
+      "credito_foto": "Estádio Santa Cruz: Anderson Bueno Pereira / Wikimedia Commons, domínio público"
+    },
+    {
       "id": "2026-12-06-projeto-da-usp-ribeirao-e-premiado-por-tecnologia-que-dispen",
       "data": "2026-12-06",
       "editoria": "CIDADE",
