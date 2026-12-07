@@ -1,6 +1,59 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-orquestra-sinfonica-de-ribeirao-faz-concerto-de-natal-no-the",
+      "data": "2026-12-07",
+      "editoria": "CULTURA",
+      "titulo": "Orquestra Sinfônica de Ribeirão faz concerto de Natal no Theatro Pedro II em 19 de dezembro",
+      "resumo": "A Orquestra Sinfônica de Ribeirão Preto apresenta seu tradicional concerto de Natal no sábado, 19 de dezembro, às 20h, no Theatro Pedro II. Os ingressos são vendidos pela internet e custam de R$ 30 a R$ 150, conforme o setor.",
+      "texto": [
+        "A Orquestra Sinfônica de Ribeirão Preto apresenta seu tradicional concerto de Natal no sábado, 19 de dezembro, às 20h, no Theatro Pedro II. Os ingressos são vendidos pela internet e custam de R$ 30 a R$ 150, conforme o setor.",
+        "Com regência do maestro Reginaldo Nascimento, o programa tem obras de Bach, Vivaldi, Handel e Charpentier, como trechos do \"Oratório de Natal\" e o \"Hallelujah\", além de \"Noite Feliz\", \"Adeste Fideles\" e versões brasileiras da \"Ave Maria\"."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/concerto-especial-de-natal-acontece-no-theatro-pedro-ii/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/orquestra-sinfonica-de-ribeirao-faz-concerto-de-natal-no-the-foto.jpg",
+      "credito_foto": "Mtvdanilo / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-19",
+        "hora": "20:00",
+        "local": "Theatro Pedro II"
+      }
+    },
+    {
+      "id": "2026-12-07-banco-de-sangue-de-ribeirao-pede-doacoes-de-o-e-o-no-fim-de",
+      "data": "2026-12-07",
+      "editoria": "BEM-ESTAR",
+      "titulo": "Banco de Sangue de Ribeirão pede doações de O+ e O- no fim de ano",
+      "resumo": "O GSH Banco de Sangue de Ribeirão Preto está pedindo doações em dezembro, mês em que o movimento costuma cair por causa de viagens, férias e festas. Os estoques dos tipos O positivo e O negativo estão abaixo do ideal.",
+      "texto": [
+        "O GSH Banco de Sangue de Ribeirão Preto está pedindo doações em dezembro, mês em que o movimento costuma cair por causa de viagens, férias e festas. Os estoques dos tipos O positivo e O negativo estão abaixo do ideal.",
+        "As doações podem ser feitas na rua Quintino Bocaiúva, 975, na Vila Seixas, de segunda a sábado, das 7h às 12h. O sangue atende pacientes em tratamento de câncer, com doenças do sangue, vítimas de acidentes e pessoas que vão passar por cirurgia."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/banco-de-sangue-de-ribeirao-faz-apelo-por-doacoes-no-fim-de-ano/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/banco-de-sangue-de-ribeirao-pede-doacoes-de-o-e-o-no-fim-de-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Elza Fiúza/Agência Brasil / Wikimedia Commons, CC BY 3.0 BR"
+    },
+    {
+      "id": "2026-12-07-rompimento-de-adutora-deixa-4-bairros-da-zona-oeste-de-ribei",
+      "data": "2026-12-07",
+      "editoria": "SERVIÇO",
+      "titulo": "Rompimento de adutora deixa 4 bairros da zona Oeste de Ribeirão com risco de falta d'água nesta segunda",
+      "resumo": "Uma adutora se rompeu na avenida Patriarca, na zona Oeste, e a Saerp precisou parar parte do sistema para fazer o reparo nesta segunda-feira (7). Podem ter falhas no abastecimento os bairros Jardim Progresso, Jardim Maria da Graça, Jardim Monte Carlo e Jardim Branca Sales, além de áreas próximas.",
+      "texto": [
+        "Uma adutora se rompeu na avenida Patriarca, na zona Oeste, e a Saerp precisou parar parte do sistema para fazer o reparo nesta segunda-feira (7). Podem ter falhas no abastecimento os bairros Jardim Progresso, Jardim Maria da Graça, Jardim Monte Carlo e Jardim Branca Sales, além de áreas próximas.",
+        "A previsão da Saerp é terminar o serviço às 19h. Depois disso, a água volta aos poucos. Em caso de problema, o contato é o 0800 115 0115."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/4-bairros-de-ribeirao-podem-ficar-sem-agua-nesta-segunda/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/rompimento-de-adutora-deixa-4-bairros-da-zona-oeste-de-ribei-foto.jpg",
+      "credito_foto": "Imagem ilustrativa / Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-07-papai-noel-dos-correios-prazo-para-adotar-cartas-vai-ate-14",
       "data": "2026-12-07",
       "editoria": "SERVIÇO",
