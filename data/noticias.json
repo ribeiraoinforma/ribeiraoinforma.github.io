@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-papai-noel-dos-correios-prazo-para-adotar-cartas-vai-ate-14",
+      "data": "2026-12-07",
+      "editoria": "SERVIÇO",
+      "titulo": "Papai Noel dos Correios: prazo para adotar cartas vai até 14 de dezembro",
+      "resumo": "A campanha Papai Noel dos Correios foi prorrogada até 14 de dezembro no interior de São Paulo. Segundo os Correios, cerca de 17 mil pedidos de crianças ainda esperam um padrinho na região, com pedidos como bonecas, carrinhos de controle remoto, bicicletas e material escolar.",
+      "texto": [
+        "A campanha Papai Noel dos Correios foi prorrogada até 14 de dezembro no interior de São Paulo. Segundo os Correios, cerca de 17 mil pedidos de crianças ainda esperam um padrinho na região, com pedidos como bonecas, carrinhos de controle remoto, bicicletas e material escolar.",
+        "Em Ribeirão Preto, as cartas podem ser retiradas na agência da rua Álvares Cabral, 612, no Centro, ou escolhidas pela internet, no Blog Noel. Na hora da adoção, é preciso informar CPF ou CNPJ."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/papai-noel-dos-correios-prorroga-prazo-de-adocao-de-cartas/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/papai-noel-dos-correios-prazo-para-adotar-cartas-vai-ate-14-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Senado Federal / Wikimedia Commons, CC BY 2.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-07-ribeirao-esta-sob-alerta-laranja-de-tempestade-nesta-segunda",
       "data": "2026-12-07",
       "editoria": "SERVIÇO",
