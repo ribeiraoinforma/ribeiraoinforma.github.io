@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-ribeirao-esta-sob-alerta-laranja-de-tempestade-nesta-segunda",
+      "data": "2026-12-07",
+      "editoria": "SERVIÇO",
+      "titulo": "Ribeirão está sob alerta laranja de tempestade nesta segunda, com risco de ventos de até 100 km/h e granizo",
+      "resumo": "O Inmet colocou parte do interior paulista, incluindo Ribeirão Preto e região, em alerta laranja para tempestade durante toda esta segunda-feira (7). É o segundo nível em uma escala de três e indica \"perigo\": chuva volumosa, ventos que podem chegar a 100 km/h e queda de granizo. O aviso vale para o oeste, o norte, o centro e parte do leste do estado.",
+      "texto": [
+        "O Inmet colocou parte do interior paulista, incluindo Ribeirão Preto e região, em alerta laranja para tempestade durante toda esta segunda-feira (7). É o segundo nível em uma escala de três e indica \"perigo\": chuva volumosa, ventos que podem chegar a 100 km/h e queda de granizo. O aviso vale para o oeste, o norte, o centro e parte do leste do estado.",
+        "A recomendação é evitar se abrigar debaixo de árvores, não estacionar perto de torres e placas, e não atravessar ruas alagadas. Em emergência, ligue para a Defesa Civil (199) ou para os Bombeiros (193)."
+      ],
+      "fonte": "ACidade ON / Inmet",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/interior-de-sp-tem-alerta-laranja-para-tempestade/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/ribeirao-esta-sob-alerta-laranja-de-tempestade-nesta-segunda-foto.jpg",
+      "credito_foto": "Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0 (arquivo)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-07-ciclone-traz-chuva-forte-para-sp-nesta-segunda-norte-paulist",
       "data": "2026-12-07",
       "editoria": "SERVIÇO",
