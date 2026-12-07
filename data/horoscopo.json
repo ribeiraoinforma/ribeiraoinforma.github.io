@@ -1,65 +1,65 @@
 {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "signos": [
     {
       "nome": "Áries",
       "emoji": "♈",
-      "texto": "Domingo para recarregar as baterias. Um filme ou uma boa conversa em casa já valem o dia."
+      "texto": "Segunda com energia de recomeço. Escolha uma tarefa importante e comece por ela."
     },
     {
       "nome": "Touro",
       "emoji": "♉",
-      "texto": "Almoço caprichado e tempo com quem você gosta: é disso que o seu domingo precisa."
+      "texto": "Organize a semana com calma. Um passo de cada vez rende mais do que a pressa."
     },
     {
       "nome": "Gêmeos",
       "emoji": "♊",
-      "texto": "Sua curiosidade pede novidade. Que tal começar uma série ou um livro diferente?"
+      "texto": "Boas conversas abrem portas hoje. Vale mandar aquela mensagem que você vem adiando."
     },
     {
       "nome": "Câncer",
       "emoji": "♋",
-      "texto": "Clima de casa cheia e carinho. Um gesto simples aproxima quem estava distante."
+      "texto": "Dia de cuidar do seu canto. Um ambiente arrumado deixa a cabeça mais leve."
     },
     {
       "nome": "Leão",
       "emoji": "♌",
-      "texto": "Dia bom para mostrar seus talentos, nem que seja na cozinha ou numa música com a família."
+      "texto": "Seu jeito confiante inspira quem está por perto. Use isso para animar a equipe."
     },
     {
       "nome": "Virgem",
       "emoji": "♍",
-      "texto": "Planejar a semana com calma deixa a segunda-feira bem mais tranquila."
+      "texto": "Listas e planejamento são seus aliados nesta segunda. Detalhes bem cuidados fazem diferença."
     },
     {
       "nome": "Libra",
       "emoji": "♎",
-      "texto": "Harmonia em alta. Bom momento para fazer as pazes ou mandar aquela mensagem."
+      "texto": "Busque equilíbrio entre trabalho e descanso. Uma pausa curta ajuda a render mais."
     },
     {
       "nome": "Escorpião",
       "emoji": "♏",
-      "texto": "Seu lado intuitivo está forte. Confie no que o coração diz sobre os próximos passos."
+      "texto": "Sua intuição está afiada. Confie no que você sente antes de decidir."
     },
     {
       "nome": "Sagitário",
       "emoji": "♐",
-      "texto": "Mesmo com chuva, dá para se divertir: um jogo de tabuleiro pode render boas risadas."
+      "texto": "Vontade de aprender algo novo. Um curso ou uma leitura podem trazer boas ideias."
     },
     {
       "nome": "Capricórnio",
       "emoji": "♑",
-      "texto": "Permita-se desligar do trabalho hoje. O descanso também traz boas ideias."
+      "texto": "Começo de semana produtivo. Metas claras deixam o caminho mais simples."
     },
     {
       "nome": "Aquário",
       "emoji": "♒",
-      "texto": "Uma conversa diferente pode abrir caminhos. Esteja aberto ao que é novo."
+      "texto": "Ideias diferentes surgem com facilidade. Anote tudo para não perder nada."
     },
     {
       "nome": "Peixes",
       "emoji": "♓",
-      "texto": "Domingo de sonhos e criatividade. Anote as ideias que surgirem."
+      "texto": "Dia sensível e criativo. Uma música ou um momento de silêncio fazem bem."
     }
   ]
 }

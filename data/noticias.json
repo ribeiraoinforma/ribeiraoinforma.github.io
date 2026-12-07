@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-ciclone-traz-chuva-forte-para-sp-nesta-segunda-norte-paulist",
+      "data": "2026-12-07",
+      "editoria": "SERVIÇO",
+      "titulo": "Ciclone traz chuva forte para SP nesta segunda; norte paulista está entre as áreas de atenção",
+      "resumo": "Um ciclone se forma nesta segunda-feira (7) no oceano, entre o Sul e o Sudeste, e ajuda a levar umidade para o interior. Segundo a Meteored, a chuva deve cair ao longo do dia em todo o estado de São Paulo, com intensidade moderada a forte entre o fim da manhã e o fim da tarde e risco de alagamentos. O norte paulista, onde fica Ribeirão Preto, está entre as regiões de maior atenção.",
+      "texto": [
+        "Um ciclone se forma nesta segunda-feira (7) no oceano, entre o Sul e o Sudeste, e ajuda a levar umidade para o interior. Segundo a Meteored, a chuva deve cair ao longo do dia em todo o estado de São Paulo, com intensidade moderada a forte entre o fim da manhã e o fim da tarde e risco de alagamentos. O norte paulista, onde fica Ribeirão Preto, está entre as regiões de maior atenção.",
+        "Na terça (8), mesmo com o ciclone se afastando, ainda pode haver chuva fraca e isolada. Em caso de emergência, ligue para a Defesa Civil (199) ou para os Bombeiros (193)."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ciclones-trazem-chuvas-fortes-ao-estado-de-sp-veja-previsao/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/ciclone-traz-chuva-forte-para-sp-nesta-segunda-norte-paulist-foto.jpg",
+      "credito_foto": "Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0 (arquivo)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-06-moura-lacerda-dragons-de-ribeirao-preto-e-campeao-nacional-d",
       "data": "2026-12-06",
       "editoria": "ESPORTE",
