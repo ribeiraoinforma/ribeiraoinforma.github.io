@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-ney-matogrosso-volta-a-ribeirao-com-o-show-bloco-na-rua-no-d",
+      "data": "2026-12-08",
+      "editoria": "CULTURA",
+      "titulo": "Ney Matogrosso volta a Ribeirão com o show \"Bloco na Rua\" no dia 19",
+      "resumo": "Ney Matogrosso se apresenta em Ribeirão Preto pelo segundo ano seguido. O show \"Bloco na Rua\" será no sábado, 19 de dezembro, às 21h, no Multiplan Hall do RibeirãoShopping (avenida Coronel Fernando Ferreira Leite, 1540), com abertura da casa às 19h. A apresentação fecha a temporada 2026 da casa.",
+      "texto": [
+        "Ney Matogrosso se apresenta em Ribeirão Preto pelo segundo ano seguido. O show \"Bloco na Rua\" será no sábado, 19 de dezembro, às 21h, no Multiplan Hall do RibeirãoShopping (avenida Coronel Fernando Ferreira Leite, 1540), com abertura da casa às 19h. A apresentação fecha a temporada 2026 da casa.",
+        "Os ingressos custam a partir de R$ 275 (meia-entrada, mais taxas) e são vendidos pela Ticketmaster e na bilheteria do Multiplan Hall. Aos 85 anos, o cantor soma mais de cinco décadas de carreira."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/ney-matogrosso-retorna-a-ribeirao-preto-com-show-bloco-na-rua/",
+      "imagem": "",
+      "foto": "midia/2026-12-08/ney-matogrosso-volta-a-ribeirao-com-o-show-bloco-na-rua-no-d-foto.jpg",
+      "credito_foto": "Arquivo: Alex Carvalho / Wikimedia Commons, CC BY-SA 2.0",
+      "evento": {
+        "data": "2026-12-19",
+        "hora": "21h",
+        "local": "Multiplan Hall, RibeirãoShopping"
+      }
+    },
+    {
       "id": "2026-12-08-esquadrilha-da-fumaca-faz-show-gratuito-em-sertaozinho-neste",
       "data": "2026-12-08",
       "editoria": "LAZER",
