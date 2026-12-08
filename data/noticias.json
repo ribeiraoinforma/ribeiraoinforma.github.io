@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-centro-de-ribeirao-ganha-50-vagas-de-area-azul-ate-8-de-jane",
+      "data": "2026-12-07",
+      "editoria": "SERVIÇO",
+      "titulo": "Centro de Ribeirão ganha 50 vagas de Área Azul até 8 de janeiro",
+      "resumo": "A RP Mobi ativou nesta segunda-feira (7) 50 vagas de Área Azul Digital na rua José Bonifácio, no trecho entre as ruas São Sebastião e Mariana Junqueira, no Centro. A medida atende a um pedido da Associação Comercial (Acirp) para aumentar a rotatividade de carros durante as compras de fim de ano e vale até 8 de janeiro.",
+      "texto": [
+        "A RP Mobi ativou nesta segunda-feira (7) 50 vagas de Área Azul Digital na rua José Bonifácio, no trecho entre as ruas São Sebastião e Mariana Junqueira, no Centro. A medida atende a um pedido da Associação Comercial (Acirp) para aumentar a rotatividade de carros durante as compras de fim de ano e vale até 8 de janeiro.",
+        "A cobrança funciona de segunda a sexta, das 9h às 18h, e aos sábados, das 9h às 13h. Uma hora custa R$ 1,50 e duas horas, R$ 3. O pagamento pode ser feito pelo app SigaPay, por Pix ou nos parquímetros. Estacionar sem crédito dá multa de R$ 195,23 e cinco pontos na CNH."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/centro-de-ribeirao-ganha-50-vagas-da-area-azul-ate-janeiro/",
+      "imagem": "",
+      "foto": "midia/2026-12-07/centro-de-ribeirao-ganha-50-vagas-de-area-azul-ate-8-de-jane-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Centro de Ribeirão Preto, And Ribeirão 1980 / Wikimedia Commons, CC0",
+      "destaque": true
+    },
+    {
       "id": "2026-12-07-orquestra-sinfonica-de-ribeirao-faz-concerto-de-natal-no-the",
       "data": "2026-12-07",
       "editoria": "CULTURA",
