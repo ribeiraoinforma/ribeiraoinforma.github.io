@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-inmet-mantem-alerta-amarelo-de-chuva-forte-vento-e-granizo-e",
+      "data": "2026-12-08",
+      "editoria": "SERVIÇO",
+      "titulo": "Inmet mantém alerta amarelo de chuva forte, vento e granizo em Ribeirão nesta terça",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) mantém Ribeirão Preto e região em alerta amarelo, de perigo potencial, durante toda esta terça-feira (8), da 0h às 23h59.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) mantém Ribeirão Preto e região em alerta amarelo, de perigo potencial, durante toda esta terça-feira (8), da 0h às 23h59.",
+        "A previsão é de chuva de 20 a 30 milímetros por hora, ou até 50 milímetros no dia, com ventos de 40 a 60 km/h e possibilidade de granizo. Até sexta-feira (11), o acumulado pode passar de 90 milímetros.",
+        "Em caso de emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193). Evite ficar debaixo de árvores e não atravesse ruas alagadas."
+      ],
+      "fonte": "ACidade ON e Inmet",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-mantem-alerta-de-chuva-ventos-fortes-e-granizo-na-regiao/",
+      "imagem": "",
+      "foto": "midia/2026-12-08/inmet-mantem-alerta-amarelo-de-chuva-forte-vento-e-granizo-e-foto.jpg",
+      "credito_foto": "Arquivo: Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-08-usp-abre-inscricoes-para-1-500-vagas-com-a-nota-do-enem",
+      "data": "2026-12-08",
+      "editoria": "SERVIÇO",
+      "titulo": "USP abre inscrições para 1.500 vagas com a nota do Enem",
+      "resumo": "Começaram nesta terça-feira (8) as inscrições do Enem-USP 2027, que oferece 1.500 vagas em cursos de graduação da Universidade de São Paulo, incluindo o campus de Ribeirão Preto, para quem quer entrar usando a nota do Enem.",
+      "texto": [
+        "Começaram nesta terça-feira (8) as inscrições do Enem-USP 2027, que oferece 1.500 vagas em cursos de graduação da Universidade de São Paulo, incluindo o campus de Ribeirão Preto, para quem quer entrar usando a nota do Enem.",
+        "As inscrições vão até 8 de janeiro de 2027 e são feitas só pelo site da Fuvest. A taxa é de R$ 50. Pode participar quem já terminou o ensino médio ou vai terminar até a pré-matrícula."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/usp-abre-1-500-vagas-com-nota-do-enem-veja-como-participar/",
+      "imagem": "",
+      "foto": "midia/2026-12-08/usp-abre-inscricoes-para-1-500-vagas-com-a-nota-do-enem-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-07-centro-de-ribeirao-ganha-50-vagas-de-area-azul-ate-8-de-jane",
       "data": "2026-12-07",
       "editoria": "SERVIÇO",
