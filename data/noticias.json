@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-esquadrilha-da-fumaca-faz-show-gratuito-em-sertaozinho-neste",
+      "data": "2026-12-08",
+      "editoria": "LAZER",
+      "titulo": "Esquadrilha da Fumaça faz show gratuito em Sertãozinho neste sábado",
+      "resumo": "A Esquadrilha da Fumaça, da Força Aérea Brasileira (FAB), se apresenta de graça neste sábado (12), às 10h, no Parque Linear Urbano Guiomar Carvalho Benelli, em Sertãozinho, a cerca de 20 km de Ribeirão Preto.",
+      "texto": [
+        "A Esquadrilha da Fumaça, da Força Aérea Brasileira (FAB), se apresenta de graça neste sábado (12), às 10h, no Parque Linear Urbano Guiomar Carvalho Benelli, em Sertãozinho, a cerca de 20 km de Ribeirão Preto.",
+        "O show de acrobacias aéreas faz parte da festa pelos 130 anos de Sertãozinho, completados no último sábado (5). A entrada é livre."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/esquadrilha-da-fumaca-fara-show-gratuito-neste-sabado/",
+      "imagem": "",
+      "foto": "midia/2026-12-08/esquadrilha-da-fumaca-faz-show-gratuito-em-sertaozinho-neste-foto.jpg",
+      "credito_foto": "Arquivo: Titolivio de Oliveira / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-12",
+        "hora": "10h",
+        "local": "Parque Linear Urbano, Sertãozinho"
+      }
+    },
+    {
+      "id": "2026-12-08-camara-aprova-r-3-8-milhoes-para-reformar-as-pracas-xv-da-ba",
+      "data": "2026-12-08",
+      "editoria": "CIDADE",
+      "titulo": "Câmara aprova R$ 3,8 milhões para reformar as praças XV, da Bandeira e Carlos Gomes",
+      "resumo": "A Câmara de Ribeirão Preto aprovou nesta segunda-feira (7), por 19 votos a zero, o projeto da Prefeitura que abre crédito de R$ 3.820.500 para a reforma de praças. Segundo o vereador Franco Ferro (PP), o dinheiro vai para a requalificação das praças da Bandeira, XV de Novembro e Carlos Gomes, no Centro.",
+      "texto": [
+        "A Câmara de Ribeirão Preto aprovou nesta segunda-feira (7), por 19 votos a zero, o projeto da Prefeitura que abre crédito de R$ 3.820.500 para a reforma de praças. Segundo o vereador Franco Ferro (PP), o dinheiro vai para a requalificação das praças da Bandeira, XV de Novembro e Carlos Gomes, no Centro.",
+        "O recurso vem do Governo Federal, por contrato da Prefeitura com o Ministério das Cidades. A abertura do crédito era o passo que faltava para a Secretaria de Infraestrutura e Zeladoria usar a verba e começar a contratação das obras. Ainda não há data para o início."
+      ],
+      "fonte": "ACidade ON e Câmara Municipal",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/camara-aprova-38-milhoes-para-reforma-de-pracas-em-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-08/camara-aprova-r-3-8-milhoes-para-reformar-as-pracas-xv-da-ba-foto.jpg",
+      "credito_foto": "Praça XV: Eduardo Verderame / Wikimedia Commons, CC BY-SA 4.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-08-inmet-mantem-alerta-amarelo-de-chuva-forte-vento-e-granizo-e",
       "data": "2026-12-08",
       "editoria": "SERVIÇO",
