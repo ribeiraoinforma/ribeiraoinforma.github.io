@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-camara-vota-hoje-o-iptu-premiado-com-sorteio-de-moto-zero-pa",
+      "data": "2026-12-09",
+      "editoria": "CIDADE",
+      "titulo": "Câmara vota hoje o IPTU Premiado, com sorteio de moto zero para quem pagar em dia",
+      "resumo": "A Câmara de Ribeirão Preto vota nesta quarta-feira (9) o projeto da Prefeitura que cria o programa IPTU Premiado Ribeirão Preto 2027. Se aprovado, participam pessoas físicas e empresas que pagarem o IPTU de 2027 em dia, à vista ou parcelado. Ficam de fora imóveis com dívida de IPTU de anos anteriores, pendência judicial ou parcelamento atrasado.",
+      "texto": [
+        "A Câmara de Ribeirão Preto vota nesta quarta-feira (9) o projeto da Prefeitura que cria o programa IPTU Premiado Ribeirão Preto 2027. Se aprovado, participam pessoas físicas e empresas que pagarem o IPTU de 2027 em dia, à vista ou parcelado. Ficam de fora imóveis com dívida de IPTU de anos anteriores, pendência judicial ou parcelamento atrasado.",
+        "O texto prevê três sorteios em 2027, pela Loteria Federal ou outro método definido pela Prefeitura: em maio e em agosto, um televisor, um notebook e um tablet; em dezembro, uma moto zero quilômetro, só para quem quitar o imposto inteiro. A Prefeitura poderá buscar patrocínio, e o gasto máximo do orçamento municipal com prêmios é de R$ 40 mil."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/iptu-de-ribeirao-pode-dar-moto-zero-a-quem-pagar-em-dia/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/camara-vota-hoje-o-iptu-premiado-com-sorteio-de-moto-zero-pa-foto.jpg",
+      "credito_foto": "Palácio Rio Branco (Prefeitura): Leandro Maranghetti Lourenço / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-09-mis-recebe-exposicao-gratuita-de-miniaturas-de-casas-a-parti",
       "data": "2026-12-09",
       "editoria": "CULTURA",
