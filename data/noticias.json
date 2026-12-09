@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-fuvest-muda-a-segunda-fase-do-vestibular-menos-questoes-e-se",
+      "data": "2026-12-09",
+      "editoria": "SERVIÇO",
+      "titulo": "Fuvest muda a segunda fase do vestibular: menos questões e seis tipos de prova",
+      "resumo": "A Fuvest, que faz o vestibular da USP, anunciou nesta quarta-feira (9) mudanças na segunda fase do Vestibular 2028, que será aplicado em 2027. No primeiro dia, todos os candidatos farão a mesma prova, com oito questões discursivas de Linguagens (antes eram dez), além da redação.",
+      "texto": [
+        "A Fuvest, que faz o vestibular da USP, anunciou nesta quarta-feira (9) mudanças na segunda fase do Vestibular 2028, que será aplicado em 2027. No primeiro dia, todos os candidatos farão a mesma prova, com oito questões discursivas de Linguagens (antes eram dez), além da redação.",
+        "No segundo dia, as provas específicas deixam de ter 22 modelos e passam a ter seis, de acordo com a carreira escolhida, combinando áreas como Matemática, Ciências da Natureza e Ciências Humanas. A mudança vale também para quem quer estudar no campus da USP em Ribeirão Preto."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/fuvest-anuncia-mudancas-para-o-vestibular-de-2027/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/fuvest-muda-a-segunda-fase-do-vestibular-menos-questoes-e-se-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-09-casa-da-memoria-italiana-faz-concerto-di-natale-gratuito-nes",
+      "data": "2026-12-09",
+      "editoria": "CULTURA",
+      "titulo": "Casa da Memória Italiana faz Concerto di Natale gratuito nesta quinta (10)",
+      "resumo": "O Museu Casa da Memória Italiana, no Centro de Ribeirão Preto, realiza nesta quinta-feira (10), às 19h, a 11ª edição do Concerto di Natale, no jardim do casarão histórico. A entrada é gratuita, a apresentação dura cerca de 50 minutos e terá tradução em Libras. Se chover, o concerto muda para um local alternativo.",
+      "texto": [
+        "O Museu Casa da Memória Italiana, no Centro de Ribeirão Preto, realiza nesta quinta-feira (10), às 19h, a 11ª edição do Concerto di Natale, no jardim do casarão histórico. A entrada é gratuita, a apresentação dura cerca de 50 minutos e terá tradução em Libras. Se chover, o concerto muda para um local alternativo.",
+        "A regência é do maestro Alexandre Mazzer Perticarrari. No repertório estão clássicos natalinos italianos como \"Astro del ciel\" (Noite Feliz), \"Gesù Bambino\", \"O Santa Notte\" e \"Italia in Festa\"."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/casarao-recebe-concerto-gratuito-de-natal-nesta-quinta/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/casa-da-memoria-italiana-faz-concerto-di-natale-gratuito-nes-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-10",
+        "hora": "19h",
+        "local": "Museu Casa da Memória Italiana, Centro"
+      }
+    },
+    {
       "id": "2026-12-09-camara-vota-hoje-o-iptu-premiado-com-sorteio-de-moto-zero-pa",
       "data": "2026-12-09",
       "editoria": "CIDADE",
