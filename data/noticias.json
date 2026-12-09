@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-onde-encontrar-o-papai-noel-em-ribeirao-preto",
+      "data": "2026-12-09",
+      "editoria": "LAZER",
+      "titulo": "Onde encontrar o Papai Noel em Ribeirão Preto",
+      "resumo": "O Papai Noel está em shoppings, no Centro e em praças e parques de Ribeirão durante dezembro, com visitas gratuitas e programação natalina para as famílias. Algumas atrações seguem até a véspera de Natal.",
+      "texto": [
+        "O Papai Noel está em shoppings, no Centro e em praças e parques de Ribeirão durante dezembro, com visitas gratuitas e programação natalina para as famílias. Algumas atrações seguem até a véspera de Natal.",
+        "No Shopping Santa Úrsula, ele atende todo dia, das 14h às 20h, no Reino Encantado de Natal, com show de neve a cada 30 minutos. No Iguatemi, o trono fica no Piso Superior, de sexta a domingo. No Novo Shopping, a Casinha do Papai Noel recebe visitantes até o dia 24, e de 12 a 23 de dezembro há oficinas gratuitas de confeitaria e artesanato para as crianças, das 14h às 20h."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/onde-ver-o-papai-noel-em-ribeirao-preto-confira-o-roteiro-completo/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/onde-encontrar-o-papai-noel-em-ribeirao-preto-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Georgios Liakopoulos / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-09-ciclismo-de-base-de-ribeirao-e-pentacampeao-da-copa-sao-paul",
       "data": "2026-12-09",
       "editoria": "ESPORTE",
