@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-ciclismo-de-base-de-ribeirao-e-pentacampeao-da-copa-sao-paul",
+      "data": "2026-12-09",
+      "editoria": "ESPORTE",
+      "titulo": "Ciclismo de base de Ribeirão é pentacampeão da Copa São Paulo",
+      "resumo": "A Equipe de Base de Ciclismo de Ribeirão Preto conquistou o quinto título da Copa São Paulo ao vencer a última etapa, no domingo (6), em Barretos. O time somou 806 pontos nas cinco etapas, à frente de Brodowski (513) e Fernandópolis (478).",
+      "texto": [
+        "A Equipe de Base de Ciclismo de Ribeirão Preto conquistou o quinto título da Copa São Paulo ao vencer a última etapa, no domingo (6), em Barretos. O time somou 806 pontos nas cinco etapas, à frente de Brodowski (513) e Fernandópolis (478).",
+        "Na temporada, Ribeirão disputou cinco das 15 categorias e somou 39 pódios. Só na etapa final foram 12 pódios, com três vitórias. Os outros títulos vieram em 2016, 2017, 2018 e 2019."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/ciclismo-de-base-de-ribeirao-preto-e-pentacampeao-da-copa-sp/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/ciclismo-de-base-de-ribeirao-e-pentacampeao-da-copa-sao-paul-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa"
+    },
+    {
+      "id": "2026-12-09-enfermagem-do-santa-lydia-tera-jornada-de-30-horas-a-partir",
+      "data": "2026-12-09",
+      "editoria": "SAÚDE",
+      "titulo": "Enfermagem do Santa Lydia terá jornada de 30 horas a partir de março",
+      "resumo": "Enfermeiros e técnicos de enfermagem da Fundação Hospital Santa Lydia, em Ribeirão Preto, vão passar de 36 para 30 horas semanais a partir de março de 2027, sem redução de salário. A proposta foi feita pela Fundação ao Sindicato dos Enfermeiros do Estado de São Paulo (Seesp) na negociação coletiva e aceita pela entidade.",
+      "texto": [
+        "Enfermeiros e técnicos de enfermagem da Fundação Hospital Santa Lydia, em Ribeirão Preto, vão passar de 36 para 30 horas semanais a partir de março de 2027, sem redução de salário. A proposta foi feita pela Fundação ao Sindicato dos Enfermeiros do Estado de São Paulo (Seesp) na negociação coletiva e aceita pela entidade.",
+        "Para manter o atendimento, a FHSL prevê contratar novos profissionais. Até março, as equipes serão reorganizadas e os convênios com a Prefeitura, ajustados. A Fundação também conclui até 16 de dezembro a escala 5x2 (cinco dias de trabalho e dois de folga) em todas as áreas.",
+        "A FHSL administra cinco UPAs, dois hospitais e outras sete unidades de saúde na cidade. A redução da jornada é uma reivindicação antiga da categoria."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/saude/enfermagem-tera-jornada-reduzida-para-30-horas-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/enfermagem-do-santa-lydia-tera-jornada-de-30-horas-a-partir-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira / Wikimedia Commons, domínio público",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-09-fuvest-muda-a-segunda-fase-do-vestibular-menos-questoes-e-se",
       "data": "2026-12-09",
       "editoria": "SERVIÇO",
