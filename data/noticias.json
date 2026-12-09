@@ -1,6 +1,61 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-mis-recebe-exposicao-gratuita-de-miniaturas-de-casas-a-parti",
+      "data": "2026-12-09",
+      "editoria": "CULTURA",
+      "titulo": "MIS recebe exposição gratuita de miniaturas de casas a partir desta quinta (10)",
+      "resumo": "O Museu da Imagem e do Som (MIS) de Ribeirão Preto abre nesta quinta-feira (10), às 10h, a exposição \"Casas e Casos\", com miniaturas de casas feitas por diferentes artistas. Cada peça recria ambientes que remetem a histórias e memórias. A mostra é da ACAM Portinari, que administra o Museu Casa de Portinari, em Brodowski, com a Secretaria de Cultura e Turismo.",
+      "texto": [
+        "O Museu da Imagem e do Som (MIS) de Ribeirão Preto abre nesta quinta-feira (10), às 10h, a exposição \"Casas e Casos\", com miniaturas de casas feitas por diferentes artistas. Cada peça recria ambientes que remetem a histórias e memórias. A mostra é da ACAM Portinari, que administra o Museu Casa de Portinari, em Brodowski, com a Secretaria de Cultura e Turismo.",
+        "A entrada é gratuita. O MIS fica na rua Cerqueira César, 371, no Centro, e abre de terça a sexta, das 9h às 12h e das 14h às 17h. A exposição vai até 12 de março de 2027; o museu fecha de 21 de dezembro a 3 de janeiro."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto e ACidade ON",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/museu-da-imagem-e-do-som-de-ribeirao-preto-recebe-a-exposicao-de-miniaturas-casas-e-casos",
+      "imagem": "",
+      "foto": "midia/2026-12-09/mis-recebe-exposicao-gratuita-de-miniaturas-de-casas-a-parti-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa",
+      "evento": {
+        "data": "2026-12-10",
+        "fim": "2027-03-12",
+        "hora": "ter a sex, 9h-12h e 14h-17h",
+        "local": "MIS, rua Cerqueira César, 371, Centro"
+      }
+    },
+    {
+      "id": "2026-12-09-prefeitura-abre-selecao-para-professores-de-libras-guia-inte",
+      "data": "2026-12-09",
+      "editoria": "SERVIÇO",
+      "titulo": "Prefeitura abre seleção para professores de Libras, guia-intérpretes e AEE",
+      "resumo": "A Secretaria Municipal da Educação abriu dois processos seletivos simplificados para cadastro reserva e contratação temporária na Educação Especial e Inclusiva da rede municipal. O Edital nº 002/2026 é para guia-intérprete, professor intérprete com domínio em Libras e professor surdo com domínio em Libras. O Edital nº 003/2026 é para o Atendimento Educacional Especializado (AEE).",
+      "texto": [
+        "A Secretaria Municipal da Educação abriu dois processos seletivos simplificados para cadastro reserva e contratação temporária na Educação Especial e Inclusiva da rede municipal. O Edital nº 002/2026 é para guia-intérprete, professor intérprete com domínio em Libras e professor surdo com domínio em Libras. O Edital nº 003/2026 é para o Atendimento Educacional Especializado (AEE).",
+        "As inscrições são gratuitas, vão até as 23h59 de 14 de dezembro e são feitas no site da Prefeitura, na página da Educação. A classificação é por tempo de experiência na função. Os editais completos estão no Diário Oficial de 4 de dezembro."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-de-ribeirao-preto-abre-processo-seletivo-para-professores-de-libras-guia-interpretes-e-at",
+      "imagem": "",
+      "foto": "midia/2026-12-09/prefeitura-abre-selecao-para-professores-de-libras-guia-inte-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa"
+    },
+    {
+      "id": "2026-12-09-cadastro-unico-fica-fora-do-ar-nesta-sexta-feira-11-em-ribei",
+      "data": "2026-12-09",
+      "editoria": "SERVIÇO",
+      "titulo": "Cadastro Único fica fora do ar nesta sexta-feira (11) em Ribeirão",
+      "resumo": "Os serviços do Cadastro Único (CadÚnico) em Ribeirão Preto vão funcionar só em parte nesta sexta-feira (11), por causa de uma manutenção programada nos sistemas da Dataprev, que vale para todo o país. Inclusão de famílias, atualização do cadastro e consultas ficam suspensas até segunda-feira (14), quando o sistema volta a partir das 8h.",
+      "texto": [
+        "Os serviços do Cadastro Único (CadÚnico) em Ribeirão Preto vão funcionar só em parte nesta sexta-feira (11), por causa de uma manutenção programada nos sistemas da Dataprev, que vale para todo o país. Inclusão de famílias, atualização do cadastro e consultas ficam suspensas até segunda-feira (14), quando o sistema volta a partir das 8h.",
+        "Na sexta, a Central Administrativa de Benefícios Sociais (CABS), da Secretaria de Assistência Social, atende presencialmente só para orientações e dúvidas. Quem precisa atualizar o cadastro para programas como o Bolsa Família deve se programar para a semana que vem."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/sistema-do-cadastro-unico-ficara-indisponivel-nesta-sexta-feira-11",
+      "imagem": "",
+      "foto": "midia/2026-12-09/cadastro-unico-fica-fora-do-ar-nesta-sexta-feira-11-em-ribei-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa",
+      "destaque": true
+    },
+    {
       "id": "2026-12-08-ney-matogrosso-volta-a-ribeirao-com-o-show-bloco-na-rua-no-d",
       "data": "2026-12-08",
       "editoria": "CULTURA",
