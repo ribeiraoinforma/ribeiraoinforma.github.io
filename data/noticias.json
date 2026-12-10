@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-iptu-2027-de-ribeirao-chega-por-e-carta-no-lugar-do-carne",
+      "data": "2026-12-09",
+      "editoria": "SERVIÇO",
+      "titulo": "IPTU 2027 de Ribeirão chega por e-Carta, no lugar do carnê",
+      "resumo": "A Prefeitura de Ribeirão Preto vai trocar o carnê do IPTU pela e-Carta, que os Correios começam a entregar na segunda quinzena de dezembro. São 365.818 lançamentos para 2027; 326.326 documentos irão pela e-Carta e outros 39.492 ficarão só no formato digital. A e-Carta traz a guia da cota única e as opções de parcelamento, além de um QR Code para aderir ao IPTU Digital a partir de 2028.",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto vai trocar o carnê do IPTU pela e-Carta, que os Correios começam a entregar na segunda quinzena de dezembro. São 365.818 lançamentos para 2027; 326.326 documentos irão pela e-Carta e outros 39.492 ficarão só no formato digital. A e-Carta traz a guia da cota única e as opções de parcelamento, além de um QR Code para aderir ao IPTU Digital a partir de 2028.",
+        "O imposto terá correção de 4,63% pelo IPCA. Quem pagar à vista tem 10% de desconto; também dá para parcelar em até 12 vezes. A cota única e a primeira parcela vencem em 11 de janeiro de 2027."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/ribeirao-preto-muda-formato-de-entrega-do-iptu-2027/",
+      "imagem": "",
+      "foto": "midia/2026-12-09/iptu-2027-de-ribeirao-chega-por-e-carta-no-lugar-do-carne-foto.jpg",
+      "credito_foto": "Leandro Maranghetti Lourenço / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-09-onde-encontrar-o-papai-noel-em-ribeirao-preto",
       "data": "2026-12-09",
       "editoria": "LAZER",
