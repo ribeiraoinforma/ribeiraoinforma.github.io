@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-bonfim-paulista-pode-ficar-sem-agua-ate-a-meia-noite-desta-q",
+      "data": "2026-12-10",
+      "editoria": "SERVIÇO",
+      "titulo": "Bonfim Paulista pode ficar sem água até a meia-noite desta quinta (10)",
+      "resumo": "A Saerp atualizou a previsão do conserto de um equipamento do Poço Bonfim III, e moradores da região de Bonfim Paulista podem ficar sem água até o fim da noite desta quinta-feira (10). O sistema está parcialmente parado, com término do reparo previsto para as 24h. Depois disso, o abastecimento volta aos poucos.",
+      "texto": [
+        "A Saerp atualizou a previsão do conserto de um equipamento do Poço Bonfim III, e moradores da região de Bonfim Paulista podem ficar sem água até o fim da noite desta quinta-feira (10). O sistema está parcialmente parado, com término do reparo previsto para as 24h. Depois disso, o abastecimento volta aos poucos.",
+        "Se o seu bairro tiver falha no abastecimento, ligue para a Saerp no 0800 115 0115. A secretaria também tem caminhões-pipa para casos de falta de água na rede pública."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/falta-dagua-pode-ir-ate-o-fim-da-noite-em-bonfim-paulista/",
+      "imagem": "",
+      "foto": "midia/2026-12-10/bonfim-paulista-pode-ficar-sem-agua-ate-a-meia-noite-desta-q-foto.jpg",
+      "credito_foto": "Imagem ilustrativa (CC0)"
+    },
+    {
       "id": "2026-12-10-aprovado-quem-pagar-o-iptu-em-dia-vai-concorrer-a-moto-0-km",
       "data": "2026-12-10",
       "editoria": "POLÍTICA",
