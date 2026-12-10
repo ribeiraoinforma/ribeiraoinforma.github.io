@@ -1,6 +1,49 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-cultura-em-movimento-tem-duas-edicoes-gratuitas-neste-fim-de",
+      "data": "2026-12-10",
+      "editoria": "CULTURA",
+      "titulo": "Cultura em Movimento tem duas edições gratuitas neste fim de semana",
+      "resumo": "O projeto da Secretaria da Cultura e Turismo vai a dois bairros de Ribeirão Preto. No sábado (12), das 16h às 20h30, a programação é na Praça Joaquim Nogueira, no Recreio Anhanguera, com o Ponto de Cultura Casa da Praça: tem show de samba reggae do grupo Raiz Cultura e a intervenção Subalterno, do Grupo Subterrâneo, com dança urbana, circo e poesia.",
+      "texto": [
+        "O projeto da Secretaria da Cultura e Turismo vai a dois bairros de Ribeirão Preto. No sábado (12), das 16h às 20h30, a programação é na Praça Joaquim Nogueira, no Recreio Anhanguera, com o Ponto de Cultura Casa da Praça: tem show de samba reggae do grupo Raiz Cultura e a intervenção Subalterno, do Grupo Subterrâneo, com dança urbana, circo e poesia.",
+        "No domingo (13), das 10h às 14h, o evento chega ao Parque Ribeirão Preto, na praça entre as ruas Professor Renato Jardim e Emílio Gullaci e a avenida dos Andradas, com atividades artísticas, recreação e feira de artesanato. Essa edição tinha sido adiada pela previsão de chuva."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/cultura-em-movimento-tera-duas-edicoes-neste-fim-de-semana-em-ribeirao-preto",
+      "imagem": "",
+      "foto": "midia/2026-12-10/cultura-em-movimento-tem-duas-edicoes-gratuitas-neste-fim-de-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa",
+      "evento": {
+        "data": "2026-12-12",
+        "fim": "2026-12-13",
+        "hora": "sáb 16h; dom 10h",
+        "local": "Recreio Anhanguera e Parque Ribeirão Preto"
+      }
+    },
+    {
+      "id": "2026-12-10-encontro-de-pets-de-natal-tem-caminhada-e-feira-de-adocao-no",
+      "data": "2026-12-10",
+      "editoria": "LAZER",
+      "titulo": "Encontro de pets de Natal tem caminhada e feira de adoção no domingo (13)",
+      "resumo": "O Super Encontrinho de Pets especial de Natal terá duas programações em Ribeirão Preto neste domingo (13). Às 8h, o encontro dos cães caramelos é na Praça XV de Novembro, no Centro, com feira criativa e feira de adoção de cães da Gerência de Bem-Estar Animal da Prefeitura. Às 17h, é a vez dos Shih Tzus, no Shopping Santa Úrsula.",
+      "texto": [
+        "O Super Encontrinho de Pets especial de Natal terá duas programações em Ribeirão Preto neste domingo (13). Às 8h, o encontro dos cães caramelos é na Praça XV de Novembro, no Centro, com feira criativa e feira de adoção de cães da Gerência de Bem-Estar Animal da Prefeitura. Às 17h, é a vez dos Shih Tzus, no Shopping Santa Úrsula.",
+        "Nos dois encontros haverá a cãominhada com os pets e os tutores e sorteio de brindes."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/ribeirao-recebe-super-encontrinho-de-pets-especial-de-natal-neste-domingo-13",
+      "imagem": "",
+      "foto": "midia/2026-12-10/encontro-de-pets-de-natal-tem-caminhada-e-feira-de-adocao-no-foto.jpg",
+      "credito_foto": "Eduardo Verderame / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-13",
+        "hora": "8h e 17h",
+        "local": "Praça XV de Novembro e Shopping Santa Úrsula"
+      }
+    },
+    {
       "id": "2026-12-10-nascimentos-voltam-a-subir-em-ribeirao-e-maes-com-30-anos-ou",
       "data": "2026-12-10",
       "editoria": "CIDADE",
