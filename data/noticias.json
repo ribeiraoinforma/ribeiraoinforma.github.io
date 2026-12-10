@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-nascimentos-voltam-a-subir-em-ribeirao-e-maes-com-30-anos-ou",
+      "data": "2026-12-10",
+      "editoria": "CIDADE",
+      "titulo": "Nascimentos voltam a subir em Ribeirão, e mães com 30 anos ou mais são maioria",
+      "resumo": "Ribeirão Preto registrou 7.145 bebês nascidos vivos em 2025, contra 7.030 em 2024, alta de 1,6% depois de dois anos seguidos de queda. Os dados são das Estatísticas do Registro Civil, divulgadas pelo IBGE na quarta-feira (9). Mais da metade dos bebês (3.728, ou 52,2%) são filhos de mulheres com 30 anos ou mais; no Brasil, essa fatia é de 39,6%.",
+      "texto": [
+        "Ribeirão Preto registrou 7.145 bebês nascidos vivos em 2025, contra 7.030 em 2024, alta de 1,6% depois de dois anos seguidos de queda. Os dados são das Estatísticas do Registro Civil, divulgadas pelo IBGE na quarta-feira (9). Mais da metade dos bebês (3.728, ou 52,2%) são filhos de mulheres com 30 anos ou mais; no Brasil, essa fatia é de 39,6%.",
+        "A cidade também teve leve queda nas mortes: foram 5.077 óbitos em 2025, 49 a menos que no ano anterior. No país, os nascimentos subiram 3%, mas o total segue 14,7% abaixo da média de 2015 a 2019."
+      ],
+      "fonte": "ACidade ON, com dados do IBGE",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/numero-de-bebes-cresce-e-maes-acima-dos-30-ja-sao-maioria/",
+      "imagem": "",
+      "foto": "midia/2026-12-10/nascimentos-voltam-a-subir-em-ribeirao-e-maes-com-30-anos-ou-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa"
+    },
+    {
       "id": "2026-12-09-iptu-2027-de-ribeirao-chega-por-e-carta-no-lugar-do-carne",
       "data": "2026-12-09",
       "editoria": "SERVIÇO",
