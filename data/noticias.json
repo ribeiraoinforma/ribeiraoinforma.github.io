@@ -1,6 +1,119 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-pista-de-atletismo-da-cava-do-bosque-comeca-a-ser-reformada",
+      "data": "2026-12-10",
+      "editoria": "ESPORTE",
+      "titulo": "Pista de atletismo da Cava do Bosque começa a ser reformada",
+      "resumo": "A Prefeitura começou nesta quinta-feira (10) a reforma da pista de atletismo Professor Geraldo de Pádua Melo, no Complexo Esportivo da Cava do Bosque. O investimento é de R$ 2,4 milhões, e o prazo é de 180 dias.",
+      "texto": [
+        "A Prefeitura começou nesta quinta-feira (10) a reforma da pista de atletismo Professor Geraldo de Pádua Melo, no Complexo Esportivo da Cava do Bosque. O investimento é de R$ 2,4 milhões, e o prazo é de 180 dias.",
+        "A obra inclui sistema de drenagem, nova base de concreto, piso sintético e demarcação das raias, para melhorar o treino de atletas profissionais, amadores e de quem pratica atividade física."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-inicia-obras-de-reforma-da-pista-de-atletismo-da-cava-do-bosque",
+      "imagem": "",
+      "foto": "midia/2026-12-10/pista-de-atletismo-da-cava-do-bosque-comeca-a-ser-reformada-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa"
+    },
+    {
+      "id": "2026-12-10-concerto-dos-meninos-cantores-nas-janelas-do-edificio-meira",
+      "data": "2026-12-10",
+      "editoria": "CULTURA",
+      "titulo": "Concerto dos Meninos Cantores nas janelas do Edifício Meira Júnior é neste domingo (13)",
+      "resumo": "A 29ª edição do concerto de Natal dos Meninos Cantores da Cia. Minaz será neste domingo (13), às 20h, nas janelas do Edifício Meira Júnior, em frente à Choperia Pinguim, no Centro. A entrada é gratuita.",
+      "texto": [
+        "A 29ª edição do concerto de Natal dos Meninos Cantores da Cia. Minaz será neste domingo (13), às 20h, nas janelas do Edifício Meira Júnior, em frente à Choperia Pinguim, no Centro. A entrada é gratuita.",
+        "São cerca de 200 vozes dos corais infantis e juvenis da Cia. Minaz, com solistas, instrumentistas e participação do Papai Noel. O concerto tem direção artística de Gisele Ganade e é feito com a Secretaria da Cultura e Turismo."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/tradicional-concerto-natalino-dos-meninos-cantores-da-cia-minaz-chega-a-29a-edicao-em-ribeirao-preto",
+      "imagem": "",
+      "foto": "midia/2026-12-10/concerto-dos-meninos-cantores-nas-janelas-do-edificio-meira-foto.jpg",
+      "credito_foto": "Edifício Meira Júnior (Pinguim): Luiz Xavier Estradeiro / Wikimedia Commons, CC BY 3.0",
+      "evento": {
+        "data": "2026-12-13",
+        "hora": "20h",
+        "local": "Edifício Meira Júnior (Pinguim), Centro"
+      }
+    },
+    {
+      "id": "2026-12-10-cesta-de-natal-dos-alunos-da-rede-municipal-tem-repescagem-n",
+      "data": "2026-12-10",
+      "editoria": "EDUCAÇÃO",
+      "titulo": "Cesta de Natal dos alunos da rede municipal tem repescagem nesta sexta (11)",
+      "resumo": "As famílias de alunos da rede municipal que ainda não retiraram a Cesta de Natal têm uma nova chance nesta sexta-feira (11), das 7h às 18h, na EMEF Prof. Alfeu Luiz Gasparini. A entrega começou na segunda (7), em 21 escolas.",
+      "texto": [
+        "As famílias de alunos da rede municipal que ainda não retiraram a Cesta de Natal têm uma nova chance nesta sexta-feira (11), das 7h às 18h, na EMEF Prof. Alfeu Luiz Gasparini. A entrega começou na segunda (7), em 21 escolas.",
+        "Os pais ou responsáveis devem levar o voucher e os documentos de identificação do estudante e de quem vai retirar. Quem não tiver o comprovante deve procurar a direção da escola do aluno."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-realiza-repescagem-para-entrega-das-cestas-de-natal-aos-alunos-da-rede-municipal-nesta-se",
+      "imagem": "",
+      "foto": "midia/2026-12-10/cesta-de-natal-dos-alunos-da-rede-municipal-tem-repescagem-n-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa"
+    },
+    {
+      "id": "2026-12-10-praca-xv-tem-teste-rapido-de-hiv-e-autoteste-gratis-nesta-se",
+      "data": "2026-12-10",
+      "editoria": "SAÚDE",
+      "titulo": "Praça XV tem teste rápido de HIV e autoteste grátis nesta sexta (11)",
+      "resumo": "A Secretaria da Saúde faz testes rápidos de HIV e de outras infecções sexualmente transmissíveis nesta sexta-feira (11), das 10h às 14h, na Praça XV de Novembro, no Centro. Quem passar também pode levar um autoteste de HIV, preservativos e gel lubrificante.",
+      "texto": [
+        "A Secretaria da Saúde faz testes rápidos de HIV e de outras infecções sexualmente transmissíveis nesta sexta-feira (11), das 10h às 14h, na Praça XV de Novembro, no Centro. Quem passar também pode levar um autoteste de HIV, preservativos e gel lubrificante.",
+        "A equipe vai orientar sobre sexo seguro e sobre a PEP e a PrEP, as profilaxias pós e pré-exposição ao vírus. A ação faz parte da campanha estadual Fique Sabendo, do Dezembro Vermelho."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/praca-xv-recebe-acao-de-testagem-de-hiv-e-distribuicao-de-autotestes-nesta-sexta-feira-11",
+      "imagem": "",
+      "foto": "midia/2026-12-10/praca-xv-tem-teste-rapido-de-hiv-e-autoteste-gratis-nesta-se-foto.jpg",
+      "credito_foto": "Eduardo Verderame / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-11",
+        "hora": "10h às 14h",
+        "local": "Praça XV de Novembro"
+      }
+    },
+    {
+      "id": "2026-12-10-domingo-na-ciclofaixa-volta-a-ligar-os-parques-raya-e-curupi",
+      "data": "2026-12-10",
+      "editoria": "ESPORTE",
+      "titulo": "Domingo na Ciclofaixa volta a ligar os parques Raya e Curupira a partir deste domingo (13)",
+      "resumo": "O programa Domingo na Ciclofaixa volta a ter o percurso completo, de cerca de 6 km, entre o Parque Dr. Luis Carlos Raya e o Parque Curupira, a partir deste domingo (13). O trecho tinha sido interrompido pela obra de troca de um interceptor de esgoto na avenida Maurílio Biagi, que terminou.",
+      "texto": [
+        "O programa Domingo na Ciclofaixa volta a ter o percurso completo, de cerca de 6 km, entre o Parque Dr. Luis Carlos Raya e o Parque Curupira, a partir deste domingo (13). O trecho tinha sido interrompido pela obra de troca de um interceptor de esgoto na avenida Maurílio Biagi, que terminou.",
+        "A ciclofaixa funciona todo domingo, das 7h às 13h, de graça, para pedalar, caminhar e correr. Há também um espaço para assessorias de corrida na avenida Maurílio Biagi."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/domingo-na-ciclofaixa-volta-a-ligar-os-parques-raya-e-curupira-a-partir-deste-domingo-13",
+      "imagem": "",
+      "foto": "midia/2026-12-10/domingo-na-ciclofaixa-volta-a-ligar-os-parques-raya-e-curupi-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa",
+      "evento": {
+        "data": "2026-12-13",
+        "hora": "7h às 13h",
+        "local": "Parques Raya e Curupira"
+      }
+    },
+    {
+      "id": "2026-12-10-casos-graves-de-covid-sobem-em-ribeirao-e-saude-pede-vacinac",
+      "data": "2026-12-10",
+      "editoria": "SAÚDE",
+      "titulo": "Casos graves de Covid sobem em Ribeirão, e Saúde pede vacinação de idosos e crianças",
+      "resumo": "Ribeirão Preto registrou 20 casos de SRAG (síndrome respiratória aguda grave) por Covid-19 em novembro, o maior número do ano e quase o triplo de outubro, que teve sete. Em dezembro, já são oito casos até o dia 6. Desde janeiro, a cidade soma 75 casos graves e seis mortes, todas de pessoas com mais de 70 anos; em 2025, no mesmo período, foram 145 casos e 16 mortes.",
+      "texto": [
+        "Ribeirão Preto registrou 20 casos de SRAG (síndrome respiratória aguda grave) por Covid-19 em novembro, o maior número do ano e quase o triplo de outubro, que teve sete. Em dezembro, já são oito casos até o dia 6. Desde janeiro, a cidade soma 75 casos graves e seis mortes, todas de pessoas com mais de 70 anos; em 2025, no mesmo período, foram 145 casos e 16 mortes.",
+        "Sete em cada dez casos são de pessoas com 60 anos ou mais, e 11 foram em crianças menores de cinco anos. A Secretaria da Saúde pede que quem está com a dose atrasada procure uma das 39 salas de vacinação antes das festas; idosos devem tomar a vacina a cada seis meses. UPAs e UBSs fazem teste de Covid. Com falta de ar, cansaço forte ou febre que não passa, procure atendimento."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/saude-alerta-para-aumento-de-casos-graves-de-covid-19-em-ribeirao-preto-e-reforca-importancia-da-vac",
+      "imagem": "",
+      "foto": "midia/2026-12-10/casos-graves-de-covid-sobem-em-ribeirao-e-saude-pede-vacinac-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-10-governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pel",
       "data": "2026-12-10",
       "editoria": "ESTADO",
