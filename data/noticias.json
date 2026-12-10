@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-aprovado-quem-pagar-o-iptu-em-dia-vai-concorrer-a-moto-0-km",
+      "data": "2026-12-10",
+      "editoria": "POLÍTICA",
+      "titulo": "Aprovado: quem pagar o IPTU em dia vai concorrer a moto 0 km e eletrônicos em 2027",
+      "resumo": "A Câmara de Ribeirão Preto aprovou na quarta-feira (9), por 20 votos a 0, o IPTU Premiado 2027, proposto pelo prefeito Ricardo Silva (PSD). O projeto segue para sanção. Serão três sorteios: em maio e em agosto, um televisor, um notebook e um tablet em cada; em dezembro, uma moto 0 km. A Prefeitura pode gastar até R$ 40 mil com os prêmios e buscar patrocínio de empresas.",
+      "texto": [
+        "A Câmara de Ribeirão Preto aprovou na quarta-feira (9), por 20 votos a 0, o IPTU Premiado 2027, proposto pelo prefeito Ricardo Silva (PSD). O projeto segue para sanção. Serão três sorteios: em maio e em agosto, um televisor, um notebook e um tablet em cada; em dezembro, uma moto 0 km. A Prefeitura pode gastar até R$ 40 mil com os prêmios e buscar patrocínio de empresas.",
+        "Podem participar pessoas e empresas que pagam o IPTU de 2027, à vista ou parcelado. Para os sorteios de maio e agosto, as parcelas vencidas precisam estar pagas até o último dia útil do mês anterior; para a moto, todo o IPTU de 2027 tem que estar quitado até a última parcela. Ficam de fora imóveis com dívidas de anos anteriores, com parcelamentos atrasados ou isentos de IPTU."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/pagou-iptu-em-dia-ribeirao-aprova-sorteio-de-moto-0-km-e-eletronicos-para-2027/",
+      "imagem": "",
+      "foto": "midia/2026-12-10/aprovado-quem-pagar-o-iptu-em-dia-vai-concorrer-a-moto-0-km-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa",
+      "notificar": true,
+      "destaque": true
+    },
+    {
+      "id": "2026-12-10-alerta-laranja-ribeirao-pode-ter-temporal-com-ventos-de-ate",
+      "data": "2026-12-10",
+      "editoria": "TEMPO",
+      "titulo": "Alerta laranja: Ribeirão pode ter temporal com ventos de até 100 km/h nesta quinta (10)",
+      "resumo": "O Inmet colocou todo o estado de São Paulo, incluindo a região de Ribeirão Preto, em alerta laranja (perigo) para tempestade nesta quinta-feira (10). A previsão é de chuva de 30 a 60 mm por hora, ou até 100 mm no dia, e rajadas de vento de 60 a 100 km/h. Há risco de falta de energia, queda de galhos e árvores, alagamentos e raios.",
+      "texto": [
+        "O Inmet colocou todo o estado de São Paulo, incluindo a região de Ribeirão Preto, em alerta laranja (perigo) para tempestade nesta quinta-feira (10). A previsão é de chuva de 30 a 60 mm por hora, ou até 100 mm no dia, e rajadas de vento de 60 a 100 km/h. Há risco de falta de energia, queda de galhos e árvores, alagamentos e raios.",
+        "Durante as rajadas, não fique embaixo de árvores e não estacione perto de torres de transmissão e placas. Se possível, desligue os aparelhos elétricos. Em emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193)."
+      ],
+      "fonte": "ACidade ON, com dados do Inmet",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-alerta-para-chuva-e-ventos-de-ate-100-km-h-no-estado-de-sp/",
+      "imagem": "",
+      "foto": "midia/2026-12-10/alerta-laranja-ribeirao-pode-ter-temporal-com-ventos-de-ate-foto.jpg",
+      "credito_foto": "Ribeirão Preto em dia de chuva (arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true
+    },
+    {
       "id": "2026-12-10-cultura-em-movimento-tem-duas-edicoes-gratuitas-neste-fim-de",
       "data": "2026-12-10",
       "editoria": "CULTURA",
