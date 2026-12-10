@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pel",
+      "data": "2026-12-10",
+      "editoria": "ESTADO",
+      "titulo": "Governo de SP decreta emergência em 10 cidades atingidas pelas chuvas",
+      "resumo": "O governo de São Paulo decretou situação de emergência em dez municípios afetados pelas chuvas fortes dos dias 6 e 7 de dezembro. O Decreto 71.079 foi publicado nesta quinta-feira (10) no Diário Oficial e vale por 180 dias.",
+      "texto": [
+        "O governo de São Paulo decretou situação de emergência em dez municípios afetados pelas chuvas fortes dos dias 6 e 7 de dezembro. O Decreto 71.079 foi publicado nesta quinta-feira (10) no Diário Oficial e vale por 180 dias.",
+        "A medida abrange Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d'Oeste e Sumaré. Os órgãos estaduais devem apoiar a população dessas cidades junto com a Defesa Civil do estado. Ribeirão Preto não está na lista."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/sp-decreta-emergencia-em-10-cidades-apos-fortes-chuvas/",
+      "imagem": "",
+      "foto": "midia/2026-12-10/governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pel-foto.jpg",
+      "credito_foto": "Palácio dos Bandeirantes: Mike Peel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-10-bonfim-paulista-pode-ficar-sem-agua-ate-a-meia-noite-desta-q",
       "data": "2026-12-10",
       "editoria": "SERVIÇO",
