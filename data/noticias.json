@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-supermercados-da-regiao-de-ribeirao-tem-quase-3-mil-vagas-ab",
+      "data": "2026-12-11",
+      "editoria": "EMPREGO",
+      "titulo": "Supermercados da região de Ribeirão têm quase 3 mil vagas abertas",
+      "resumo": "Os supermercados da regional de Ribeirão Preto somam 2.906 vagas de emprego abertas, segundo a Pesquisa de Gestão de Pessoas e Empregabilidade 2026, da Apas (Associação Paulista de Supermercados). Para atrair e segurar funcionários, 51% das lojas fazem recrutamento interno, 35% oferecem plano de carreira e promoção, 30% pagam acima da média do mercado e 28% investem em treinamento. A maior dificuldade, citada por 65% delas, é montar equipe para os fins de semana.",
+      "texto": [
+        "Os supermercados da regional de Ribeirão Preto somam 2.906 vagas de emprego abertas, segundo a Pesquisa de Gestão de Pessoas e Empregabilidade 2026, da Apas (Associação Paulista de Supermercados). Para atrair e segurar funcionários, 51% das lojas fazem recrutamento interno, 35% oferecem plano de carreira e promoção, 30% pagam acima da média do mercado e 28% investem em treinamento. A maior dificuldade, citada por 65% delas, é montar equipe para os fins de semana.",
+        "Em agosto de 2026, o setor tinha 52.448 trabalhadores com carteira assinada na regional, 1,7% a mais que um ano antes, com 852 postos novos. Quem procura emprego pode deixar o currículo direto nas lojas e nos sites das redes de supermercados."
+      ],
+      "fonte": "ACidade ON / Apas",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/sobram-vagas-supermercados-de-ribeirao-preto-precisam-de-quase-3-mil-trabalhadores/",
+      "imagem": "",
+      "foto": "midia/2026-12-11/supermercados-da-regiao-de-ribeirao-tem-quase-3-mil-vagas-ab-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Senado Federal / Wikimedia Commons, CC BY 2.0"
+    },
+    {
       "id": "2026-12-11-caminhao-cegonha-derruba-fiacao-de-semaforo-e-bloqueia-cruza",
       "data": "2026-12-11",
       "editoria": "CIDADE",
