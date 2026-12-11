@@ -1,6 +1,56 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-caminhao-cegonha-derruba-fiacao-de-semaforo-e-bloqueia-cruza",
+      "data": "2026-12-11",
+      "editoria": "CIDADE",
+      "titulo": "Caminhão-cegonha derruba fiação de semáforo e bloqueia cruzamento na zona Sul",
+      "resumo": "Um caminhão-cegonha derrubou a fiação do semáforo no cruzamento das avenidas Antônio Diederichsen e Portugal, na zona Sul de Ribeirão Preto, na manhã desta sexta-feira (11). O trânsito entre as duas avenidas precisou ser interrompido nos dois sentidos, e houve lentidão na região.",
+      "texto": [
+        "Um caminhão-cegonha derrubou a fiação do semáforo no cruzamento das avenidas Antônio Diederichsen e Portugal, na zona Sul de Ribeirão Preto, na manhã desta sexta-feira (11). O trânsito entre as duas avenidas precisou ser interrompido nos dois sentidos, e houve lentidão na região.",
+        "Agentes da RP Mobi foram ao local para sinalizar o trecho e orientar os desvios até o conserto da fiação e a liberação da via. Se puder, evite a região e busque caminhos alternativos."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/caminhao-derruba-fios-e-bloqueia-cruzamento-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-11/caminhao-cegonha-derruba-fiacao-de-semaforo-e-bloqueia-cruza-foto.jpg",
+      "credito_foto": "Ilustração Ribeirão Informa"
+    },
+    {
+      "id": "2026-12-11-inmet-poe-ribeirao-preto-em-alerta-de-tempestade-nesta-sexta",
+      "data": "2026-12-11",
+      "editoria": "SERVIÇO",
+      "titulo": "Inmet põe Ribeirão Preto em alerta de tempestade nesta sexta (11)",
+      "resumo": "O Inmet (Instituto Nacional de Meteorologia) emitiu alerta amarelo, de perigo potencial, para tempestades em Ribeirão Preto e em todo o interior paulista nesta sexta-feira (11), válido até as 23h59. A previsão é de chuva de 20 a 30 milímetros por hora, com até 50 mm no dia, ventos de 40 a 60 km/h e possibilidade de granizo, com a chegada de uma frente fria.",
+      "texto": [
+        "O Inmet (Instituto Nacional de Meteorologia) emitiu alerta amarelo, de perigo potencial, para tempestades em Ribeirão Preto e em todo o interior paulista nesta sexta-feira (11), válido até as 23h59. A previsão é de chuva de 20 a 30 milímetros por hora, com até 50 mm no dia, ventos de 40 a 60 km/h e possibilidade de granizo, com a chegada de uma frente fria.",
+        "Há risco de queda de galhos, cortes de energia e alagamentos pontuais. Em temporal, evite se abrigar debaixo de árvores, não estacione perto de torres e placas e não atravesse ruas alagadas. Emergências: Defesa Civil, 199, e Corpo de Bombeiros, 193."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/alerta-do-inmet-frente-fria-chega-ao-interior-de-sp-e-aumenta-o-risco-de-temporais/",
+      "imagem": "",
+      "foto": "midia/2026-12-11/inmet-poe-ribeirao-preto-em-alerta-de-tempestade-nesta-sexta-foto.jpg",
+      "credito_foto": "M. A. Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-11-pitty-roupa-nova-quebra-nozes-e-esquadrilha-da-fumaca-o-que",
+      "data": "2026-12-11",
+      "editoria": "AGENDA",
+      "titulo": "Pitty, Roupa Nova, Quebra-Nozes e Esquadrilha da Fumaça: o que fazer em Ribeirão neste fim de semana",
+      "resumo": "Sexta (11): Padre Patrick apresenta a comédia \"Pecado é Não Rir\" às 20h no Theatro Pedro II; a Feira AFIM de artesanato abre às 17h no Sesc (Centro), de graça; e a peça \"A Solidão do Feio\", sobre Lima Barreto, fica em cartaz até domingo no Teatro do Sesi (20h na sexta e no sábado, 18h no domingo, grátis com reserva).",
+      "texto": [
+        "Sexta (11): Padre Patrick apresenta a comédia \"Pecado é Não Rir\" às 20h no Theatro Pedro II; a Feira AFIM de artesanato abre às 17h no Sesc (Centro), de graça; e a peça \"A Solidão do Feio\", sobre Lima Barreto, fica em cartaz até domingo no Teatro do Sesi (20h na sexta e no sábado, 18h no domingo, grátis com reserva).",
+        "Sábado (12): Pitty toca no CHF Espaço Cultural (portões às 20h), Roupa Nova se apresenta no Multiplan Hall, Moacyr Franco no Alcans Hall (21h) e Léo Magalhães na Fazendinha (21h). O espetáculo O Quebra-Nozes, da Liberté Dance Studio, tem sessões às 17h e 20h no Theatro Pedro II, e o Sesc recebe o Slam 016 às 15h. Em Sertãozinho, a Esquadrilha da Fumaça se apresenta às 10h no Parque Linear, no aniversário da cidade. Domingo (13): Roberta Campos no Música na Nove, a partir das 16h30, na avenida Nove de Julho; e os shoppings seguem com paradas e shows de Natal."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/pitty-roupa-nova-e-esquadrilha-da-fumaca-veja-o-que-fazer-em-ribeirao-preto-e-regiao-neste-fim-de-semana/",
+      "imagem": "",
+      "foto": "midia/2026-12-11/pitty-roupa-nova-quebra-nozes-e-esquadrilha-da-fumaca-o-que-foto.jpg",
+      "credito_foto": "Mtvdanilo / Wikimedia Commons, CC BY-SA 4.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-11-sexta-feira-11-e-de-tempo-abafado-e-chance-de-tempestade-no",
       "data": "2026-12-11",
       "editoria": "SERVIÇO",
