@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-sexta-feira-11-e-de-tempo-abafado-e-chance-de-tempestade-no",
+      "data": "2026-12-11",
+      "editoria": "SERVIÇO",
+      "titulo": "Sexta-feira (11) é de tempo abafado e chance de tempestade no estado de São Paulo",
+      "resumo": "A semana termina com tempo abafado e previsão de pancadas de chuva moderada a forte em várias regiões paulistas nesta sexta-feira (11), segundo a Climatempo. A manhã tende a ser mais estável, mas o calor e a umidade favorecem a formação de temporais a partir da tarde, que podem seguir pela noite.",
+      "texto": [
+        "A semana termina com tempo abafado e previsão de pancadas de chuva moderada a forte em várias regiões paulistas nesta sexta-feira (11), segundo a Climatempo. A manhã tende a ser mais estável, mas o calor e a umidade favorecem a formação de temporais a partir da tarde, que podem seguir pela noite.",
+        "O afastamento do ciclone extratropical não trouxe tempo firme de volta: outros sistemas seguem ativos. Há risco de enxurradas e alagamentos nas áreas atingidas. Evite atravessar ruas alagadas, não se abrigue debaixo de árvores e, em emergência, ligue para a Defesa Civil (199)."
+      ],
+      "fonte": "ACidade ON / Climatempo",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/semana-termina-com-atmosfera-abafada-e-previsao-de-tempestades-no-estado-de-sp/",
+      "imagem": "",
+      "foto": "midia/2026-12-11/sexta-feira-11-e-de-tempo-abafado-e-chance-de-tempestade-no-foto.jpg",
+      "credito_foto": "M. A. Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-10-pista-de-atletismo-da-cava-do-bosque-comeca-a-ser-reformada",
       "data": "2026-12-10",
       "editoria": "ESPORTE",
