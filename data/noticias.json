@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-grupo-escoteiro-abre-vagas-para-criancas-e-jovens-de-6-a-21",
+      "data": "2026-12-12",
+      "editoria": "SERVIÇO",
+      "titulo": "Grupo escoteiro abre vagas para crianças e jovens de 6 a 21 anos em Ribeirão",
+      "resumo": "O 176º Grupo Escoteiro Baobá, que tem sede na avenida Mogiana, 2.327, na Vila Mariana, está com inscrições abertas para crianças e jovens de 6 a 21 anos até 10 de fevereiro de 2027. Os participantes são divididos por idade: Lobinho (6 a 11 anos), Escoteiro (11 a 15), Sênior (15 a 18) e Pioneiro (18 a 21).",
+      "texto": [
+        "O 176º Grupo Escoteiro Baobá, que tem sede na avenida Mogiana, 2.327, na Vila Mariana, está com inscrições abertas para crianças e jovens de 6 a 21 anos até 10 de fevereiro de 2027. Os participantes são divididos por idade: Lobinho (6 a 11 anos), Escoteiro (11 a 15), Sênior (15 a 18) e Pioneiro (18 a 21).",
+        "As atividades são aos sábados, das 8h45 às 12h, e quem quiser conhecer pode agendar uma visita experimental. Se a criança ou o jovem se adaptar, o grupo pede a documentação para a matrícula. Dúvidas pelo WhatsApp (16) 99991-3271."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/natureza/sempre-alerta-grupo-escoteiro-abre-inscricoes-para-criancas-e-jovens-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-12/grupo-escoteiro-abre-vagas-para-criancas-e-jovens-de-6-a-21-foto.jpg",
+      "credito_foto": "Davi Sanchez / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
       "id": "2026-12-11-supermercados-da-regiao-de-ribeirao-tem-quase-3-mil-vagas-ab",
       "data": "2026-12-11",
       "editoria": "EMPREGO",
