@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-banco-de-sangue-de-ribeirao-esta-com-estoque-40-abaixo-do-id",
+      "data": "2026-12-12",
+      "editoria": "SAÚDE",
+      "titulo": "Banco de Sangue de Ribeirão está com estoque 40% abaixo do ideal e pede doações antes das festas",
+      "resumo": "O GSH Banco de Sangue de Ribeirão Preto está com os estoques 40% abaixo do nível considerado ideal e reforçou o pedido de doações para o fim de ano, quando viagens, férias escolares e confraternizações costumam afastar os doadores. Neste ano a preocupação é maior porque as vésperas de Natal e Ano-Novo caem em quintas-feiras, o que pode esvaziar as semanas inteiras.",
+      "texto": [
+        "O GSH Banco de Sangue de Ribeirão Preto está com os estoques 40% abaixo do nível considerado ideal e reforçou o pedido de doações para o fim de ano, quando viagens, férias escolares e confraternizações costumam afastar os doadores. Neste ano a preocupação é maior porque as vésperas de Natal e Ano-Novo caem em quintas-feiras, o que pode esvaziar as semanas inteiras.",
+        "A maior necessidade é de sangue com fator Rh negativo (O-, A-, B- e AB-), mas doadores de todos os tipos são bem-vindos. Quem vai viajar deve antecipar a doação. A unidade funciona normalmente no período, exceto nos dias 25 de dezembro e 1º de janeiro."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/fim-de-ano-acende-alerta-para-doacao-de-sangue/",
+      "imagem": "",
+      "foto": "midia/2026-12-12/banco-de-sangue-de-ribeirao-esta-com-estoque-40-abaixo-do-id-foto.jpg",
+      "credito_foto": "Governo do Estado de SP / Wikimedia Commons (CC BY 2.0), imagem ilustrativa",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-12-grupo-escoteiro-abre-vagas-para-criancas-e-jovens-de-6-a-21",
       "data": "2026-12-12",
       "editoria": "SERVIÇO",
