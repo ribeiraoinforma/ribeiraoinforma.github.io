@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-iptu-de-2027-em-ribeirao-tera-reajuste-de-4-63-carne-sera-tr",
+      "data": "2026-12-12",
+      "editoria": "ECONOMIA",
+      "titulo": "IPTU de 2027 em Ribeirão terá reajuste de 4,63%; carnê será trocado pela e-Carta",
+      "resumo": "O IPTU de 2027 em Ribeirão Preto vai subir 4,63%, segundo decreto publicado pela Prefeitura na sexta-feira (11). O índice corresponde à inflação acumulada entre novembro de 2025 e outubro de 2026 e também corrige outros tributos, taxas e multas municipais a partir de 1º de janeiro. Foram feitos 365.818 lançamentos: 341.326 de imóveis com construção e 24.492 de terrenos.",
+      "texto": [
+        "O IPTU de 2027 em Ribeirão Preto vai subir 4,63%, segundo decreto publicado pela Prefeitura na sexta-feira (11). O índice corresponde à inflação acumulada entre novembro de 2025 e outubro de 2026 e também corrige outros tributos, taxas e multas municipais a partir de 1º de janeiro. Foram feitos 365.818 lançamentos: 341.326 de imóveis com construção e 24.492 de terrenos.",
+        "O carnê tradicional dá lugar à e-Carta, que começa a ser entregue pelos Correios na segunda quinzena de dezembro (39.492 lançamentos ficam só na internet). Quem pagar à vista tem 10% de desconto, e quem preferir pode parcelar em até 12 vezes. A cota única e a primeira parcela vencem em 11 de janeiro de 2027."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/quanto-seu-iptu-vai-subir-em-2027-ribeirao-preto-define-indice-de-reajuste/",
+      "imagem": "",
+      "foto": "midia/2026-12-12/iptu-de-2027-em-ribeirao-tera-reajuste-de-4-63-carne-sera-tr-foto.jpg",
+      "credito_foto": "xuito / Wikimedia Commons (CC BY-SA 3.0)",
+      "notificar": true
+    },
+    {
       "id": "2026-12-12-banco-de-sangue-de-ribeirao-esta-com-estoque-40-abaixo-do-id",
       "data": "2026-12-12",
       "editoria": "SAÚDE",
