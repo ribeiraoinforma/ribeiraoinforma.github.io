@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-mp-abre-inquerito-para-saber-por-que-ribeirao-ficou-fora-de",
+      "data": "2026-12-13",
+      "editoria": "CIDADE",
+      "titulo": "MP abre inquérito para saber por que Ribeirão ficou fora de verba extra do Fundeb; Prefeitura diz que avaliação reflete anos anteriores",
+      "resumo": "O Ministério Público de São Paulo abriu um inquérito civil para apurar por que Ribeirão Preto não vai receber, em 2027, a complementação extra do Fundeb chamada VAAR. Segundo portaria do FNDE, a cidade cumpriu quatro das cinco metas, mas não atingiu a de redução das desigualdades raciais e socioeconômicas na educação. O promotor pediu os dados enviados ao governo federal, os resultados mais recentes do Inep, o histórico de repasses desde 2020 e os projetos atuais da rede para reduzir a desigualdade. Para 2027, 4.695 redes do país foram habilitadas a dividir cerca de R$ 8,1 bilhões.",
+      "texto": [
+        "O Ministério Público de São Paulo abriu um inquérito civil para apurar por que Ribeirão Preto não vai receber, em 2027, a complementação extra do Fundeb chamada VAAR. Segundo portaria do FNDE, a cidade cumpriu quatro das cinco metas, mas não atingiu a de redução das desigualdades raciais e socioeconômicas na educação. O promotor pediu os dados enviados ao governo federal, os resultados mais recentes do Inep, o histórico de repasses desde 2020 e os projetos atuais da rede para reduzir a desigualdade. Para 2027, 4.695 redes do país foram habilitadas a dividir cerca de R$ 8,1 bilhões.",
+        "A Secretaria Municipal de Educação informou que vai entregar todos os documentos ao MP e considera positivo o acompanhamento. A pasta afirma que a avaliação federal mediu o período de 2023 a 2025, com provas de novembro de 2025, quando a atual gestão tinha 11 meses, e que medidas criadas em 2026 (monitoramento de notas por raça e cor, mais carga horária para professores alfabetizadores e reforço da busca ativa) ainda não entraram na conta. Segundo a Prefeitura, a perda não afeta os demais repasses do Fundeb."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/nevio-archibald/inquerito-apura-por-que-ribeirao-preto-ficou-fora-de-repasse-extra-do-fundeb/",
+      "imagem": "",
+      "foto": "midia/2026-12-13/mp-abre-inquerito-para-saber-por-que-ribeirao-ficou-fora-de-foto.jpg",
+      "credito_foto": "JúlioJpc / Wikimedia Commons (CC0), imagem ilustrativa"
+    },
+    {
       "id": "2026-12-12-iptu-de-2027-em-ribeirao-tera-reajuste-de-4-63-carne-sera-tr",
       "data": "2026-12-12",
       "editoria": "ECONOMIA",
