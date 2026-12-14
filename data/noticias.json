@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-ultima-chance-do-ano-mutirao-de-inscricao-para-castracao-gra",
+      "data": "2026-12-14",
+      "editoria": "SERVIÇO",
+      "titulo": "Última chance do ano: mutirão de inscrição para castração gratuita de cães e gatos é nesta terça (15), em Bonfim Paulista",
+      "resumo": "A Prefeitura de Ribeirão Preto faz nesta terça-feira (15), das 9h às 12h, o último mutirão de inscrições presenciais de 2026 para a castração gratuita de cães e gatos. O atendimento será na Paróquia Senhor Bom Jesus do Bonfim, no distrito de Bonfim Paulista, e vale para tutores de todos os bairros da cidade, não só do distrito.",
+      "texto": [
+        "A Prefeitura de Ribeirão Preto faz nesta terça-feira (15), das 9h às 12h, o último mutirão de inscrições presenciais de 2026 para a castração gratuita de cães e gatos. O atendimento será na Paróquia Senhor Bom Jesus do Bonfim, no distrito de Bonfim Paulista, e vale para tutores de todos os bairros da cidade, não só do distrito.",
+        "Para se inscrever, é preciso levar um documento oficial com foto e um comprovante de residência. Quem não puder ir ao local pode pedir a vaga pela internet, no sistema Cadpet da Prefeitura."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ultima-chance-em-2026-ribeirao-preto-faz-mutirao-de-inscricao-para-castracao-de-caes-e-gatos/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/ultima-chance-do-ano-mutirao-de-inscricao-para-castracao-gra-foto.jpg",
+      "credito_foto": "Paróquia Senhor Bom Jesus, Bonfim Paulista: Fasouzafreitas / Wikimedia Commons (CC BY 4.0)",
+      "evento": {
+        "data": "2026-12-15",
+        "hora": "09:00",
+        "local": "Paróquia Senhor Bom Jesus, Bonfim Paulista"
+      }
+    },
+    {
       "id": "2026-12-14-ribeirao-tem-30-vagas-para-copeira-hospitalar-sem-exigencia",
       "data": "2026-12-14",
       "editoria": "EMPREGO",
