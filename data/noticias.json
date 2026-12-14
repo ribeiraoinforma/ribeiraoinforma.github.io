@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-cursinho-gratis-da-usp-ribeirao-abre-inscricoes-ate-19-de-ja",
+      "data": "2026-12-14",
+      "editoria": "CIDADE",
+      "titulo": "Cursinho grátis da USP Ribeirão abre inscrições até 19 de janeiro",
+      "resumo": "O Cursinho Social Flavi, pré-vestibular gratuito mantido por alunos da Faculdade de Economia, Administração e Contabilidade da USP em Ribeirão Preto (FEA-RP), está com inscrições abertas pela internet desde esta segunda-feira (14) até 19 de janeiro.",
+      "texto": [
+        "O Cursinho Social Flavi, pré-vestibular gratuito mantido por alunos da Faculdade de Economia, Administração e Contabilidade da USP em Ribeirão Preto (FEA-RP), está com inscrições abertas pela internet desde esta segunda-feira (14) até 19 de janeiro.",
+        "O cursinho é voltado para estudantes de baixa renda da rede pública, que estejam no ensino médio ou já tenham concluído. As aulas são dadas por professores voluntários.",
+        "Criado em 2000, o projeto prepara jovens de Ribeirão e região para os vestibulares e o Enem."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/cursinho-pre-vestibular-da-usp-ribeirao-preto-abre-inscricoes/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/cursinho-gratis-da-usp-ribeirao-abre-inscricoes-ate-19-de-ja-foto.jpg",
+      "credito_foto": "Campus da USP em Ribeirão: Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-14-salario-minimo-sera-de-r-1-743-em-2027",
+      "data": "2026-12-14",
+      "editoria": "ECONOMIA",
+      "titulo": "Salário mínimo será de R$ 1.743 em 2027",
+      "resumo": "O salário mínimo nacional vai passar de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro de 2027. O aumento é de R$ 122, cerca de 7,5%.",
+      "texto": [
+        "O salário mínimo nacional vai passar de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro de 2027. O aumento é de R$ 122, cerca de 7,5%.",
+        "O valor foi confirmado pelo Ministério do Planejamento e Orçamento depois que o IBGE divulgou, na sexta-feira (11), a inflação de novembro. O número ficou um pouco acima da previsão inicial do governo, de R$ 1.741.",
+        "O cálculo soma dois fatores: a inflação medida pelo INPC, que acumulou 4,89% nos 12 meses até novembro, e o crescimento da economia (PIB), que foi de 2,5% em 2025."
+      ],
+      "fonte": "ACidade ON / Ministério do Planejamento",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/novo-salario-minimo-e-confirmado-veja-o-que-muda-no-seu-bolso/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/salario-minimo-sera-de-r-1-743-em-2027-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Marcello Casal Jr / Agência Brasil, CC BY 3.0 BR",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-14-ultima-chance-do-ano-mutirao-de-inscricao-para-castracao-gra",
       "data": "2026-12-14",
       "editoria": "SERVIÇO",
