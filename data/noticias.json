@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-chuva-derruba-arvores-danifica-asfalto-e-interdita-ruas-em-r",
+      "data": "2026-12-14",
+      "editoria": "CIDADE",
+      "titulo": "Chuva derruba árvores, danifica asfalto e interdita ruas em Ribeirão",
+      "resumo": "A chuva desta segunda-feira (14) causou quedas de árvores, danos no asfalto e interdições em vários pontos de Ribeirão Preto. Segundo boletim da RP Mobi das 18h43, caíram árvores na avenida Dr. Francisco Junqueira (entre a avenida Jerônimo Gonçalves e a Varanda da Picanha), na rua Tamandaré, nos Campos Elíseos, e uma árvore com fios na Vicinal da Bandeirantes, na Vila Virgínia. Na rua Guatambú, no Jardim Recreio, havia galhos sobre a via.",
+      "texto": [
+        "A chuva desta segunda-feira (14) causou quedas de árvores, danos no asfalto e interdições em vários pontos de Ribeirão Preto. Segundo boletim da RP Mobi das 18h43, caíram árvores na avenida Dr. Francisco Junqueira (entre a avenida Jerônimo Gonçalves e a Varanda da Picanha), na rua Tamandaré, nos Campos Elíseos, e uma árvore com fios na Vicinal da Bandeirantes, na Vila Virgínia. Na rua Guatambú, no Jardim Recreio, havia galhos sobre a via.",
+        "No Centro, um acidente com um ônibus do transporte coletivo interditou o cruzamento das ruas Cerqueira César e General Osório, e a Defesa Civil foi acionada por causa do risco de desabamento de um prédio abandonado na rua Sete de Setembro, que soltou destroços na calçada. A rua Borba Gato, na Vila Amélia, teve o asfalto danificado, e o semáforo da rua Teresa Cristina com a avenida Saudade, na zona Norte, operava no amarelo piscante. Evite esses trechos e redobre a atenção no trânsito."
+      ],
+      "fonte": "RP Mobi / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-provoca-quedas-de-arvores-interdicoes-e-danos-em-vias-de-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/chuva-derruba-arvores-danifica-asfalto-e-interdita-ruas-em-r-foto.jpg",
+      "credito_foto": "Imagem de arquivo: Ribeirão em época de chuva, Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-14-cursinho-gratis-da-usp-ribeirao-abre-inscricoes-ate-19-de-ja",
       "data": "2026-12-14",
       "editoria": "CIDADE",
