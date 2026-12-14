@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-ribeirao-tem-30-vagas-para-copeira-hospitalar-sem-exigencia",
+      "data": "2026-12-14",
+      "editoria": "EMPREGO",
+      "titulo": "Ribeirão tem 30 vagas para copeira hospitalar, sem exigência de experiência; seleção é nesta segunda (14)",
+      "resumo": "A Central do Emprego Siemaco faz nesta segunda-feira (14), das 9h30 às 11h45, uma seleção presencial para 30 vagas de copeira(o) hospitalar, abertas a homens e mulheres com ou sem experiência. O salário é de R$ 1.837,40, mais R$ 324,20 de insalubridade, com vale-refeição de R$ 21,80 por dia, vale-alimentação de R$ 151,91, prêmio de assiduidade de R$ 315 e vale-transporte para ônibus dentro de Ribeirão. A escala é 12x36.",
+      "texto": [
+        "A Central do Emprego Siemaco faz nesta segunda-feira (14), das 9h30 às 11h45, uma seleção presencial para 30 vagas de copeira(o) hospitalar, abertas a homens e mulheres com ou sem experiência. O salário é de R$ 1.837,40, mais R$ 324,20 de insalubridade, com vale-refeição de R$ 21,80 por dia, vale-alimentação de R$ 151,91, prêmio de assiduidade de R$ 315 e vale-transporte para ônibus dentro de Ribeirão. A escala é 12x36.",
+        "A preferência é por moradores de Ribeirão, mas também podem participar candidatos de Luiz Antônio, Serrana, Pontal, Cravinhos, Sertãozinho e Jardinópolis (sem ajuda de custo para o deslocamento). É preciso ir à sede do Siemaco, na rua Augusto Severo, 840, Vila Tibério, perto da Rodoviária, com documento com foto, currículo impresso e cópias dos documentos para contratação."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/sem-experiencia-ribeirao-preto-tem-30-vagas-para-trabalhar-em-hospitais/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/ribeirao-tem-30-vagas-para-copeira-hospitalar-sem-exigencia-foto.jpg",
+      "credito_foto": "Rodoviária de Ribeirão: Leandro Maranghetti Lourenço / Wikimedia Commons (CC BY-SA 3.0)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-13-mp-abre-inquerito-para-saber-por-que-ribeirao-ficou-fora-de",
       "data": "2026-12-13",
       "editoria": "CIDADE",

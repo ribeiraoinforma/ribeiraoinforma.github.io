@@ -1,17 +1,65 @@
 {
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "signos": [
-    {"nome": "Áries", "emoji": "♈", "texto": "Domingo para recarregar. Uma caminhada leve deixa a semana mais disposta."},
-    {"nome": "Touro", "emoji": "♉", "texto": "Almoço em família e boa conversa. Aproveite sem pressa."},
-    {"nome": "Gêmeos", "emoji": "♊", "texto": "Uma mensagem inesperada traz alegria. Responda com carinho."},
-    {"nome": "Câncer", "emoji": "♋", "texto": "Casa organizada, cabeça leve. Prepare o terreno para a semana."},
-    {"nome": "Leão", "emoji": "♌", "texto": "Seu bom humor contagia. Um programa ao ar livre combina com você."},
-    {"nome": "Virgem", "emoji": "♍", "texto": "Separe um tempo para planejar as festas com calma e clareza."},
-    {"nome": "Libra", "emoji": "♎", "texto": "Dia bom para reencontros. Quem você não vê há tempo pode aparecer."},
-    {"nome": "Escorpião", "emoji": "♏", "texto": "Silêncio e descanso trazem boas ideias. Escute sua intuição."},
-    {"nome": "Sagitário", "emoji": "♐", "texto": "Vontade de passear: um parque ou feira da cidade pode surpreender."},
-    {"nome": "Capricórnio", "emoji": "♑", "texto": "Desligue um pouco do trabalho. A segunda agradece."},
-    {"nome": "Aquário", "emoji": "♒", "texto": "Uma conversa com amigos abre caminhos novos. Fique atento."},
-    {"nome": "Peixes", "emoji": "♓", "texto": "Música, filme ou leitura: deixe a sensibilidade guiar o domingo."}
+    {
+      "nome": "Áries",
+      "emoji": "♈",
+      "texto": "Semana começa com energia. Comece pela tarefa mais difícil e o resto flui."
+    },
+    {
+      "nome": "Touro",
+      "emoji": "♉",
+      "texto": "Organize a agenda de dezembro com calma. Um passo de cada vez."
+    },
+    {
+      "nome": "Gêmeos",
+      "emoji": "♊",
+      "texto": "Boa fase para conversar com colegas. Uma ideia sua ganha apoio."
+    },
+    {
+      "nome": "Câncer",
+      "emoji": "♋",
+      "texto": "Cuide de quem está perto. Um gesto simples faz diferença hoje."
+    },
+    {
+      "nome": "Leão",
+      "emoji": "♌",
+      "texto": "Sua criatividade chama atenção. Mostre o que você sabe fazer."
+    },
+    {
+      "nome": "Virgem",
+      "emoji": "♍",
+      "texto": "Listas e planos ajudam a segunda render. Termine o que começou."
+    },
+    {
+      "nome": "Libra",
+      "emoji": "♎",
+      "texto": "Equilíbrio entre trabalho e descanso. Reserve um tempo para você."
+    },
+    {
+      "nome": "Escorpião",
+      "emoji": "♏",
+      "texto": "Foco total no que importa. Deixe de lado o que não depende de você."
+    },
+    {
+      "nome": "Sagitário",
+      "emoji": "♐",
+      "texto": "Planos para as férias animam o dia. Sonhe e comece a organizar."
+    },
+    {
+      "nome": "Capricórnio",
+      "emoji": "♑",
+      "texto": "Seu esforço é notado. Siga firme, que o reconhecimento vem."
+    },
+    {
+      "nome": "Aquário",
+      "emoji": "♒",
+      "texto": "Uma novidade muda a rotina para melhor. Esteja aberto ao novo."
+    },
+    {
+      "nome": "Peixes",
+      "emoji": "♓",
+      "texto": "Intuição em alta. Ouça seu coração antes de decidir."
+    }
   ]
 }
