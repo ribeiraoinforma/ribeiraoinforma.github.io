@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-alerta-amarelo-de-tempestade-em-ribeirao-nesta-terca-15",
+      "data": "2026-12-15",
+      "editoria": "CIDADE",
+      "titulo": "Alerta amarelo de tempestade em Ribeirão nesta terça (15)",
+      "resumo": "O Inmet (Instituto Nacional de Meteorologia) emitiu alerta amarelo, de perigo potencial, para tempestades em Ribeirão Preto nesta terça-feira (15). O aviso vale da meia-noite até as 23h59 e prevê chuva de 20 a 30 milímetros por hora, ou até 50 milímetros no dia, com ventos de 40 a 60 km/h.",
+      "texto": [
+        "O Inmet (Instituto Nacional de Meteorologia) emitiu alerta amarelo, de perigo potencial, para tempestades em Ribeirão Preto nesta terça-feira (15). O aviso vale da meia-noite até as 23h59 e prevê chuva de 20 a 30 milímetros por hora, ou até 50 milímetros no dia, com ventos de 40 a 60 km/h.",
+        "Depois da chuva forte de segunda-feira, que derrubou árvores e interditou ruas, a previsão da Climatempo indica dia nublado, com temperatura entre 22°C e 34°C e chance de chuva de 75%, com pancadas principalmente entre o fim da tarde e a noite. Evite ficar debaixo de árvores e não atravesse ruas alagadas."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-continua-nesta-terca-feira-veja-previsao/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/alerta-amarelo-de-tempestade-em-ribeirao-nesta-terca-15-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Gavin Young / Pexels",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-14-chuva-derruba-arvores-danifica-asfalto-e-interdita-ruas-em-r",
       "data": "2026-12-14",
       "editoria": "CIDADE",
