@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-festival-pe-na-rua-fecha-o-ano-na-avenida-nove-de-julho-nest",
+      "data": "2026-12-15",
+      "editoria": "LAZER",
+      "titulo": "Festival Pé na Rua fecha o ano na avenida Nove de Julho neste domingo",
+      "resumo": "A avenida Nove de Julho recebe neste domingo (20), das 13h às 21h, a sexta e última edição do ano do Festival Pé na Rua. A entrada é gratuita e a programação reúne mais de 55 marcas autorais, mais de dez opções de comida, comércio local e projetos culturais, no último domingo antes do Natal.",
+      "texto": [
+        "A avenida Nove de Julho recebe neste domingo (20), das 13h às 21h, a sexta e última edição do ano do Festival Pé na Rua. A entrada é gratuita e a programação reúne mais de 55 marcas autorais, mais de dez opções de comida, comércio local e projetos culturais, no último domingo antes do Natal.",
+        "No palco, roda de samba com Caio Ferreira, DJ Fernando Vinhota e show da Banda Balaco. Durante as oito horas de evento há oficinas criativas, circo, jogos de tabuleiro, recreação infantil, aulão de FitDance e flash tattoo."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/festival-acontece-na-avenida-nove-de-julho-neste-domingo/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/festival-pe-na-rua-fecha-o-ano-na-avenida-nove-de-julho-nest-foto.jpg",
+      "credito_foto": "Avenida Nove de Julho: Anderson Bueno Pereira / Wikimedia Commons, CC0",
+      "evento": {
+        "data": "2026-12-20",
+        "hora": "13:00",
+        "local": "Avenida Nove de Julho"
+      }
+    },
+    {
+      "id": "2026-12-15-chuva-de-74-mm-deixa-creche-alagada-e-ubs-sem-energia-em-rib",
+      "data": "2026-12-15",
+      "editoria": "CIDADE",
+      "titulo": "Chuva de 74 mm deixa creche alagada e UBS sem energia em Ribeirão",
+      "resumo": "A chuva forte de segunda-feira (14) ainda deixa estragos em Ribeirão Preto nesta terça (15). A Creche Lar Irmã Izolina, conveniada à Prefeitura e localizada perto do Córrego Tanquinho, foi alagada e está com as atividades suspensas, sem previsão de volta. A EEI Maria de Nazaré, também próxima ao córrego, teve pequenas perdas e deve retomar as aulas na quarta (16). Segundo a Defesa Civil do Estado, a cidade acumulou 74 milímetros em 72 horas, o maior volume da região.",
+      "texto": [
+        "A chuva forte de segunda-feira (14) ainda deixa estragos em Ribeirão Preto nesta terça (15). A Creche Lar Irmã Izolina, conveniada à Prefeitura e localizada perto do Córrego Tanquinho, foi alagada e está com as atividades suspensas, sem previsão de volta. A EEI Maria de Nazaré, também próxima ao córrego, teve pequenas perdas e deve retomar as aulas na quarta (16). Segundo a Defesa Civil do Estado, a cidade acumulou 74 milímetros em 72 horas, o maior volume da região.",
+        "A UBS Vila Abranches está sem energia depois da queda de um poste; os pacientes estão sendo atendidos nas UBSs do Jardim Juliana, São José e Jardim Zara, e as vacinas foram levadas para a Central de Vacinas. O vento também danificou o telhado da Maternidade Sinhá Junqueira, e a avenida Guido Golfeto segue interditada entre a Coronel Quito Junqueira e a avenida Paris para a troca de um poste pela CPFL."
+      ],
+      "fonte": "ACidade ON (dados da Prefeitura, Defesa Civil e RP Mobi)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/apos-chuva-de-74-mm-ribeirao-tem-creche-alagada-e-ubs-sem-energia/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/chuva-de-74-mm-deixa-creche-alagada-e-ubs-sem-energia-em-rib-foto.jpg",
+      "credito_foto": "Imagem de arquivo: canal da Av. Fábio Barreto, Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-15-via-norte-segue-com-duas-faixas-interditadas-apos-o-temporal",
       "data": "2026-12-15",
       "editoria": "CIDADE",
