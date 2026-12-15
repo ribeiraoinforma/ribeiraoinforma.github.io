@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-role-em-movimento-tem-show-comida-e-artesanato-nesta-quinta",
+      "data": "2026-12-15",
+      "editoria": "LAZER",
+      "titulo": "Rolê em Movimento tem show, comida e artesanato nesta quinta na City Ribeirão",
+      "resumo": "A última edição do ano do Rolê em Movimento acontece nesta quinta-feira (17), das 18h às 22h, na avenida Antônio Machado Sant'Anna, no bairro City Ribeirão. A entrada é gratuita e a programação tem música ao vivo, praça de alimentação, feira de marcas autorais, artesanato e área kids.",
+      "texto": [
+        "A última edição do ano do Rolê em Movimento acontece nesta quinta-feira (17), das 18h às 22h, na avenida Antônio Machado Sant'Anna, no bairro City Ribeirão. A entrada é gratuita e a programação tem música ao vivo, praça de alimentação, feira de marcas autorais, artesanato e área kids.",
+        "O evento aceita animais de estimação e terá uma ação solidária para arrecadar alimentos."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/role-em-movimento-traz-show-gastronomia-e-artesanato/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/role-em-movimento-tem-show-comida-e-artesanato-nesta-quinta-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Feira de Arte e Artesanato de Ribeirão, Anderson Cosmo / Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2026-12-17",
+        "hora": "18:00",
+        "local": "Av. Antônio Machado Sant'Anna, City Ribeirão"
+      }
+    },
+    {
+      "id": "2026-12-15-temporal-destroi-brinquedos-de-natal-de-instituicao-no-tanqu",
+      "data": "2026-12-15",
+      "editoria": "CIDADE",
+      "titulo": "Temporal destrói brinquedos de Natal de instituição no Tanquinho",
+      "resumo": "A chuva forte de segunda-feira (14) invadiu todas as salas do Núcleo Assistencial Mãos Unidas, no bairro Tanquinho, zona Norte de Ribeirão Preto, e destruiu os brinquedos que seriam entregues às crianças numa ação de Natal marcada para sábado (19). A água chegou a cerca de 50 centímetros de altura e também estragou livros infantis, alimentos e materiais das atividades; parte do forro caiu. Os atendimentos foram suspensos nesta terça (15) para a limpeza.",
+      "texto": [
+        "A chuva forte de segunda-feira (14) invadiu todas as salas do Núcleo Assistencial Mãos Unidas, no bairro Tanquinho, zona Norte de Ribeirão Preto, e destruiu os brinquedos que seriam entregues às crianças numa ação de Natal marcada para sábado (19). A água chegou a cerca de 50 centímetros de altura e também estragou livros infantis, alimentos e materiais das atividades; parte do forro caiu. Os atendimentos foram suspensos nesta terça (15) para a limpeza.",
+        "A instituição atende pessoas com deficiência, crianças e adolescentes em situação de vulnerabilidade e beneficia mais de 100 famílias. Quem quiser ajudar a repor brinquedos, livros e alimentos pode falar com o Núcleo pelo telefone (16) 99455-2418."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/temporal-destroi-brinquedos-que-seriam-distribuidos-em-acao-de-natal/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/temporal-destroi-brinquedos-de-natal-de-instituicao-no-tanqu-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: sofamuzaqi / Pexels",
+      "destaque": true
+    },
+    {
       "id": "2026-12-15-festival-pe-na-rua-fecha-o-ano-na-avenida-nove-de-julho-nest",
       "data": "2026-12-15",
       "editoria": "LAZER",
