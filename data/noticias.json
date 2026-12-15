@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-via-norte-segue-com-duas-faixas-interditadas-apos-o-temporal",
+      "data": "2026-12-15",
+      "editoria": "CIDADE",
+      "titulo": "Via Norte segue com duas faixas interditadas após o temporal",
+      "resumo": "Duas faixas da avenida Eduardo Andrea Matarazzo, a Via Norte, continuam interditadas nesta terça-feira (15) por causa do alagamento provocado pela chuva forte de segunda. O bloqueio é no sentido bairro, entre a avenida Capitão Salomão e a rua Pernambuco, onde ainda há lama, sujeira e água na pista; também há lama perto do acesso à avenida Euclides Figueiredo.",
+      "texto": [
+        "Duas faixas da avenida Eduardo Andrea Matarazzo, a Via Norte, continuam interditadas nesta terça-feira (15) por causa do alagamento provocado pela chuva forte de segunda. O bloqueio é no sentido bairro, entre a avenida Capitão Salomão e a rua Pernambuco, onde ainda há lama, sujeira e água na pista; também há lama perto do acesso à avenida Euclides Figueiredo.",
+        "Segundo a RP Mobi, a liberação depende da limpeza feita pela Secretaria de Infraestrutura. A orientação é reduzir a velocidade e evitar manobras bruscas nos trechos com lama, com atenção redobrada para motociclistas."
+      ],
+      "fonte": "RP Mobi / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/via-norte-tem-duas-faixas-interditadas-nesta-terca-feira/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/via-norte-segue-com-duas-faixas-interditadas-apos-o-temporal-foto.jpg",
+      "credito_foto": "Córrego Ribeirão Preto no Centro (imagem de arquivo): Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-15-alerta-amarelo-de-tempestade-em-ribeirao-nesta-terca-15",
       "data": "2026-12-15",
       "editoria": "CIDADE",
