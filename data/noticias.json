@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-presidente-do-hc-de-ribeirao-sera-o-novo-secretario-da-saude",
+      "data": "2026-12-15",
+      "editoria": "CIDADE",
+      "titulo": "Presidente do HC de Ribeirão será o novo secretário da Saúde de São Paulo",
+      "resumo": "O médico Ricardo de Carvalho Cavalli, presidente do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP (HCFMRP-USP), foi escolhido pelo governador Tarcísio de Freitas para comandar a Secretaria Estadual da Saúde. O anúncio foi feito nesta terça-feira (15). Ele substitui Eleuses Paiva, que pediu exoneração; até a posse, a pasta segue com a secretária-executiva Manuela do Carmo como interina.",
+      "texto": [
+        "O médico Ricardo de Carvalho Cavalli, presidente do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP (HCFMRP-USP), foi escolhido pelo governador Tarcísio de Freitas para comandar a Secretaria Estadual da Saúde. O anúncio foi feito nesta terça-feira (15). Ele substitui Eleuses Paiva, que pediu exoneração; até a posse, a pasta segue com a secretária-executiva Manuela do Carmo como interina.",
+        "Cavalli preside o HC de Ribeirão desde 2023 e fez a carreira acadêmica na Faculdade de Medicina de Ribeirão Preto da USP, onde se formou. Segundo as informações divulgadas, ele pediu para assumir o cargo em meados de fevereiro, por causa de compromissos já marcados."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/presidente-do-hc-de-ribeirao-preto-e-escolhido-secretario-da-saude-de-sp/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/presidente-do-hc-de-ribeirao-sera-o-novo-secretario-da-saude-foto.jpg",
+      "credito_foto": "Hospital das Clínicas de Ribeirão: Governo do Estado de São Paulo / Wikimedia Commons, CC BY 2.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-15-role-em-movimento-tem-show-comida-e-artesanato-nesta-quinta",
       "data": "2026-12-15",
       "editoria": "LAZER",
