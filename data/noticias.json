@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-pesquisador-de-ribeirao-estuda-fosseis-que-podem-ser-novos-d",
+      "data": "2026-12-16",
+      "editoria": "CIDADE",
+      "titulo": "Pesquisador de Ribeirão estuda fósseis que podem ser novos dinossauros",
+      "resumo": "O paleontólogo Ricardo José Sacamoto de Oliveira, de Ribeirão Preto, investiga fósseis de dinossauros coletados há quase 200 anos e guardados no Museu de História Natural de Londres, que podem revelar espécies ainda desconhecidas. Ele faz doutorado na USP, sob orientação do professor Max Langer.",
+      "texto": [
+        "O paleontólogo Ricardo José Sacamoto de Oliveira, de Ribeirão Preto, investiga fósseis de dinossauros coletados há quase 200 anos e guardados no Museu de História Natural de Londres, que podem revelar espécies ainda desconhecidas. Ele faz doutorado na USP, sob orientação do professor Max Langer.",
+        "O trabalho é feito em parceria com a professora Susannah Maidment, especialista em dinossauros herbívoros, e reavalia peças históricas da coleção do museu, principalmente de iguanodontes, grupo de herbívoros que viveu no período Cretáceo."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/fosseis-guardados-ha-quase-200-anos-podem-revelar-novas-especies-de-dinossauros/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/pesquisador-de-ribeirao-estuda-fosseis-que-podem-ser-novos-d-foto.jpg",
+      "credito_foto": "Réplica de iguanodonte no Museu de História Natural de Londres: Fernando Losada Rodríguez/Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "id": "2026-12-16-oito-cursos-da-usp-ribeirao-tiram-nota-maxima-no-enade",
+      "data": "2026-12-16",
+      "editoria": "CIDADE",
+      "titulo": "Oito cursos da USP Ribeirão tiram nota máxima no Enade",
+      "resumo": "Oito dos nove cursos avaliados da USP em Ribeirão Preto receberam o conceito Excelente, a nota máxima, na edição 2025 do Enade, o exame que mede o desempenho de quem está concluindo a graduação. Entre eles estão Medicina, avaliada pelo Enamed, e Direito. A única exceção no campus foi a licenciatura em Química, que ficou com o conceito Muito bom.",
+      "texto": [
+        "Oito dos nove cursos avaliados da USP em Ribeirão Preto receberam o conceito Excelente, a nota máxima, na edição 2025 do Enade, o exame que mede o desempenho de quem está concluindo a graduação. Entre eles estão Medicina, avaliada pelo Enamed, e Direito. A única exceção no campus foi a licenciatura em Química, que ficou com o conceito Muito bom.",
+        "Os cursos avaliados são das faculdades de Medicina (FMRP), Direito (FDRP), Economia, Administração e Contabilidade (FEA-RP) e Filosofia, Ciências e Letras (FFCLRP). Nesta edição, as licenciaturas passaram pelo Enade das Licenciaturas."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/medicina-direito-mais-6-conheca-os-cursos-nota-maxima-da-usp-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/oito-cursos-da-usp-ribeirao-tiram-nota-maxima-no-enade-foto.jpg",
+      "credito_foto": "Campus da USP Ribeirão: Marco Aurélio Esparza/Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
       "id": "2026-12-16-sorveteria-do-geraldo-vai-fechar-as-segundas-a-partir-do-dia",
       "data": "2026-12-16",
       "editoria": "CIDADE",
