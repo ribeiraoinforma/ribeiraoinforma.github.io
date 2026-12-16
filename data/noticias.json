@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-sorveteria-do-geraldo-vai-fechar-as-segundas-a-partir-do-dia",
+      "data": "2026-12-16",
+      "editoria": "CIDADE",
+      "titulo": "Sorveteria do Geraldo vai fechar às segundas a partir do dia 21",
+      "resumo": "A tradicional Sorveteria do Geraldo, aberta em 1966 em Ribeirão Preto, muda o horário a partir de segunda-feira, 21 de dezembro: passa a funcionar de terça a domingo, a partir das 9h, e fica fechada às segundas. O aviso foi dado aos clientes nas redes sociais da casa, que atribui a mudança à nova escala de trabalho no país.",
+      "texto": [
+        "A tradicional Sorveteria do Geraldo, aberta em 1966 em Ribeirão Preto, muda o horário a partir de segunda-feira, 21 de dezembro: passa a funcionar de terça a domingo, a partir das 9h, e fica fechada às segundas. O aviso foi dado aos clientes nas redes sociais da casa, que atribui a mudança à nova escala de trabalho no país.",
+        "A sorveteria, conhecida pelos mais de 50 sabores artesanais feitos sem conservantes, tem duas unidades: na avenida Saudade, 901, nos Campos Elíseos, e na rua Guiana Inglesa, 683, no Jardim Independência."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/tradicional-sorveteria-anuncia-mudanca-no-funcionamento-apos-nova-escala/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/sorveteria-do-geraldo-vai-fechar-as-segundas-a-partir-do-dia-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: David Guerrero/Pexels"
+    },
+    {
       "id": "2026-12-16-quarta-feira-pode-ter-tempestade-a-tarde-em-ribeirao-preto",
       "data": "2026-12-16",
       "editoria": "CIDADE",
@@ -15,6 +31,28 @@
       "imagem": "",
       "foto": "midia/2026-12-16/quarta-feira-pode-ter-tempestade-a-tarde-em-ribeirao-preto-foto.jpg",
       "credito_foto": "Imagem de arquivo: céu de Ribeirão visto da Anhanguera, Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-15-vila-natalina-com-neve-chega-ao-palma-travassos-na-sexta",
+      "data": "2026-12-15",
+      "editoria": "LAZER",
+      "titulo": "Vila Natalina com neve chega ao Palma Travassos na sexta",
+      "resumo": "O Estádio Palma Travassos recebe a Vila Natalina de sexta (18) a quarta-feira (23), com área de neve, Casa do Papai Noel, infláveis, fábrica de chocolate, música e praça de alimentação. O Papai Noel chega de helicóptero no sábado (19).",
+      "texto": [
+        "O Estádio Palma Travassos recebe a Vila Natalina de sexta (18) a quarta-feira (23), com área de neve, Casa do Papai Noel, infláveis, fábrica de chocolate, música e praça de alimentação. O Papai Noel chega de helicóptero no sábado (19).",
+        "Os ingressos custam R$ 20 para adultos e R$ 65 para crianças; o ingresso infantil dá direito a todos os brinquedos até o encerramento."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/vila-natalina-tera-neve-e-chegada-do-papai-noel-de-helicoptero/",
+      "imagem": "",
+      "foto": "midia/2026-12-15/vila-natalina-com-neve-chega-ao-palma-travassos-na-sexta-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Martin Alargent/Pexels",
+      "notificar": true,
+      "destaque": true,
+      "evento": {
+        "data": "2026-12-18",
+        "local": "Estádio Palma Travassos"
+      }
     },
     {
       "id": "2026-12-15-presidente-do-hc-de-ribeirao-sera-o-novo-secretario-da-saude",
@@ -144,6 +182,43 @@
       "credito_foto": "Imagem ilustrativa: Gavin Young / Pexels",
       "notificar": true,
       "destaque": true
+    },
+    {
+      "id": "2026-12-14-feira-de-artesanato-gratis-na-praca-xv-neste-sabado",
+      "data": "2026-12-14",
+      "editoria": "LAZER",
+      "titulo": "Feira de artesanato grátis na Praça XV neste sábado",
+      "resumo": "A Praça XV de Novembro, no Centro de Ribeirão Preto, recebe neste sábado (19) a 17ª Feira Regional Raízes do Campo, das 9h às 18h, com entrada gratuita. A feira é organizada pela Secretaria Municipal da Cultura e Turismo.",
+      "texto": [
+        "A Praça XV de Novembro, no Centro de Ribeirão Preto, recebe neste sábado (19) a 17ª Feira Regional Raízes do Campo, das 9h às 18h, com entrada gratuita. A feira é organizada pela Secretaria Municipal da Cultura e Turismo.",
+        "Artesãos de cidades da região expõem e vendem peças feitas com técnicas passadas de geração em geração. Segundo a organização, o objetivo é gerar renda, incentivar o empreendedorismo e divulgar a produção artesanal local."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/centro-de-ribeirao-recebe-feira-de-artesanato-com-entrada-gratuita/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/feira-de-artesanato-gratis-na-praca-xv-neste-sabado-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Eduardo Amorim/Pexels",
+      "evento": {
+        "data": "2026-12-19",
+        "hora": "09:00",
+        "local": "Praça XV de Novembro, Centro"
+      }
+    },
+    {
+      "id": "2026-12-14-antigo-carrefour-bairro-do-centro-agora-se-chama-aloe",
+      "data": "2026-12-14",
+      "editoria": "ECONOMIA",
+      "titulo": "Antigo Carrefour Bairro do Centro agora se chama Aloé",
+      "resumo": "O supermercado que funcionava como Carrefour Bairro no Centro de Ribeirão Preto passou a operar com a bandeira Aloé desde domingo (13). A troca faz parte da transição do Grupo Pereira, que começou no fim de novembro a assumir nove lojas compradas do grupo francês no estado de São Paulo.",
+      "texto": [
+        "O supermercado que funcionava como Carrefour Bairro no Centro de Ribeirão Preto passou a operar com a bandeira Aloé desde domingo (13). A troca faz parte da transição do Grupo Pereira, que começou no fim de novembro a assumir nove lojas compradas do grupo francês no estado de São Paulo.",
+        "Em outubro, o Carrefour Brasil vendeu 21 lojas da bandeira Carrefour Bairro ao Grupo Pereira, 15 delas em São Paulo e seis no Distrito Federal, dentro de uma reorganização do seu portfólio."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/com-novo-dono-antigo-carrefour-bairro-muda-de-nome-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-14/antigo-carrefour-bairro-do-centro-agora-se-chama-aloe-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Eduardo Soares/Pexels"
     },
     {
       "id": "2026-12-14-chuva-derruba-arvores-danifica-asfalto-e-interdita-ruas-em-r",
