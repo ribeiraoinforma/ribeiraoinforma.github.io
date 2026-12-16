@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-ultima-feira-de-adocao-do-ano-tem-mais-de-100-caes-e-gatos-n",
+      "data": "2026-12-16",
+      "editoria": "CIDADE",
+      "titulo": "Última feira de adoção do ano tem mais de 100 cães e gatos no sábado",
+      "resumo": "Ribeirão Preto faz neste sábado (19) a última feira de adoção de cães e gatos de 2026, das 9h às 13h, na Gerência de Bem-Estar Animal (GBEA), na avenida Eduardo Andrea Matarazzo, 4.255. Mais de 100 animais, entre filhotes, adultos e idosos, esperam uma família; a novidade são cães que já passaram por treinamento e estão adestrados.",
+      "texto": [
+        "Ribeirão Preto faz neste sábado (19) a última feira de adoção de cães e gatos de 2026, das 9h às 13h, na Gerência de Bem-Estar Animal (GBEA), na avenida Eduardo Andrea Matarazzo, 4.255. Mais de 100 animais, entre filhotes, adultos e idosos, esperam uma família; a novidade são cães que já passaram por treinamento e estão adestrados.",
+        "Todos os animais estão vermifugados, vacinados e microchipados, e os cães adultos são castrados. Para adotar é preciso ter mais de 18 anos e levar documento oficial com foto e comprovante de endereço. Quem for levar um cachorro deve levar guia e coleira."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/procurando-um-novo-amigo-ribeirao-preto-tera-ultima-feira-de-adocao-do-ano/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/ultima-feira-de-adocao-do-ano-tem-mais-de-100-caes-e-gatos-n-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Phan Cuong/Pexels",
+      "evento": {
+        "data": "2026-12-19",
+        "hora": "09:00",
+        "local": "Gerência de Bem-Estar Animal, av. Eduardo Andrea Matarazzo, 4.255"
+      }
+    },
+    {
       "id": "2026-12-16-policia-rodoviaria-recebe-fraldas-geriatricas-para-a-casa-do",
       "data": "2026-12-16",
       "editoria": "SERVIÇO",
