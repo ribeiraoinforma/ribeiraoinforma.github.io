@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-quarta-feira-pode-ter-tempestade-a-tarde-em-ribeirao-preto",
+      "data": "2026-12-16",
+      "editoria": "CIDADE",
+      "titulo": "Quarta-feira pode ter tempestade à tarde em Ribeirão Preto",
+      "resumo": "Depois do temporal de segunda-feira (14), a previsão para esta quarta (16) em Ribeirão Preto indica temperaturas entre 22°C e 31°C, com períodos de chuva e possibilidade de tempestade, principalmente durante a tarde.",
+      "texto": [
+        "Depois do temporal de segunda-feira (14), a previsão para esta quarta (16) em Ribeirão Preto indica temperaturas entre 22°C e 31°C, com períodos de chuva e possibilidade de tempestade, principalmente durante a tarde.",
+        "Em caso de chuva forte, evite ficar debaixo de árvores e não atravesse ruas alagadas. Em emergência, ligue para a Defesa Civil no 199."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/depois-do-temporal-chuva-pode-voltar-a-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/quarta-feira-pode-ter-tempestade-a-tarde-em-ribeirao-preto-foto.jpg",
+      "credito_foto": "Imagem de arquivo: céu de Ribeirão visto da Anhanguera, Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-15-presidente-do-hc-de-ribeirao-sera-o-novo-secretario-da-saude",
       "data": "2026-12-15",
       "editoria": "CIDADE",
