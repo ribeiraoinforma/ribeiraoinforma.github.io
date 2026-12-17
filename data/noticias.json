@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-samba-da-opiniao-faz-show-gratis-de-10-anos-hoje-no-sesc",
+      "data": "2026-12-17",
+      "editoria": "LAZER",
+      "titulo": "Samba da Opinião faz show grátis de 10 anos hoje no Sesc",
+      "resumo": "O grupo Samba da Opinião celebra 10 anos de estrada com um show gratuito nesta quinta-feira (17), às 20h, no Ginásio do Sesc Ribeirão Preto, na rua Tibiriçá, no Centro. O repertório junta músicas autorais e clássicos do samba, com compositores da cidade.",
+      "texto": [
+        "O grupo Samba da Opinião celebra 10 anos de estrada com um show gratuito nesta quinta-feira (17), às 20h, no Ginásio do Sesc Ribeirão Preto, na rua Tibiriçá, no Centro. O repertório junta músicas autorais e clássicos do samba, com compositores da cidade.",
+        "A entrada é livre e a classificação indicativa é para maiores de 16 anos. Neste mês, o grupo já fez duas rodas de samba no Relógio da Praça XV."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/samba-da-opiniao-comemora-10-anos-com-show-no-sesc-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-17/samba-da-opiniao-faz-show-gratis-de-10-anos-hoje-no-sesc-foto.jpg",
+      "credito_foto": "Washington Gama/Pexels (imagem ilustrativa)",
+      "evento": {
+        "data": "2026-12-17",
+        "hora": "20:00",
+        "local": "Sesc Ribeirão Preto, rua Tibiriçá, Centro"
+      }
+    },
+    {
       "id": "2026-12-17-show-solidario-rende-6-toneladas-de-alimentos-ao-fundo-socia",
       "data": "2026-12-17",
       "editoria": "CIDADE",
