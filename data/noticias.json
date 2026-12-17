@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-show-solidario-rende-6-toneladas-de-alimentos-ao-fundo-socia",
+      "data": "2026-12-17",
+      "editoria": "CIDADE",
+      "titulo": "Show solidário rende 6 toneladas de alimentos ao Fundo Social",
+      "resumo": "O Fundo Social de Solidariedade de Ribeirão Preto recebeu cerca de seis toneladas de alimentos arrecadados no show da cantora Pitty, realizado no último sábado (12), com ingresso solidário.",
+      "texto": [
+        "O Fundo Social de Solidariedade de Ribeirão Preto recebeu cerca de seis toneladas de alimentos arrecadados no show da cantora Pitty, realizado no último sábado (12), com ingresso solidário.",
+        "Segundo a Prefeitura, cerca de 40 voluntários ajudaram na arrecadação e na separação das doações. Os alimentos serão destinados a organizações sociais atendidas pelo Fundo Social e a famílias atingidas pelas chuvas na cidade."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/fundo-social-recebe-seis-toneladas-de-alimentos-arrecadados-em-show-realizado-no-ultimo-final-de-sem",
+      "imagem": "",
+      "foto": "midia/2026-12-17/show-solidario-rende-6-toneladas-de-alimentos-ao-fundo-socia-foto.jpg",
+      "credito_foto": "Divulgação/Prefeitura de Ribeirão Preto"
+    },
+    {
+      "id": "2026-12-17-ribeirao-vence-pela-1a-vez-a-principal-categoria-do-band-cid",
+      "data": "2026-12-17",
+      "editoria": "CIDADE",
+      "titulo": "Ribeirão vence pela 1ª vez a principal categoria do Band Cidades Excelentes",
+      "resumo": "Ribeirão Preto conquistou, pela primeira vez, o primeiro lugar na categoria principal do prêmio Band Cidades Excelentes: o Índice Geral de Gestão Municipal (IGMA Geral) entre as cidades com mais de 500 mil habitantes. Na disputa, a cidade ficou à frente de Joinville (SC) e de Niterói (RJ).",
+      "texto": [
+        "Ribeirão Preto conquistou, pela primeira vez, o primeiro lugar na categoria principal do prêmio Band Cidades Excelentes: o Índice Geral de Gestão Municipal (IGMA Geral) entre as cidades com mais de 500 mil habitantes. Na disputa, a cidade ficou à frente de Joinville (SC) e de Niterói (RJ).",
+        "A cerimônia foi realizada na segunda-feira (14), em Brasília, e o prêmio foi recebido pelo prefeito Ricardo Silva, segundo a Prefeitura.",
+        ""
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/ribeirao-preto-conquista-premio-inedito-na-principal-categoria-do-band-cidades-excelentes",
+      "imagem": "",
+      "foto": "midia/2026-12-17/ribeirao-vence-pela-1a-vez-a-principal-categoria-do-band-cid-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-16-refis-de-ribeirao-tem-prazo-prorrogado-ate-23-de-dezembro",
       "data": "2026-12-16",
       "editoria": "SERVIÇO",
