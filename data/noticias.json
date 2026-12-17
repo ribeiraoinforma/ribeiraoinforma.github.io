@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-refis-de-ribeirao-tem-prazo-prorrogado-ate-23-de-dezembro",
+      "data": "2026-12-16",
+      "editoria": "SERVIÇO",
+      "titulo": "Refis de Ribeirão tem prazo prorrogado até 23 de dezembro",
+      "resumo": "A Câmara de Ribeirão Preto aprovou nesta quarta-feira (16) o projeto que prorroga até 23 de dezembro o prazo para aderir ao Refis Ribeirão 2026. O prazo original terminaria nesta sexta-feira (18).",
+      "texto": [
+        "A Câmara de Ribeirão Preto aprovou nesta quarta-feira (16) o projeto que prorroga até 23 de dezembro o prazo para aderir ao Refis Ribeirão 2026. O prazo original terminaria nesta sexta-feira (18).",
+        "O programa permite negociar dívidas com a Prefeitura, como IPTU, ISS, tarifas de água e esgoto e outras taxas, com desconto de até 100% em juros e multas, à vista ou parcelado. Valem débitos de anos anteriores, até 2025, inscritos ou não em dívida ativa."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/ribeirao-preto-prorroga-prazo-para-adesao-ao-refis-2026/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/refis-de-ribeirao-tem-prazo-prorrogado-ate-23-de-dezembro-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Kaboompics/Pexels"
+    },
+    {
+      "id": "2026-12-16-camara-aprova-orcamento-de-r-5-7-bilhoes-para-2027",
+      "data": "2026-12-16",
+      "editoria": "CIDADE",
+      "titulo": "Câmara aprova orçamento de R$ 5,7 bilhões para 2027",
+      "resumo": "A Câmara Municipal de Ribeirão Preto aprovou nesta quarta-feira (16), em segunda discussão e redação final, a Lei Orçamentária Anual (LOA) de 2027, que prevê R$ 5,7 bilhões. O projeto, de autoria do prefeito Ricardo Silva (PSD), estima as receitas e fixa os limites de gastos da Prefeitura para o próximo ano e segue agora para sanção.",
+      "texto": [
+        "A Câmara Municipal de Ribeirão Preto aprovou nesta quarta-feira (16), em segunda discussão e redação final, a Lei Orçamentária Anual (LOA) de 2027, que prevê R$ 5,7 bilhões. O projeto, de autoria do prefeito Ricardo Silva (PSD), estima as receitas e fixa os limites de gastos da Prefeitura para o próximo ano e segue agora para sanção.",
+        "As emendas dos vereadores aprovadas também passam pela análise do prefeito. Na primeira discussão, 79 das 92 emendas apresentadas por vereadores e pela Comissão de Finanças foram aprovadas."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/camara-aprova-orcamento-de-r-57-bilhoes-para-2027/",
+      "imagem": "",
+      "foto": "midia/2026-12-16/camara-aprova-orcamento-de-r-5-7-bilhoes-para-2027-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Ivo Brasil/Pexels"
+    },
+    {
       "id": "2026-12-16-ultima-feira-de-adocao-do-ano-tem-mais-de-100-caes-e-gatos-n",
       "data": "2026-12-16",
       "editoria": "CIDADE",
