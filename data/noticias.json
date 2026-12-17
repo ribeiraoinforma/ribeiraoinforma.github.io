@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-rompimento-de-rede-deixa-5-bairros-sem-agua-ate-as-16h",
+      "data": "2026-12-17",
+      "editoria": "SERVIÇO",
+      "titulo": "Rompimento de rede deixa 5 bairros sem água até as 16h",
+      "resumo": "Um rompimento na rede de abastecimento afeta cinco bairros de Ribeirão Preto nesta quinta-feira (17). A Saerp (Secretaria de Água e Esgoto) precisou interromper o sistema para fazer um reparo de emergência. Entre as áreas afetadas estão o Distrito Empresarial, o Jardim Heitor Rigon, o Jardim Jandaia e a região próxima.",
+      "texto": [
+        "Um rompimento na rede de abastecimento afeta cinco bairros de Ribeirão Preto nesta quinta-feira (17). A Saerp (Secretaria de Água e Esgoto) precisou interromper o sistema para fazer um reparo de emergência. Entre as áreas afetadas estão o Distrito Empresarial, o Jardim Heitor Rigon, o Jardim Jandaia e a região próxima.",
+        "A previsão da Saerp é concluir o serviço às 16h. Depois disso, a água volta aos poucos. Para quem ficar sem abastecimento durante o conserto, a Saerp disponibiliza caminhões-pipa."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/falta-agua-atinge-5-bairros-em-ribeirao-nesta-quinta/",
+      "imagem": "",
+      "foto": "midia/2026-12-17/rompimento-de-rede-deixa-5-bairros-sem-agua-ate-as-16h-foto.jpg",
+      "credito_foto": "Sudarson Alwin/Pexels (imagem ilustrativa)"
+    },
+    {
       "id": "2026-12-17-samba-da-opiniao-faz-show-gratis-de-10-anos-hoje-no-sesc",
       "data": "2026-12-17",
       "editoria": "LAZER",
