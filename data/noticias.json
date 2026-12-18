@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-feira-de-artesanato-regional-ocupa-a-praca-xv-neste-sabado",
+      "data": "2026-12-18",
+      "editoria": "LAZER",
+      "titulo": "Feira de artesanato regional ocupa a Praça XV neste sábado",
+      "resumo": "A Praça XV de Novembro, no Centro de Ribeirão Preto, recebe neste sábado (19) a Feira Regional Raízes do Campo. O evento reúne artesãos de cidades da região, que expõem e vendem peças feitas com técnicas tradicionais, passadas de geração em geração.",
+      "texto": [
+        "A Praça XV de Novembro, no Centro de Ribeirão Preto, recebe neste sábado (19) a Feira Regional Raízes do Campo. O evento reúne artesãos de cidades da região, que expõem e vendem peças feitas com técnicas tradicionais, passadas de geração em geração.",
+        "A proposta é valorizar a cultura popular e o trabalho dos pequenos produtores, numa boa opção para quem ainda procura presentes de Natal. A feira funciona das 9h às 18h, com entrada gratuita."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/show-sertanejo-papai-noel-de-helicoptero-e-festival-de-rua-veja-o-que-fazer-em-ribeirao-neste-fim-de-semana/",
+      "imagem": "",
+      "foto": "midia/2026-12-18/feira-de-artesanato-regional-ocupa-a-praca-xv-neste-sabado-foto.jpg",
+      "credito_foto": "Marco Aurélio Esparza/Wikimedia Commons (CC BY-SA 3.0)",
+      "evento": {
+        "data": "2026-12-19",
+        "hora": "09:00",
+        "local": "Praça XV de Novembro, Centro"
+      }
+    },
+    {
       "id": "2026-12-18-3-linhas-de-onibus-mudam-de-trajeto-a-partir-de-segunda-21",
       "data": "2026-12-18",
       "editoria": "SERVIÇO",
