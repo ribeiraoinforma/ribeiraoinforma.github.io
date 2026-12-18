@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-onde-ver-o-papai-noel-de-graca-ate-o-natal-em-ribeirao-preto",
+      "data": "2026-12-18",
+      "editoria": "LAZER",
+      "titulo": "Onde ver o Papai Noel de graça até o Natal em Ribeirão Preto",
+      "resumo": "O Noel Móvel, que leva o Papai Noel aos bairros de Ribeirão Preto, entra na última semana. A agenda é: hoje (18), às 18h30, no Jardim Irajá, na Praça da Bicicleta (Rua Galileu Galilei, 1272); sábado (19), às 9h, na Vila Tibério, na Praça Coração de Maria (Rua Martinico Prado, 599); domingo (20), às 9h, na Lagoinha, na Praça Ali Yussef Abou (Rua Niterói, 996), e às 16h30 no Sesc (Rua Tibiriçá, 50), dentro do Festival Pé na Rua; e segunda (21), às 18h30, na Vila Virgínia, em frente ao Savegnago da Rua Pio XII, 589.",
+      "texto": [
+        "O Noel Móvel, que leva o Papai Noel aos bairros de Ribeirão Preto, entra na última semana. A agenda é: hoje (18), às 18h30, no Jardim Irajá, na Praça da Bicicleta (Rua Galileu Galilei, 1272); sábado (19), às 9h, na Vila Tibério, na Praça Coração de Maria (Rua Martinico Prado, 599); domingo (20), às 9h, na Lagoinha, na Praça Ali Yussef Abou (Rua Niterói, 996), e às 16h30 no Sesc (Rua Tibiriçá, 50), dentro do Festival Pé na Rua; e segunda (21), às 18h30, na Vila Virgínia, em frente ao Savegnago da Rua Pio XII, 589.",
+        "No Centro, a Casinha do Noel funciona no Centro Cultural Palace, no Quarteirão Paulista, de segunda a sexta das 15h às 21h e nos fins de semana das 10h às 16h, até 23 de dezembro (no último dia, fecha às 18h). A entrada é gratuita. A despedida do Papai Noel será na quarta (23), às 19h, com uma parada que sai da Acirp (Rua Visconde de Inhaúma, 489)."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/noel-movel-entra-na-ultima-semana-em-ribeirao-preto-veja-os-bairros",
+      "imagem": "",
+      "foto": "midia/2026-12-18/onde-ver-o-papai-noel-de-graca-ate-o-natal-em-ribeirao-preto-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Ivan Georgiev/Pexels",
+      "evento": {
+        "data": "2026-12-23",
+        "hora": "19:00",
+        "local": "Acirp, Rua Visconde de Inhaúma, 489"
+      }
+    },
+    {
       "id": "2026-12-18-festival-gratis-no-sesi-tem-renato-teixeira-e-mariana-aydar",
       "data": "2026-12-18",
       "editoria": "LAZER",
