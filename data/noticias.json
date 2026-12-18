@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-festival-gratis-no-sesi-tem-renato-teixeira-e-mariana-aydar",
+      "data": "2026-12-18",
+      "editoria": "LAZER",
+      "titulo": "Festival grátis no Sesi tem Renato Teixeira e Mariana Aydar neste fim de semana",
+      "resumo": "O Festival SESI Brasil movimenta o Sesi de Ribeirão Preto neste sábado (19) e domingo (20) com shows gratuitos. No sábado, sobem ao palco Mariana Aydar, o Fest Voz e o Samba da Opinião. No domingo, a programação traz Piquete e Banda, o cortejo de maracatu do Bloco Cangoma e o show de Renato Teixeira com Yassir Chediak.",
+      "texto": [
+        "O Festival SESI Brasil movimenta o Sesi de Ribeirão Preto neste sábado (19) e domingo (20) com shows gratuitos. No sábado, sobem ao palco Mariana Aydar, o Fest Voz e o Samba da Opinião. No domingo, a programação traz Piquete e Banda, o cortejo de maracatu do Bloco Cangoma e o show de Renato Teixeira com Yassir Chediak.",
+        "Na entrada do festival, a Feira Veg reúne pequenos empreendedores com artesanato, comidas, cosméticos, acessórios e marcas sustentáveis, uma opção para os presentes de Natal. A feira abre no sábado das 16h às 22h e no domingo das 15h às 20h. A entrada é gratuita, mas é preciso reservar o ingresso antes pelo site ou pelo aplicativo Meu SESI, inclusive para visitar só a feira."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/quer-fugir-do-presente-tradicional-feira-reune-opcoes-criativas-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "midia/2026-12-18/festival-gratis-no-sesi-tem-renato-teixeira-e-mariana-aydar-foto.jpg",
+      "credito_foto": "deltafrut/Wikimedia Commons (CC BY 2.0)",
+      "evento": {
+        "data": "2026-12-19",
+        "hora": "16:00",
+        "local": "Sesi Ribeirão Preto"
+      }
+    },
+    {
       "id": "2026-12-18-feira-de-artesanato-regional-ocupa-a-praca-xv-neste-sabado",
       "data": "2026-12-18",
       "editoria": "LAZER",
