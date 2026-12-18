@@ -1,65 +1,65 @@
 {
-  "data": "2026-12-17",
+  "data": "2026-12-18",
   "signos": [
     {
       "nome": "Áries",
       "emoji": "♈",
-      "texto": "Sua energia está alta hoje. Use esse pique para organizar a agenda da semana que vem."
+      "texto": "Sexta pede calma no trânsito e nas conversas. Deixe a pressa de lado e o dia rende mais."
     },
     {
       "nome": "Touro",
       "emoji": "♉",
-      "texto": "Um gesto simples de carinho faz diferença para alguém próximo. Não deixe para depois."
+      "texto": "Bom momento para colocar a casa em ordem antes do fim de semana. Pequenas tarefas trazem alívio."
     },
     {
       "nome": "Gêmeos",
       "emoji": "♊",
-      "texto": "Boas ideias surgem numa conversa despretensiosa. Anote tudo para não esquecer."
+      "texto": "Um recado inesperado pode animar a sua tarde. Responda com carinho."
     },
     {
       "nome": "Câncer",
       "emoji": "♋",
-      "texto": "Dia de cuidar do seu canto. Arrumar a casa pode trazer uma sensação boa de leveza."
+      "texto": "Reserve um tempo para quem você gosta. Um café sem pressa vale mais que muitas mensagens."
     },
     {
       "nome": "Leão",
       "emoji": "♌",
-      "texto": "Seu jeito animado contagia quem está por perto. Aproveite para unir o grupo."
+      "texto": "Sua criatividade está em alta. Aproveite para planejar algo diferente para o Natal."
     },
     {
       "nome": "Virgem",
       "emoji": "♍",
-      "texto": "Detalhes que pareciam pequenos ganham importância. Revise com calma antes de entregar."
+      "texto": "Feche as pendências da semana com tranquilidade. A organização de hoje garante um sábado leve."
     },
     {
       "nome": "Libra",
       "emoji": "♎",
-      "texto": "Equilíbrio é a palavra do dia. Reserve um tempo só para você no fim da tarde."
+      "texto": "Dia bom para fazer as pazes com algo que ficou mal resolvido. Uma conversa franca resolve."
     },
     {
       "nome": "Escorpião",
       "emoji": "♏",
-      "texto": "Confie na sua intuição para resolver uma dúvida antiga. A resposta está mais perto do que parece."
+      "texto": "Confie na sua intuição numa escolha simples. Você sabe mais do que imagina."
     },
     {
       "nome": "Sagitário",
       "emoji": "♐",
-      "texto": "Um convite inesperado pode render bons momentos. Diga sim ao novo."
+      "texto": "Clima de festa no ar. Combine um encontro com amigos e aproveite as boas risadas."
     },
     {
       "nome": "Capricórnio",
       "emoji": "♑",
-      "texto": "Seu esforço começa a aparecer. Reconheça as próprias conquistas, mesmo as pequenas."
+      "texto": "O esforço da semana começa a aparecer. Reconheça o que você já conquistou."
     },
     {
       "nome": "Aquário",
       "emoji": "♒",
-      "texto": "Dia bom para ajudar alguém com um conselho sincero. Sua visão faz diferença."
+      "texto": "Uma ideia nova pode nascer de um passeio diferente. Mude a rota de vez em quando."
     },
     {
       "nome": "Peixes",
       "emoji": "♓",
-      "texto": "A criatividade está em alta. Música, leitura ou um passeio podem inspirar você."
+      "texto": "Escute uma música que você ama e deixe o dia mais leve. Gentileza puxa gentileza."
     }
   ]
 }

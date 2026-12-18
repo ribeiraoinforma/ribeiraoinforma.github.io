@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-3-linhas-de-onibus-mudam-de-trajeto-a-partir-de-segunda-21",
+      "data": "2026-12-18",
+      "editoria": "SERVIÇO",
+      "titulo": "3 linhas de ônibus mudam de trajeto a partir de segunda (21)",
+      "resumo": "A partir desta segunda-feira (21), três linhas do transporte coletivo de Ribeirão Preto passam a rodar com trajetos diferentes, segundo a RP Mobi. No Jardim Piratininga, na zona Oeste, o estreitamento da rua Cruz e Souza no cruzamento com a rua Paschoal Squilace fez duas linhas desviarem pelas ruas Jorge de Lima e Júlio Ribeiro, que ganham pontos novos. Os trechos antigos deixam de ser atendidos e, depois do desvio, os ônibus voltam ao caminho de sempre.",
+      "texto": [
+        "A partir desta segunda-feira (21), três linhas do transporte coletivo de Ribeirão Preto passam a rodar com trajetos diferentes, segundo a RP Mobi. No Jardim Piratininga, na zona Oeste, o estreitamento da rua Cruz e Souza no cruzamento com a rua Paschoal Squilace fez duas linhas desviarem pelas ruas Jorge de Lima e Júlio Ribeiro, que ganham pontos novos. Os trechos antigos deixam de ser atendidos e, depois do desvio, os ônibus voltam ao caminho de sempre.",
+        "Na zona Norte, a linha 102 (Jardim Independência) terá o percurso estendido e vai ligar o bairro ao Terminal Urbano Dra. Evangelina de Carvalho Passig e ao Terminal Rodoviário. Horários e trajetos podem ser conferidos em tempo real no aplicativo gratuito CittaMobi ou pelo telefone 0800 16 16 001."
+      ],
+      "fonte": "ACidade ON / RP Mobi",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/mudancas-no-transporte-3-linhas-de-onibus-em-ribeirao-preto-ganham-novos-trajetos/",
+      "imagem": "",
+      "foto": "midia/2026-12-18/3-linhas-de-onibus-mudam-de-trajeto-a-partir-de-segunda-21-foto.jpg",
+      "credito_foto": "Anderson Bueno Pereira/Wikimedia Commons (CC BY-SA 3.0)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-17-rompimento-de-rede-deixa-5-bairros-sem-agua-ate-as-16h",
       "data": "2026-12-17",
       "editoria": "SERVIÇO",
