@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-o-que-fazer-em-ribeirao-preto-neste-fim-de-semana-de-natal",
+      "data": "2026-12-19",
+      "editoria": "LAZER",
+      "titulo": "O que fazer em Ribeirão Preto neste fim de semana de Natal",
+      "resumo": "O penúltimo fim de semana do ano tem programação para todos os gostos em Ribeirão. Neste sábado (19), a Orquestra Sinfônica de Ribeirão Preto faz o Concerto de Natal às 20h no Theatro Pedro II (ingressos de R$ 30 a R$ 150), o cantor Hungria se apresenta a partir das 20h30 na Fazendinha, com o projeto \"Quintal do Hungria\", e Ney Matogrosso faz show às 21h no Multiplan Hall, no Ribeirão Shopping. Para as crianças, a Trupe Borboletras apresenta o musical gratuito \"Borboletrando\" às 16h no Sesc (Rua Tibiriçá, 50).",
+      "texto": [
+        "O penúltimo fim de semana do ano tem programação para todos os gostos em Ribeirão. Neste sábado (19), a Orquestra Sinfônica de Ribeirão Preto faz o Concerto de Natal às 20h no Theatro Pedro II (ingressos de R$ 30 a R$ 150), o cantor Hungria se apresenta a partir das 20h30 na Fazendinha, com o projeto \"Quintal do Hungria\", e Ney Matogrosso faz show às 21h no Multiplan Hall, no Ribeirão Shopping. Para as crianças, a Trupe Borboletras apresenta o musical gratuito \"Borboletrando\" às 16h no Sesc (Rua Tibiriçá, 50).",
+        "No Centro, o trenzinho de Natal sai do calçadão, na esquina das ruas Visconde de Inhaúma e General Osório, neste sábado a partir das 14h e na segunda (21), terça (22) e quarta (23) a partir das 19h30, a R$ 13 por passeio. A Vila Natalina, no Estádio do Comercial (Av. Dr. Plínio de Castro Prado, 1000), recebe o Papai Noel de helicóptero neste sábado e funciona das 17h às 22h, com ingressos de R$ 20 (adultos) e R$ 65 (crianças). No domingo (20), o Festival Pé na Rua ocupa a Avenida Nove de Julho das 13h às 21h, com entrada gratuita."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/show-sertanejo-papai-noel-de-helicoptero-e-festival-de-rua-veja-o-que-fazer-em-ribeirao-neste-fim-de-semana/",
+      "imagem": "",
+      "foto": "midia/2026-12-19/o-que-fazer-em-ribeirao-preto-neste-fim-de-semana-de-natal-foto.jpg",
+      "credito_foto": "Orquestra Sinfônica de Ribeirão Preto no Theatro Pedro II (arquivo): Marco Aurélio Esparza/Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-18-onde-ver-o-papai-noel-de-graca-ate-o-natal-em-ribeirao-preto",
       "data": "2026-12-18",
       "editoria": "LAZER",

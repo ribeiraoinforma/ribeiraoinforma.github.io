@@ -1,65 +1,65 @@
 {
-  "data": "2026-12-18",
-  "signos": [
-    {
-      "nome": "Áries",
-      "emoji": "♈",
-      "texto": "Sexta pede calma no trânsito e nas conversas. Deixe a pressa de lado e o dia rende mais."
-    },
-    {
-      "nome": "Touro",
-      "emoji": "♉",
-      "texto": "Bom momento para colocar a casa em ordem antes do fim de semana. Pequenas tarefas trazem alívio."
-    },
-    {
-      "nome": "Gêmeos",
-      "emoji": "♊",
-      "texto": "Um recado inesperado pode animar a sua tarde. Responda com carinho."
-    },
-    {
-      "nome": "Câncer",
-      "emoji": "♋",
-      "texto": "Reserve um tempo para quem você gosta. Um café sem pressa vale mais que muitas mensagens."
-    },
-    {
-      "nome": "Leão",
-      "emoji": "♌",
-      "texto": "Sua criatividade está em alta. Aproveite para planejar algo diferente para o Natal."
-    },
-    {
-      "nome": "Virgem",
-      "emoji": "♍",
-      "texto": "Feche as pendências da semana com tranquilidade. A organização de hoje garante um sábado leve."
-    },
-    {
-      "nome": "Libra",
-      "emoji": "♎",
-      "texto": "Dia bom para fazer as pazes com algo que ficou mal resolvido. Uma conversa franca resolve."
-    },
-    {
-      "nome": "Escorpião",
-      "emoji": "♏",
-      "texto": "Confie na sua intuição numa escolha simples. Você sabe mais do que imagina."
-    },
-    {
-      "nome": "Sagitário",
-      "emoji": "♐",
-      "texto": "Clima de festa no ar. Combine um encontro com amigos e aproveite as boas risadas."
-    },
-    {
-      "nome": "Capricórnio",
-      "emoji": "♑",
-      "texto": "O esforço da semana começa a aparecer. Reconheça o que você já conquistou."
-    },
-    {
-      "nome": "Aquário",
-      "emoji": "♒",
-      "texto": "Uma ideia nova pode nascer de um passeio diferente. Mude a rota de vez em quando."
-    },
-    {
-      "nome": "Peixes",
-      "emoji": "♓",
-      "texto": "Escute uma música que você ama e deixe o dia mais leve. Gentileza puxa gentileza."
-    }
-  ]
+ "data": "2026-12-19",
+ "signos": [
+  {
+   "nome": "Áries",
+   "emoji": "♈",
+   "texto": "Sábado bom para sair da rotina e aproveitar a programação da cidade com quem você gosta."
+  },
+  {
+   "nome": "Touro",
+   "emoji": "♉",
+   "texto": "Dia de desacelerar. Um passeio simples pode render boas conversas."
+  },
+  {
+   "nome": "Gêmeos",
+   "emoji": "♊",
+   "texto": "Sua curiosidade está em alta: experimente algo novo neste fim de semana."
+  },
+  {
+   "nome": "Câncer",
+   "emoji": "♋",
+   "texto": "A casa e a família pedem atenção. Um gesto de carinho faz diferença hoje."
+  },
+  {
+   "nome": "Leão",
+   "emoji": "♌",
+   "texto": "Boa energia para encontros e celebrações. Deixe seu brilho aparecer."
+  },
+  {
+   "nome": "Virgem",
+   "emoji": "♍",
+   "texto": "Organizar os planos do Natal agora vai trazer tranquilidade nos próximos dias."
+  },
+  {
+   "nome": "Libra",
+   "emoji": "♎",
+   "texto": "Momento favorável para reaproximar pessoas e aparar arestas."
+  },
+  {
+   "nome": "Escorpião",
+   "emoji": "♏",
+   "texto": "Confie na sua intuição ao escolher onde investir seu tempo hoje."
+  },
+  {
+   "nome": "Sagitário",
+   "emoji": "♐",
+   "texto": "O clima de festa combina com você. Aproveite para rir e se divertir."
+  },
+  {
+   "nome": "Capricórnio",
+   "emoji": "♑",
+   "texto": "Reserve um tempo para descansar; o fim de ano também é para recarregar."
+  },
+  {
+   "nome": "Aquário",
+   "emoji": "♒",
+   "texto": "Ideias criativas surgem em conversas com amigos. Anote o que inspirar você."
+  },
+  {
+   "nome": "Peixes",
+   "emoji": "♓",
+   "texto": "Música e arte tocam seu coração neste sábado. Deixe-se levar."
+  }
+ ]
 }
