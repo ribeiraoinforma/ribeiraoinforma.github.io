@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-justica-nega-adiamento-e-mantem-prazo-para-saida-de-familias",
+      "data": "2026-12-19",
+      "editoria": "CIDADE",
+      "titulo": "Justiça nega adiamento e mantém prazo para saída de famílias perto da Barragem Santa Tereza",
+      "resumo": "A Justiça negou os pedidos para adiar a saída das famílias das comunidades Vida Nova e Uirapuru, que vivem no entorno da Barragem Santa Tereza, em Ribeirão Preto. Com a decisão do juiz da 1ª Vara da Fazenda Pública, segue valendo o prazo de 18 de dezembro para a desocupação da área. A Prefeitura tinha pedido mais 90 dias, a Defensoria Pública queria estender o prazo até 14 de fevereiro de 2027 e a OAB também pediu adiamento.",
+      "texto": [
+        "A Justiça negou os pedidos para adiar a saída das famílias das comunidades Vida Nova e Uirapuru, que vivem no entorno da Barragem Santa Tereza, em Ribeirão Preto. Com a decisão do juiz da 1ª Vara da Fazenda Pública, segue valendo o prazo de 18 de dezembro para a desocupação da área. A Prefeitura tinha pedido mais 90 dias, a Defensoria Pública queria estender o prazo até 14 de fevereiro de 2027 e a OAB também pediu adiamento.",
+        "Na decisão, o juiz afirmou que a situação é urgente, que a possibilidade de inundação põe em risco a vida dos moradores e que o período de chuvas torna o quadro ainda mais preocupante. Os novos estudos apresentados pela Prefeitura poderão ser analisados depois, mas não mudam o prazo agora.",
+        "A Prefeitura informou que vai recorrer. Segundo o município, um estudo do IPT feito em 10 de dezembro classificou a região como de risco médio, sem perigo imediato, e cada imóvel deveria ser avaliado separadamente. A Defesa Civil instalou medidores do nível da água, sinalizou rotas de fuga e pontos de encontro e treinou lideranças da comunidade. O desassoreamento da barragem já retirou mais de 21,8 mil metros cúbicos de sedimentos até 30 de novembro.",
+        "As famílias que deixam a área têm direito a auxílio-aluguel de R$ 810 por mês. A Prefeitura quer estender o benefício para até dois anos, o tempo previsto para a entrega de moradias definitivas, mas a mudança ainda depende de aprovação da Câmara."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/justica-nega-adiamento-e-mantem-prazo-para-saida-de-familias-da-barragem-santa-tereza/",
+      "imagem": "",
+      "foto": "midia/2026-12-19/justica-nega-adiamento-e-mantem-prazo-para-saida-de-familias-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: SHOX ART/Pexels",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-19-o-que-fazer-em-ribeirao-preto-neste-fim-de-semana-de-natal",
       "data": "2026-12-19",
       "editoria": "LAZER",
