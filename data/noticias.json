@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-parque-raya-fecha-na-segunda-21-para-manutencao-e-reabre-as",
+      "data": "2026-12-19",
+      "editoria": "SERVIÇO",
+      "titulo": "Parque Raya fecha na segunda (21) para manutenção e reabre às 17h",
+      "resumo": "O Parque Luís Carlos Raya vai ficar fechado ao público na segunda-feira (21) para serviços de roçada e manutenção, coordenados pela Secretaria Municipal de Infraestrutura e Zeladoria. A previsão é que os trabalhos terminem até as 17h, quando o parque reabre para visitação.",
+      "texto": [
+        "O Parque Luís Carlos Raya vai ficar fechado ao público na segunda-feira (21) para serviços de roçada e manutenção, coordenados pela Secretaria Municipal de Infraestrutura e Zeladoria. A previsão é que os trabalhos terminem até as 17h, quando o parque reabre para visitação.",
+        "Segundo a Prefeitura, os serviços dependem do tempo: se chover, a manutenção será suspensa, o parque continua aberto e os trabalhos serão remarcados."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/parque-luis-carlos-raya-ficara-fechado-na-proxima-segunda-feira-21-para-servicos-de-manutencao",
+      "imagem": "",
+      "foto": "midia/2026-12-19/parque-raya-fecha-na-segunda-21-para-manutencao-e-reabre-as-foto.jpg",
+      "credito_foto": "Parque Raya: Anderson Bueno Pereira / Wikimedia Commons, domínio público"
+    },
+    {
       "id": "2026-12-19-justica-nega-adiamento-e-mantem-prazo-para-saida-de-familias",
       "data": "2026-12-19",
       "editoria": "CIDADE",
