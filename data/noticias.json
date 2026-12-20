@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-mercadao-de-ribeirao-abre-ate-19h-de-segunda-a-quarta-para-a",
+      "data": "2026-12-20",
+      "editoria": "SERVIÇO",
+      "titulo": "Mercadão de Ribeirão abre até 19h de segunda a quarta para as compras de Natal",
+      "resumo": "O Mercadão Central de Ribeirão Preto terá horário especial na reta final para o Natal. Neste domingo (20), funciona das 8h às 13h. Na segunda (21), terça (22) e quarta (23), os boxes abrem das 7h às 19h, e na véspera de Natal, quinta-feira (24), das 7h às 16h.",
+      "texto": [
+        "O Mercadão Central de Ribeirão Preto terá horário especial na reta final para o Natal. Neste domingo (20), funciona das 8h às 13h. Na segunda (21), terça (22) e quarta (23), os boxes abrem das 7h às 19h, e na véspera de Natal, quinta-feira (24), das 7h às 16h.",
+        "Para as compras do Réveillon, o Mercadão abre em 31 de dezembro, quinta-feira, das 7h às 15h. Inaugurado em 1900, o mercado ganhou o prédio atual em 1958, depois do incêndio que destruiu o antigo em 1942."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/vai-ao-mercadao-veja-os-horarios-especiais-de-fim-de-ano/",
+      "imagem": "",
+      "foto": "midia/2026-12-20/mercadao-de-ribeirao-abre-ate-19h-de-segunda-a-quarta-para-a-foto.jpg",
+      "credito_foto": "Mercadão Central: Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-20-feira-de-artesanato-de-natal-comeca-hoje-na-praca-xv-e-vai-a",
       "data": "2026-12-20",
       "editoria": "LAZER",
