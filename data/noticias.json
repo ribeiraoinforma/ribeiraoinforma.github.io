@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-feira-de-artesanato-de-natal-comeca-hoje-na-praca-xv-e-vai-a",
+      "data": "2026-12-20",
+      "editoria": "LAZER",
+      "titulo": "Feira de Artesanato de Natal começa hoje na Praça XV e vai até quarta (24)",
+      "resumo": "Começa neste domingo (20) a Feira de Artesanato especial de Natal na Praça XV de Novembro, no Centro de Ribeirão Preto. Até a véspera de Natal, quarta-feira (24), artesãos da cidade vendem peças autorais, artigos de decoração e opções de presente para o fim de ano. A entrada é gratuita.",
+      "texto": [
+        "Começa neste domingo (20) a Feira de Artesanato especial de Natal na Praça XV de Novembro, no Centro de Ribeirão Preto. Até a véspera de Natal, quarta-feira (24), artesãos da cidade vendem peças autorais, artigos de decoração e opções de presente para o fim de ano. A entrada é gratuita.",
+        "A feira acompanha o horário do comércio do Centro, para aproveitar o movimento das compras de Natal. A realização é da Prefeitura, pela Secretaria Municipal da Cultura e Turismo."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/praca-xv-recebe-feira-de-artesanato-especial-de-natal-entre-os-dias-20-e-24-de-dezembro",
+      "imagem": "",
+      "foto": "midia/2026-12-20/feira-de-artesanato-de-natal-comeca-hoje-na-praca-xv-e-vai-a-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Rafael Cerqueira/Pexels",
+      "evento": {
+        "data": "2026-12-20",
+        "fim": "2026-12-24",
+        "local": "Praça XV de Novembro, Centro"
+      }
+    },
+    {
       "id": "2026-12-19-parque-raya-fecha-na-segunda-21-para-manutencao-e-reabre-as",
       "data": "2026-12-19",
       "editoria": "SERVIÇO",
