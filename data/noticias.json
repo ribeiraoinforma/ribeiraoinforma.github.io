@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-caravana-de-natal-da-coca-cola-passa-por-ribeirao-neste-domi",
+      "data": "2026-12-20",
+      "editoria": "LAZER",
+      "titulo": "Caravana de Natal da Coca-Cola passa por Ribeirão neste domingo; veja o trajeto",
+      "resumo": "A Caravana de Natal da Coca-Cola, com caminhões decorados e iluminados e a presença do Papai Noel, percorre Ribeirão Preto neste domingo (20). A saída está prevista para as 19h na avenida Presidente Castelo Branco, perto da rua Orestes Morandini, e a localização dos caminhões pode ser acompanhada em tempo real pelo site oficial da caravana.",
+      "texto": [
+        "A Caravana de Natal da Coca-Cola, com caminhões decorados e iluminados e a presença do Papai Noel, percorre Ribeirão Preto neste domingo (20). A saída está prevista para as 19h na avenida Presidente Castelo Branco, perto da rua Orestes Morandini, e a localização dos caminhões pode ser acompanhada em tempo real pelo site oficial da caravana.",
+        "Entre os pontos do trajeto estão as avenidas Presidente Kennedy, Barão do Bananal, Cavalheiro Paschoal Innechi, Guido Golfeto, Coronel Quito Junqueira, Marechal Costa e Silva, Lafayette, Maestro Hervé Cordovil, José De Laurentis e Magid Simão Trad. A última passagem pela cidade está prevista para quarta-feira (23), a partir das 19h, pelo Ipiranga, avenidas Caramuru, Professor João Fiúsa e Independência e pelos jardins Canadá, João Rossi e Nova Aliança."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/veja-por-quais-ruas-e-avenidas-a-caravana-de-natal-vai-passar-neste-domingo/",
+      "imagem": "",
+      "foto": "midia/2026-12-20/caravana-de-natal-da-coca-cola-passa-por-ribeirao-neste-domi-foto.jpg",
+      "credito_foto": "Marco Aurélio Esparza/Wikimedia Commons (CC BY-SA 3.0), arquivo, caravana em Sertãozinho",
+      "evento": {
+        "data": "2026-12-20",
+        "hora": "19:00",
+        "local": "Av. Presidente Castelo Branco, Ribeirão Preto"
+      }
+    },
+    {
       "id": "2026-12-20-mercadao-de-ribeirao-abre-ate-19h-de-segunda-a-quarta-para-a",
       "data": "2026-12-20",
       "editoria": "SERVIÇO",
