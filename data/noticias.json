@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-inmet-coloca-ribeirao-e-regiao-em-alerta-para-tempestade-ate",
+      "data": "2026-12-20",
+      "editoria": "CIDADE",
+      "titulo": "Inmet coloca Ribeirão e região em alerta para tempestade até o fim da noite deste domingo",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (20) um alerta amarelo de tempestade, de \"perigo potencial\", para as regiões oeste, central, norte e leste do estado de São Paulo, incluindo Ribeirão Preto. O aviso vale até o fim da noite e prevê chuva de 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e queda de granizo, com baixo risco de queda de galhos, alagamentos e falta de energia.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (20) um alerta amarelo de tempestade, de \"perigo potencial\", para as regiões oeste, central, norte e leste do estado de São Paulo, incluindo Ribeirão Preto. O aviso vale até o fim da noite e prevê chuva de 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e queda de granizo, com baixo risco de queda de galhos, alagamentos e falta de energia.",
+        "A orientação é não se abrigar debaixo de árvores durante as rajadas de vento, não estacionar perto de torres de transmissão e placas de propaganda e evitar usar aparelhos ligados na tomada. Em caso de emergência, os telefones são o da Defesa Civil (199) e o do Corpo de Bombeiros (193)."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-alerta-estado-de-sp-para-chuva-ventos-intensos-e-granizo/",
+      "imagem": "",
+      "foto": "midia/2026-12-20/inmet-coloca-ribeirao-e-regiao-em-alerta-para-tempestade-ate-foto.jpg",
+      "credito_foto": "Marco Aurélio Esparza/Wikimedia Commons (CC BY-SA 3.0), arquivo"
+    },
+    {
       "id": "2026-12-20-caravana-de-natal-da-coca-cola-passa-por-ribeirao-neste-domi",
       "data": "2026-12-20",
       "editoria": "LAZER",
