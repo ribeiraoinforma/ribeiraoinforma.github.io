@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-21-feira-de-vinil-faz-edicao-de-fim-de-ano-nesta-terca-com-troc",
+      "data": "2026-12-21",
+      "editoria": "CULTURA",
+      "titulo": "Feira de Vinil faz edição de fim de ano nesta terça, com troca e venda de discos",
+      "resumo": "A Feira de Vinil de Ribeirão Preto faz nesta terça-feira (22), às 19h, uma edição de confraternização de fim de ano no Bar da Nove, na avenida Nove de Julho, 662, no Centro. O tema é a história das capas mais marcantes da música, com bate-papo, audição comentada e troca e venda de discos.",
+      "texto": [
+        "A Feira de Vinil de Ribeirão Preto faz nesta terça-feira (22), às 19h, uma edição de confraternização de fim de ano no Bar da Nove, na avenida Nove de Julho, 662, no Centro. O tema é a história das capas mais marcantes da música, com bate-papo, audição comentada e troca e venda de discos.",
+        "A entrada é livre. Os organizadores convidam o público a levar os próprios discos e contar curiosidades sobre eles."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/feira-de-vinil-realiza-bate-papo-com-troca-e-venda-de-discos/",
+      "imagem": "",
+      "foto": "midia/2026-12-21/feira-de-vinil-faz-edicao-de-fim-de-ano-nesta-terca-com-troc-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Ivett M/Pexels",
+      "evento": {
+        "data": "2026-12-22",
+        "hora": "19:00",
+        "local": "Bar da Nove, Av. Nove de Julho, 662, Centro"
+      }
+    },
+    {
+      "id": "2026-12-21-helena-e-miguel-sao-os-nomes-mais-registrados-em-ribeirao-pr",
+      "data": "2026-12-21",
+      "editoria": "CIDADE",
+      "titulo": "Helena e Miguel são os nomes mais registrados em Ribeirão Preto em 2026",
+      "resumo": "Helena foi o nome mais escolhido pelas famílias de Ribeirão Preto em 2026, com 149 registros de nascimento, segundo levantamento da Arpen-Brasil feito a partir dos cartórios. Cecília aparece em segundo, com 132, e Miguel, o nome masculino mais comum, vem em terceiro, com 115. Samuel (85), Alice e Arthur (84 cada) completam o topo da lista.",
+      "texto": [
+        "Helena foi o nome mais escolhido pelas famílias de Ribeirão Preto em 2026, com 149 registros de nascimento, segundo levantamento da Arpen-Brasil feito a partir dos cartórios. Cecília aparece em segundo, com 132, e Miguel, o nome masculino mais comum, vem em terceiro, com 115. Samuel (85), Alice e Arthur (84 cada) completam o topo da lista.",
+        "Entre as meninas, também estão no ranking Antonella, Maitê, Aurora, Olívia, Maria Cecília, Laura e Maria Alice. Entre os meninos, Ravi, Benício, Davi, Bernardo, Levi, Heitor e Isaac. Os dados estão no Portal da Transparência do Registro Civil."
+      ],
+      "fonte": "Arpen-Brasil / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/helena-miguel-e-cecilia-veja-ranking-com-os-nomes-mais-registrados-em-ribeirao-em-2026/",
+      "imagem": "",
+      "foto": "midia/2026-12-21/helena-e-miguel-sao-os-nomes-mais-registrados-em-ribeirao-pr-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Laurissa Booyse/Pexels"
+    },
+    {
       "id": "2026-12-21-comercio-de-rua-de-ribeirao-abre-das-9h-as-22h-ate-quarta-e",
       "data": "2026-12-21",
       "editoria": "SERVIÇO",
