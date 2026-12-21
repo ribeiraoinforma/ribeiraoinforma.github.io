@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-21-comercio-de-rua-de-ribeirao-abre-das-9h-as-22h-ate-quarta-e",
+      "data": "2026-12-21",
+      "editoria": "SERVIÇO",
+      "titulo": "Comércio de rua de Ribeirão abre das 9h às 22h até quarta e fecha às 18h na véspera de Natal",
+      "resumo": "O comércio de rua de Ribeirão Preto segue em horário estendido para as compras de Natal: de segunda (21) a quarta-feira (23), as lojas podem abrir das 9h às 22h. Na véspera, quinta-feira (24), o funcionamento vai das 9h às 18h, e no dia 25 todas as lojas de rua ficam fechadas. A escala foi definida na convenção coletiva entre o Sincovarp, sindicato do comércio varejista, e o Sincomerciários.",
+      "texto": [
+        "O comércio de rua de Ribeirão Preto segue em horário estendido para as compras de Natal: de segunda (21) a quarta-feira (23), as lojas podem abrir das 9h às 22h. Na véspera, quinta-feira (24), o funcionamento vai das 9h às 18h, e no dia 25 todas as lojas de rua ficam fechadas. A escala foi definida na convenção coletiva entre o Sincovarp, sindicato do comércio varejista, e o Sincomerciários.",
+        "Os shoppings da cidade têm horários especiais próprios no fim de ano, e a orientação é conferir com cada um antes de sair. No Centro, o Natal Luz da Acirp segue com visitas ao Papai Noel no Centro Cultural Palace até quarta (23)."
+      ],
+      "fonte": "Sincovarp / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/comercio-de-rua-fica-aberto-ate-mais-tarde-a-partir-de-hoje/",
+      "imagem": "",
+      "foto": "midia/2026-12-21/comercio-de-rua-de-ribeirao-abre-das-9h-as-22h-ate-quarta-e-foto.jpg",
+      "credito_foto": "Fasouzafreitas/Wikimedia Commons (CC BY-SA 4.0)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-20-inmet-coloca-ribeirao-e-regiao-em-alerta-para-tempestade-ate",
       "data": "2026-12-20",
       "editoria": "CIDADE",
