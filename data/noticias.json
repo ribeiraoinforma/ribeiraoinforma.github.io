@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-refis-de-ribeirao-termina-nesta-quarta-23-veja-como-aderir",
+      "data": "2026-12-22",
+      "editoria": "SERVIÇO",
+      "titulo": "Refis de Ribeirão termina nesta quarta (23): veja como aderir",
+      "resumo": "O prazo para entrar no Refis Ribeirão 2026 termina nesta quarta-feira (23). O programa permite negociar dívidas com a Prefeitura, como IPTU, ISS, taxas e tarifas de água e esgoto, com desconto de até 100% em multa e juros no pagamento à vista e de 85% a 55% no parcelado.",
+      "texto": [
+        "O prazo para entrar no Refis Ribeirão 2026 termina nesta quarta-feira (23). O programa permite negociar dívidas com a Prefeitura, como IPTU, ISS, taxas e tarifas de água e esgoto, com desconto de até 100% em multa e juros no pagamento à vista e de 85% a 55% no parcelado.",
+        "Entram débitos de até 2025 (no caso de água e esgoto, até setembro de 2026), inscritos ou não em dívida ativa. A adesão é feita pelo portal da Prefeitura ou no Poupatempo."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto / Câmara Municipal",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/ribeirao-preto-prorroga-prazo-para-adesao-ao-refis-2026/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/refis-de-ribeirao-termina-nesta-quarta-23-veja-como-aderir-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Daniel Dan/Pexels",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-21-feira-de-vinil-faz-edicao-de-fim-de-ano-nesta-terca-com-troc",
       "data": "2026-12-21",
       "editoria": "CULTURA",
