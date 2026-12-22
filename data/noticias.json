@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-nova-linha-de-onibus-146-vai-ligar-o-parque-ribeirao-a-regia",
+      "data": "2026-12-22",
+      "editoria": "CIDADE",
+      "titulo": "Nova linha de ônibus 146 vai ligar o Parque Ribeirão à região do HC a partir de 4 de janeiro",
+      "resumo": "Ribeirão Preto ganha uma nova linha de ônibus em janeiro. A linha 146 – Parque Ribeirão–Hospitais começa a circular em 4 de janeiro, em fase experimental, de segunda a sexta-feira, ligando o bairro ao Terminal Hospital das Clínicas. O trajeto sai do terminal, vai até o Parque Ribeirão passando pela região da Avenida Independência e volta ao HC. As saídas do terminal vão das 4h55 às 22h55, com intervalo de 45 minutos.",
+      "texto": [
+        "Ribeirão Preto ganha uma nova linha de ônibus em janeiro. A linha 146 – Parque Ribeirão–Hospitais começa a circular em 4 de janeiro, em fase experimental, de segunda a sexta-feira, ligando o bairro ao Terminal Hospital das Clínicas. O trajeto sai do terminal, vai até o Parque Ribeirão passando pela região da Avenida Independência e volta ao HC. As saídas do terminal vão das 4h55 às 22h55, com intervalo de 45 minutos.",
+        "Com a mudança, as linhas 399 – Circular 3 e 499 – Circular 4 deixam de operar a partir de 1º de janeiro. Segundo a reorganização, o objetivo é ajustar a oferta de ônibus à demanda de passageiros, melhorar a frequência e facilitar a integração entre as linhas. No Parque Ribeirão, os pontos de embarque ficam na Rua Samuel Martinelli (pontos 1194, no número 509, e 1152, no número 596)."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-tera-nova-linha-de-onibus-a-partir-de-janeiro/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/nova-linha-de-onibus-146-vai-ligar-o-parque-ribeirao-a-regia-foto.jpg",
+      "credito_foto": "Ônibus do transporte coletivo de Ribeirão (arquivo): Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-22-matheus-ceara-apresenta-show-solo-no-theatro-pedro-ii-em-1o",
       "data": "2026-12-22",
       "editoria": "CULTURA",
