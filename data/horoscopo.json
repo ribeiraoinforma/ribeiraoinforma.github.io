@@ -1,65 +1,65 @@
 {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "signos": [
     {
       "nome": "Áries",
       "emoji": "♈",
-      "texto": "Semana de Natal começa com pique: organize a lista de tarefas logo cedo e tudo flui melhor."
+      "texto": "Dia bom para resolver pendências antes do Natal. Uma lista simples ajuda a não esquecer nada."
     },
     {
       "nome": "Touro",
       "emoji": "♉",
-      "texto": "Bom dia para resolver pendências práticas com calma. Um gesto simples aproxima alguém querido."
+      "texto": "O clima de fim de ano pede calma. Aproveite um momento tranquilo com quem você gosta."
     },
     {
       "nome": "Gêmeos",
       "emoji": "♊",
-      "texto": "Conversas animadas marcam a segunda. Aproveite para combinar os encontros de fim de ano."
+      "texto": "Conversas animadas marcam a terça. Uma mensagem inesperada pode alegrar o seu dia."
     },
     {
       "nome": "Câncer",
       "emoji": "♋",
-      "texto": "Clima de casa cheia no coração. Reserve um tempo para quem você gosta de ouvir."
+      "texto": "A casa e a família ganham destaque. Um pequeno gesto de carinho faz grande diferença."
     },
     {
       "nome": "Leão",
       "emoji": "♌",
-      "texto": "Sua energia contagia o grupo hoje. Use isso para puxar uma boa ideia para o Natal."
+      "texto": "Sua energia contagia quem está por perto. Bom dia para organizar a festa de Natal."
     },
     {
       "nome": "Virgem",
       "emoji": "♍",
-      "texto": "Dia ótimo para colocar ordem nas coisas. Pequenos ajustes trazem tranquilidade para a semana."
+      "texto": "Os detalhes estão a seu favor. Termine o que começou e reserve um tempo para descansar."
     },
     {
       "nome": "Libra",
       "emoji": "♎",
-      "texto": "Equilíbrio entre trabalho e descanso é a chave. Um momento leve no fim do dia faz bem."
+      "texto": "Harmonia nos encontros de hoje. Uma boa conversa resolve um mal-entendido antigo."
     },
     {
       "nome": "Escorpião",
       "emoji": "♏",
-      "texto": "Foco ajuda a encerrar o que ficou para trás. Abra espaço para as novidades de dezembro."
+      "texto": "Intuição em alta. Confie no seu jeito de fazer as coisas e siga em frente."
     },
     {
       "nome": "Sagitário",
       "emoji": "♐",
-      "texto": "Vontade de sair e celebrar aparece forte. Planeje com antecedência e aproveite sem correria."
+      "texto": "Vontade de sair e encontrar os amigos. Um passeio curto pode render boas risadas."
     },
     {
       "nome": "Capricórnio",
       "emoji": "♑",
-      "texto": "Sua estação começa e traz disposição. Bom momento para pensar nos planos do próximo ano."
+      "texto": "Começa a sua estação e, com ela, novos planos. Anote as ideias que surgirem."
     },
     {
       "nome": "Aquário",
       "emoji": "♒",
-      "texto": "Ideias criativas surgem com facilidade. Compartilhe com amigos e veja o projeto ganhar forma."
+      "texto": "Criatividade em alta. Uma ideia diferente pode deixar o Natal ainda mais especial."
     },
     {
       "nome": "Peixes",
       "emoji": "♓",
-      "texto": "Sensibilidade em alta deixa o dia mais bonito. Um recado carinhoso pode alegrar alguém."
+      "texto": "Dia sensível e acolhedor. Ouça uma música de que você gosta e aproveite o momento."
     }
   ]
 }
