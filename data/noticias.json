@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-matheus-ceara-apresenta-show-solo-no-theatro-pedro-ii-em-1o",
+      "data": "2026-12-22",
+      "editoria": "CULTURA",
+      "titulo": "Matheus Ceará apresenta show solo no Theatro Pedro II em 1º de maio",
+      "resumo": "O humorista Matheus Ceará, conhecido pela \"A Praça é Nossa\", do SBT, apresenta seu show solo no Theatro Pedro II no sábado, 1º de maio de 2027, às 20h. O espetáculo comemora 29 anos de carreira e 18 de televisão, com piadas inéditas, histórias do cotidiano e o quadro \"Vocês Pedem, Eu Conto\", em que a plateia escolhe os temas. Nascido em Fortaleza, ele se mudou para o interior de São Paulo aos 8 anos.",
+      "texto": [
+        "O humorista Matheus Ceará, conhecido pela \"A Praça é Nossa\", do SBT, apresenta seu show solo no Theatro Pedro II no sábado, 1º de maio de 2027, às 20h. O espetáculo comemora 29 anos de carreira e 18 de televisão, com piadas inéditas, histórias do cotidiano e o quadro \"Vocês Pedem, Eu Conto\", em que a plateia escolhe os temas. Nascido em Fortaleza, ele se mudou para o interior de São Paulo aos 8 anos.",
+        "O show dura 1h10 e tem classificação de 16 anos. Os ingressos, vendidos pelo site Mega Bilheteria, vão de R$ 35 (meia no Balcão Simples) a R$ 120 (inteira na Plateia A), mais taxa. O Theatro Pedro II fica na Rua Álvares Cabral, 370, no Centro."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/matheus-ceara-se-apresenta-no-theatro-pedro-ii/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/matheus-ceara-apresenta-show-solo-no-theatro-pedro-ii-em-1o-foto.jpg",
+      "credito_foto": "Theatro Pedro II: Sandra Regina de Castro T./Wikimedia Commons, CC BY-SA 4.0",
+      "evento": {
+        "data": "2027-05-01",
+        "hora": "20:00",
+        "local": "Theatro Pedro II, Rua Álvares Cabral, 370, Centro"
+      }
+    },
+    {
+      "id": "2026-12-22-bancos-abrem-so-das-9h-as-11h-na-vespera-de-natal-veja-os-di",
+      "data": "2026-12-22",
+      "editoria": "SERVIÇO",
+      "titulo": "Bancos abrem só das 9h às 11h na véspera de Natal; veja os dias sem atendimento",
+      "resumo": "As agências bancárias de Ribeirão Preto terão horário especial nas festas de fim de ano, segundo a Federação Brasileira de Bancos (Febraban). Na véspera de Natal, quinta-feira (24), o atendimento presencial será das 9h às 11h. Não haverá atendimento nos dias 25 e 31 de dezembro e 1º de janeiro, nem nos sábados 26 de dezembro e 2 de janeiro. O último dia de expediente normal do ano é quarta-feira (30), e as agências voltam a abrir na segunda-feira, 4 de janeiro.",
+      "texto": [
+        "As agências bancárias de Ribeirão Preto terão horário especial nas festas de fim de ano, segundo a Federação Brasileira de Bancos (Febraban). Na véspera de Natal, quinta-feira (24), o atendimento presencial será das 9h às 11h. Não haverá atendimento nos dias 25 e 31 de dezembro e 1º de janeiro, nem nos sábados 26 de dezembro e 2 de janeiro. O último dia de expediente normal do ano é quarta-feira (30), e as agências voltam a abrir na segunda-feira, 4 de janeiro.",
+        "Em 25 e 31 de dezembro e em 1º de janeiro não há compensação bancária, como TED. O Pix funciona normalmente, 24 horas por dia, e os aplicativos e o internet banking continuam disponíveis para pagamentos, transferências e agendamentos. As salas de autoatendimento podem abrir, conforme a decisão de cada banco, e boletos também podem ser pagos pelo DDA."
+      ],
+      "fonte": "Febraban / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/bancos-terao-horario-especial-no-natal-e-ano-novo-veja-quando-as-agencias-abrem/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/bancos-abrem-so-das-9h-as-11h-na-vespera-de-natal-veja-os-di-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Wilfredo Rodríguez/Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-22-cardeal-sergio-da-rocha-nascido-em-dobrada-e-o-novo-arcebisp",
       "data": "2026-12-22",
       "editoria": "ESTADO",
