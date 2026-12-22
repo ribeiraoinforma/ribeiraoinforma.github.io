@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-nova-onda-de-calor-comeca-nesta-quarta-23-e-deve-levar-ribei",
+      "data": "2026-12-22",
+      "editoria": "CIDADE",
+      "titulo": "Nova onda de calor começa nesta quarta (23) e deve levar Ribeirão a 37°C",
+      "resumo": "Uma nova onda de calor começa nesta quarta-feira (23) e deve durar até 1º de janeiro, segundo a Climatempo. O fenômeno atinge as cinco regiões do país, com mais força no Sudeste e no Centro-Oeste, e as temperaturas podem ficar de 5°C a 7°C acima da média em boa parte do território. O interior paulista está entre as áreas de calor mais intenso.",
+      "texto": [
+        "Uma nova onda de calor começa nesta quarta-feira (23) e deve durar até 1º de janeiro, segundo a Climatempo. O fenômeno atinge as cinco regiões do país, com mais força no Sudeste e no Centro-Oeste, e as temperaturas podem ficar de 5°C a 7°C acima da média em boa parte do território. O interior paulista está entre as áreas de calor mais intenso.",
+        "Em Ribeirão Preto, a previsão é de 23°C a 35°C nesta terça (22), máxima de 36°C na quarta (23) e na véspera de Natal (24), de 35°C no Natal (25) e de 37°C no sábado (26). Há chance de pancadas de chuva à noite na quinta e na sexta. Beba bastante água e evite o sol forte no meio do dia."
+      ],
+      "fonte": "Climatempo / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/onda-de-calor-no-natal-fenomeno-ja-tem-data-para-comecar-e-deve-elevar-temperaturas-em-ate-7c/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/nova-onda-de-calor-comeca-nesta-quarta-23-e-deve-levar-ribei-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Marcelo Dias/Pexels"
+    },
+    {
       "id": "2026-12-22-pat-de-ribeirao-tem-135-vagas-em-49-profissoes-atendimento-e",
       "data": "2026-12-22",
       "editoria": "SERVIÇO",
@@ -33,6 +49,38 @@
       "credito_foto": "Imagem ilustrativa: Daniel Dan/Pexels",
       "notificar": true,
       "destaque": true
+    },
+    {
+      "id": "2026-12-21-comercial-estreia-na-serie-a4-em-14-de-fevereiro-contra-o-le",
+      "data": "2026-12-21",
+      "editoria": "ESPORTE",
+      "titulo": "Comercial estreia na Série A4 em 14 de fevereiro, contra o Lemense; veja a tabela",
+      "resumo": "A Federação Paulista de Futebol divulgou a tabela do Paulista Série A4 de 2027, e o Comercial estreia no domingo, 14 de fevereiro, fora de casa, contra o Lemense. O primeiro jogo no Palma Travassos será na quarta, 17 de fevereiro, contra o Barretos. O Leão está no Grupo 1, com América, Barretos, Taquaritinga, Grêmio São-Carlense, Lemense, Tanabi e VOCEM.",
+      "texto": [
+        "A Federação Paulista de Futebol divulgou a tabela do Paulista Série A4 de 2027, e o Comercial estreia no domingo, 14 de fevereiro, fora de casa, contra o Lemense. O primeiro jogo no Palma Travassos será na quarta, 17 de fevereiro, contra o Barretos. O Leão está no Grupo 1, com América, Barretos, Taquaritinga, Grêmio São-Carlense, Lemense, Tanabi e VOCEM.",
+        "A primeira fase tem 14 rodadas, em turno e returno dentro do grupo, e termina em 10 de abril, com Taquaritinga x Comercial. Os quatro primeiros vão às quartas de final (18 e 25 de abril), depois semifinais (2 e 9 de maio) e finais (16 e 23 de maio). Os dois finalistas sobem para a Série A3 de 2028. Datas e horários ainda podem mudar a pedido dos clubes, da TV ou da PM."
+      ],
+      "fonte": "ACidade ON / Federação Paulista de Futebol",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+      "imagem": "",
+      "foto": "midia/2026-12-21/comercial-estreia-na-serie-a4-em-14-de-fevereiro-contra-o-le-foto.jpg",
+      "credito_foto": "Estádio Palma Travassos (arquivo, 2019): Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-21-ribeirao-tem-500-vagas-em-cursos-gratis-e-online-para-quem-q",
+      "data": "2026-12-21",
+      "editoria": "SERVIÇO",
+      "titulo": "Ribeirão tem 500 vagas em cursos grátis e online para quem quer empreender",
+      "resumo": "O programa Qualifica SP Empreenda, da Secretaria de Desenvolvimento Econômico do Governo de SP, abriu 500 vagas em dez cursos gratuitos e online, com certificado. Entre os temas estão como vender pelo WhatsApp, como entrar em marketplaces, MEI na prática, controle de caixa, gestão de estoque, custos e preço, atendimento ao cliente e empreendedorismo em estética e beleza.",
+      "texto": [
+        "O programa Qualifica SP Empreenda, da Secretaria de Desenvolvimento Econômico do Governo de SP, abriu 500 vagas em dez cursos gratuitos e online, com certificado. Entre os temas estão como vender pelo WhatsApp, como entrar em marketplaces, MEI na prática, controle de caixa, gestão de estoque, custos e preço, atendimento ao cliente e empreendedorismo em estética e beleza.",
+        "As inscrições vão até 3 de janeiro no site qualificasp.sp.gov.br, sem taxa. Podem participar pessoas a partir de 16 anos, empreendedores formais ou informais, MEIs e quem quer abrir um negócio. Depois da inscrição, a instituição responsável entra em contato por e-mail e WhatsApp para confirmar a vaga. O resultado sai em 4 de janeiro e as aulas, ao vivo, vão de 12 de janeiro a 11 de fevereiro, de terça a quinta, das 19h30 às 21h30. O certificado exige 75% de presença."
+      ],
+      "fonte": "ACidade ON / Governo de SP",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/ribeirao-preto-tem-500-vagas-em-cursos-gratuitos/",
+      "imagem": "",
+      "foto": "midia/2026-12-21/ribeirao-tem-500-vagas-em-cursos-gratis-e-online-para-quem-q-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: Polina Tankilevitch/Pexels"
     },
     {
       "id": "2026-12-21-feira-de-vinil-faz-edicao-de-fim-de-ano-nesta-terca-com-troc",
