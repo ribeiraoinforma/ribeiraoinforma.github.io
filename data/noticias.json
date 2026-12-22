@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-cardeal-sergio-da-rocha-nascido-em-dobrada-e-o-novo-arcebisp",
+      "data": "2026-12-22",
+      "editoria": "ESTADO",
+      "titulo": "Cardeal Sérgio da Rocha, nascido em Dobrada, é o novo arcebispo de São Paulo",
+      "resumo": "O papa Leão XIV nomeou nesta terça-feira (22) o cardeal Sérgio da Rocha, de 67 anos, como novo arcebispo metropolitano de São Paulo, segundo o Vatican News. Dom Sérgio nasceu em Dobrada, cidade a cerca de 90 quilômetros de Ribeirão Preto, e deixa a Arquidiocese de São Salvador da Bahia, onde era arcebispo e primaz do Brasil. Ele sucede o cardeal Odilo Pedro Scherer, que comandou a arquidiocese por mais de 19 anos e teve o pedido de renúncia aceito pelo papa.",
+      "texto": [
+        "O papa Leão XIV nomeou nesta terça-feira (22) o cardeal Sérgio da Rocha, de 67 anos, como novo arcebispo metropolitano de São Paulo, segundo o Vatican News. Dom Sérgio nasceu em Dobrada, cidade a cerca de 90 quilômetros de Ribeirão Preto, e deixa a Arquidiocese de São Salvador da Bahia, onde era arcebispo e primaz do Brasil. Ele sucede o cardeal Odilo Pedro Scherer, que comandou a arquidiocese por mais de 19 anos e teve o pedido de renúncia aceito pelo papa.",
+        "Dom Sérgio será o oitavo arcebispo metropolitano de São Paulo. A posse está marcada para 13 de fevereiro de 2027, às 15h, na Catedral Metropolitana Nossa Senhora da Assunção e São Paulo (Catedral da Sé), de acordo com a Arquidiocese de São Paulo."
+      ],
+      "fonte": "Vatican News / Arquidiocese de São Paulo / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/papa-escolhe-cardeal-nascido-a-90-km-de-ribeirao-como-novo-arcebispo-de-sp/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/cardeal-sergio-da-rocha-nascido-em-dobrada-e-o-novo-arcebisp-foto.jpg",
+      "credito_foto": "Dom Sérgio da Rocha (arquivo, 2011): Jane Araújo/Wikimedia Commons, CC BY-SA 2.5"
+    },
+    {
+      "id": "2026-12-22-ribeirao-preto-chega-a-14-casos-confirmados-de-mpox-em-2026",
+      "data": "2026-12-22",
+      "editoria": "CIDADE",
+      "titulo": "Ribeirão Preto chega a 14 casos confirmados de mpox em 2026; outros 11 aguardam exame",
+      "resumo": "Ribeirão Preto tem 14 casos confirmados de mpox neste ano, e outros 11 casos suspeitos aguardam o resultado dos exames, informou nesta terça-feira (22) a subsecretária de Vigilância em Saúde, Luzia Márcia Romanholi Passos. Dois casos foram registrados em janeiro e a maioria, de outubro para cá. Não há casos graves nem mortes na cidade, e a Prefeitura considera o cenário sob controle. O painel epidemiológico do município deve ser atualizado nesta quarta (23).",
+      "texto": [
+        "Ribeirão Preto tem 14 casos confirmados de mpox neste ano, e outros 11 casos suspeitos aguardam o resultado dos exames, informou nesta terça-feira (22) a subsecretária de Vigilância em Saúde, Luzia Márcia Romanholi Passos. Dois casos foram registrados em janeiro e a maioria, de outubro para cá. Não há casos graves nem mortes na cidade, e a Prefeitura considera o cenário sob controle. O painel epidemiológico do município deve ser atualizado nesta quarta (23).",
+        "A Vigilância pede atenção nas festas de fim de ano e no Carnaval: quem notar lesões na pele deve procurar atendimento, já que as UPAs e as equipes estão orientadas a coletar material para exame. A cidade aplicou as 8 doses de vacina que recebeu e aguarda nova remessa do Estado, que enviou 46 doses para a região. A vacina não é para a população em geral: vale só para os grupos prioritários do Ministério da Saúde, chamados pelos próprios serviços de saúde."
+      ],
+      "fonte": "ACidade ON / Vigilância em Saúde de Ribeirão Preto",
+      "link": "https://www.acidadeon.com/ribeiraopreto/saude/casos-confirmados-de-mpox-sobem-de-5-para-14-em-ribeirao/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/ribeirao-preto-chega-a-14-casos-confirmados-de-mpox-em-2026-foto.jpg",
+      "credito_foto": "UPA Norte (arquivo, 2020): Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-22-nova-onda-de-calor-comeca-nesta-quarta-23-e-deve-levar-ribei",
       "data": "2026-12-22",
       "editoria": "CIDADE",
