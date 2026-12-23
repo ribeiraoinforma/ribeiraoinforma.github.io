@@ -686,3 +686,45 @@ body.v2 .v2-sobre.gigante p {
     margin-top: 8px;
   }
 }
+/* celular: foto inteira, sem corte, e a tarja translúcida logo abaixo,
+   com a própria foto desfocada continuando por trás (vale para qualquer foto) */
+@media (max-width: 760px) {
+  body.v2 .v2-sobre.gigante {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: auto;
+    overflow: hidden;
+  }
+  body.v2 .v2-sobre.gigante::before {
+    display: none;
+  }
+  body.v2 .v2-sobre.gigante .v2-img {
+    position: relative;
+    inset: auto;
+    aspect-ratio: auto;
+    z-index: 1;
+  }
+  body.v2 .v2-sobre.gigante .v2-img img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: contain;
+    transform: none !important;
+  }
+  body.v2 .v2-sobre.gigante .v2-grad {
+    display: block !important;
+    position: absolute;
+    inset: -40px;
+    background: #07152e center bottom / cover no-repeat;
+    filter: blur(24px) brightness(0.85);
+    opacity: 1;
+    z-index: 0;
+  }
+  body.v2 .v2-sobre.gigante .v2-txt {
+    position: relative;
+    z-index: 2;
+    background: rgba(7, 21, 46, 0.32);
+  }
+}
