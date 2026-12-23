@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-agentes-de-transito-da-rp-mobi-aprovam-greve-a-partir-do-nat",
+      "data": "2026-12-23",
+      "editoria": "CIDADE",
+      "titulo": "Agentes de trânsito da RP Mobi aprovam greve a partir do Natal",
+      "resumo": "Sindicato prevê manter 30% do efetivo nas ruas a partir de 25 de dezembro; mínimo será definido pela Justiça",
+      "texto": [
+        "Sindicato prevê manter 30% do efetivo nas ruas a partir de 25 de dezembro; mínimo será definido pela Justiça",
+        "Os agentes de trânsito da RP Mobi aprovaram em assembleia, na segunda-feira (21), uma greve prevista para começar em 25 de dezembro. O sindicato da categoria fala em manter 30% do efetivo nas ruas, mas o mínimo que deve seguir trabalhando durante a paralisação será definido pela Justiça. A entidade deu prazo de 72 horas para a empresa retirar as mudanças.",
+        "Os trabalhadores reclamam do aumento da carga horária mensal, de alterações em horários, intervalos e folgas e da redução do ciclo das escalas, e apontam possível descumprimento do acordo coletivo 2026-2028. Além da fiscalização, os agentes operam semáforos apagados, fazem desvios em alagamentos e apoiam a travessia perto de escolas. Em nota, a RP Mobi informou que ainda não recebeu notificação oficial do sindicato e aguarda a formalização para avaliar os encaminhamentos."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/agentes-da-rp-mobi-confirmam-greve-apos-impasse-sobre-escalas-de-trabalho/",
+      "imagem": "",
+      "foto": "midia/2026-12-23/agentes-de-transito-da-rp-mobi-aprovam-greve-a-partir-do-nat-foto.jpg",
+      "credito_foto": "Viaduto Ayrton Senna (arquivo): Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 4.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-23-natal-em-ribeirao-o-que-abre-e-o-que-fecha-nos-dias-24-e-25",
       "data": "2026-12-23",
       "editoria": "SERVICO",
