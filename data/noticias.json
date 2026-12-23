@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-botafogo-estreia-no-paulistao-2027-em-10-de-janeiro-contra-o",
+      "data": "2026-12-22",
+      "editoria": "ESPORTE",
+      "titulo": "Botafogo estreia no Paulistão 2027 em 10 de janeiro, contra o Primavera, fora de casa",
+      "resumo": "A Federação Paulista de Futebol divulgou nesta terça-feira (22) a tabela detalhada do Campeonato Paulista de 2027, e o Botafogo já conhece as datas e os horários dos seus jogos. A estreia do Tricolor será contra o Primavera, no domingo, 10 de janeiro, às 17h, fora de casa. O primeiro jogo diante da torcida, no Estádio Santa Cruz, será na segunda rodada, contra o Juventus, na quarta-feira, 13 de janeiro, às 20h.",
+      "texto": [
+        "A Federação Paulista de Futebol divulgou nesta terça-feira (22) a tabela detalhada do Campeonato Paulista de 2027, e o Botafogo já conhece as datas e os horários dos seus jogos. A estreia do Tricolor será contra o Primavera, no domingo, 10 de janeiro, às 17h, fora de casa. O primeiro jogo diante da torcida, no Estádio Santa Cruz, será na segunda rodada, contra o Juventus, na quarta-feira, 13 de janeiro, às 20h.",
+        "Na sequência, o Botafogo recebe o Guarani em Ribeirão Preto no dia 17 de janeiro. Depois, visita o Mirassol e recebe o Novorizontino."
+      ],
+      "fonte": "Federação Paulista de Futebol / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/esportes/botafogo-conhece-datas-e-horarios-dos-jogos-no-paulistao-2027/",
+      "imagem": "",
+      "foto": "midia/2026-12-22/botafogo-estreia-no-paulistao-2027-em-10-de-janeiro-contra-o-foto.jpg",
+      "credito_foto": "Estádio Santa Cruz (arquivo): Duskien/Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
       "id": "2026-12-22-nova-linha-de-onibus-146-vai-ligar-o-parque-ribeirao-a-regia",
       "data": "2026-12-22",
       "editoria": "CIDADE",
