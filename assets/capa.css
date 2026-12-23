@@ -146,10 +146,7 @@ body.v2 .card .tag {
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
 }
 body.v2 .v2-tag::before {
-  content: "";
-  width: 22px;
-  height: 1px;
-  background: currentColor;
+  display: none;
 }
 
 /* ---------- capa: foto ocupando tudo ---------- */
@@ -531,6 +528,72 @@ body.v2 .v2-rod-marca i {
 }
 
 body.v2 .materia .tag {
+  color: #a8790f !important;
+  text-shadow: none;
+}
+
+/* sem linhas cortando as fotos (pedido do Usba, 23/12) */
+body.v2 .v2-cartao .v2-corpo {
+  border-top: 0 !important;
+}
+
+/* notícia principal: foto livre, título embaixo, fora da imagem (pedido do Usba, 23/12) */
+body.v2 .v2-sobre.gigante {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--c-noite);
+}
+body.v2 .v2-sobre.gigante .v2-img {
+  position: relative;
+  inset: auto;
+  flex: none;
+  aspect-ratio: 16 / 9;
+}
+body.v2 .v2-sobre.gigante .v2-grad {
+  display: none !important;
+}
+body.v2 .v2-sobre.gigante .v2-txt {
+  position: relative;
+  inset: auto;
+  transform: none;
+  max-width: none;
+  padding: 26px 36px 30px;
+}
+body.v2 .v2-sobre.gigante h3 {
+  font-size: 38px;
+  line-height: 1.08;
+  margin-top: 10px;
+  text-shadow: none;
+}
+body.v2 .v2-sobre.gigante p {
+  font-size: 16px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+@media (max-width: 760px) {
+  body.v2 .v2-sobre.gigante {
+    aspect-ratio: auto;
+  }
+  body.v2 .v2-sobre.gigante .v2-img {
+    position: relative;
+    aspect-ratio: 4 / 3;
+  }
+  body.v2 .v2-sobre.gigante .v2-txt {
+    position: relative;
+    padding: 18px 20px 22px;
+  }
+  body.v2 .v2-sobre.gigante h3 {
+    font-size: 26px;
+  }
+  body.v2 .v2-sobre.gigante p {
+    font-size: 15px;
+    -webkit-line-clamp: 3;
+  }
+}
+body.v2 .v2-linha .v2-tag {
   color: #a8790f !important;
   text-shadow: none;
 }
