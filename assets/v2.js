@@ -28,7 +28,7 @@
     <header class="v2-topo"><div class="v2-wrap">
       <a class="v2-marca" href="${HOME}">
         <span class="v2-logo3d"><img src="${SELO}" alt=""></span>
-        <span class="v2-nome"><b>RIBEIRÃO</b> <i>INFORMA</i><small>Notícias de Ribeirão Preto</small></span>
+        <span class="v2-nome"><b>Ribeirão</b> <i>INFORMA</i><small>Notícias de Ribeirão Preto</small></span>
       </a>
       <div class="v2-acoes">
         <button class="btn-avisos v2-btn ouro" type="button" hidden>🔔 <span>Ativar avisos</span></button>
