@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-inmet-poe-ribeirao-em-alerta-vermelho-de-calor-ate-segunda-f",
+      "data": "2026-12-23",
+      "editoria": "CIDADE",
+      "titulo": "Inmet põe Ribeirão em alerta vermelho de calor até segunda-feira",
+      "resumo": "Aviso de grande perigo vale até 18h do dia 28; temperatura deve ficar ao menos 5°C acima da média",
+      "texto": [
+        "Aviso de grande perigo vale até 18h do dia 28; temperatura deve ficar ao menos 5°C acima da média",
+        "A região de Ribeirão Preto entrou em alerta de grande perigo (vermelho) para onda de calor, segundo o Instituto Nacional de Meteorologia (Inmet). O aviso começou às 12h25 desta quarta-feira (23) e vale até as 18h da segunda-feira (28), com previsão de temperaturas pelo menos 5°C acima da média por mais de cinco dias seguidos.",
+        "O Inmet aponta risco à saúde, principalmente para crianças, idosos e pessoas com doenças crônicas. A orientação é beber bastante água, evitar o sol nas horas mais quentes e procurar lugares frescos. Em caso de emergência, a Defesa Civil atende pelo telefone 199."
+      ],
+      "fonte": "Inmet / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/calor-extremo-regiao-entra-em-alerta-vermelho-do-inmet/",
+      "imagem": "",
+      "foto": "midia/2026-12-23/inmet-poe-ribeirao-em-alerta-vermelho-de-calor-ate-segunda-f-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: onda de calor em 2025, Alex Rocha/PMPA (Wikimedia Commons)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-23-maior-superlua-desde-2019-aparece-nesta-quarta-da-para-ver-d",
       "data": "2026-12-23",
       "editoria": "LAZER",
