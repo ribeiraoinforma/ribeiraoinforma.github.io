@@ -597,3 +597,92 @@ body.v2 .v2-linha .v2-tag {
   color: #a8790f !important;
   text-shadow: none;
 }
+
+/* notícia principal: tarja translúcida no pé da foto (pedido do Usba, 23/12 12h34) */
+body.v2 .v2-sobre.gigante {
+  display: block;
+  aspect-ratio: 4 / 3;
+}
+body.v2 .v2-sobre.gigante .v2-img {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+}
+body.v2 .v2-sobre.gigante .v2-img img {
+  object-position: 50% 30%;
+}
+body.v2 .v2-sobre.gigante .v2-txt {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(7, 21, 46, 0.32);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  border-top: 0;
+}
+body.v2 .v2-sobre.gigante h3 {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55), 0 2px 16px rgba(0, 0, 0, 0.45);
+}
+body.v2 .v2-sobre.gigante p,
+body.v2 .v2-sobre.gigante .v2-meta {
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+body.v2 .v2-sobre.gigante .v2-tag {
+  color: var(--c-ouro2) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+@media (max-width: 760px) {
+  body.v2 .v2-sobre.gigante {
+    aspect-ratio: 4 / 5;
+  }
+  body.v2 .v2-sobre.gigante .v2-img {
+    position: absolute;
+    aspect-ratio: auto;
+  }
+  body.v2 .v2-sobre.gigante .v2-img img {
+    object-position: 50% 20%;
+  }
+  body.v2 .v2-sobre.gigante .v2-txt {
+    position: absolute;
+  }
+}
+/* tarja compacta para a foto aparecer (o assunto fica acima do texto) */
+body.v2 .v2-sobre.gigante {
+  aspect-ratio: 1 / 1;
+}
+body.v2 .v2-sobre.gigante .v2-img img {
+  object-position: 50% 25%;
+}
+body.v2 .v2-sobre.gigante .v2-txt {
+  padding: 18px 32px 20px;
+}
+body.v2 .v2-sobre.gigante h3 {
+  font-size: 34px;
+}
+body.v2 .v2-sobre.gigante p {
+  -webkit-line-clamp: 1;
+  margin-top: 8px;
+}
+@media (max-width: 760px) {
+  body.v2 .v2-sobre.gigante {
+    aspect-ratio: 4 / 5;
+  }
+  body.v2 .v2-sobre.gigante .v2-img img {
+    object-position: 50% 0%;
+  }
+  body.v2 .v2-sobre.gigante .v2-txt {
+    padding: 14px 18px 16px;
+  }
+  body.v2 .v2-sobre.gigante h3 {
+    font-size: 22px;
+    margin-top: 6px;
+  }
+  body.v2 .v2-sobre.gigante p {
+    display: none;
+  }
+  body.v2 .v2-sobre.gigante .v2-meta {
+    margin-top: 8px;
+  }
+}
