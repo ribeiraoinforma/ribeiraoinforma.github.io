@@ -1,6 +1,29 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-natal-em-ribeirao-o-que-abre-e-o-que-fecha-nos-dias-24-e-25",
+      "data": "2026-12-23",
+      "editoria": "SERVICO",
+      "titulo": "Natal em Ribeirão: o que abre e o que fecha nos dias 24 e 25",
+      "resumo": "Saúde, coleta de lixo, ecopontos, ônibus, parques, Bosque, Poupatempo e bancos mudam o horário no feriado",
+      "texto": [
+        "Saúde, coleta de lixo, ecopontos, ônibus, parques, Bosque, Poupatempo e bancos mudam o horário no feriado",
+        "A Prefeitura de Ribeirão Preto divulgou como funcionam os serviços municipais no Natal. As repartições públicas trabalham até 12h na quinta-feira (24) e fecham na sexta (25).",
+        "Na saúde, as UPAs seguem abertas 24 horas. As UBS, USF e os CAPS atendem até 12h no dia 24 e ficam fechados no dia 25.",
+        "A coleta de lixo funciona normalmente no dia 24 (turnos das 6h às 14h e das 16h às 22h) e é suspensa no dia 25. Os ecopontos abrem das 7h às 13h no dia 24, fecham no dia 25, abrem das 13h às 19h no sábado (26) e das 7h às 19h no domingo (27).",
+        "Os ônibus circulam com horário de domingo no dia 25. O atendimento da RP Mobi funciona nesta quarta (23), das 8h às 15h, e fecha nos dias 24 e 25. O Poupatempo tem serviços municipais até 12h no dia 24, fecha nos dias 25 e 26 e volta na segunda (28).",
+        "Os parques abrem das 6h às 21h (o Jábali fecha às 20h). O Bosque e Zoológico Fábio Barreto fecha nos dias 24 e 25, abre nos dias 26 e 27, das 9h às 16h30, e fecha na segunda (28). A Cava do Bosque fica fechada de 25 a 27. O Meu Pet não atende nos dias 24 e 25.",
+        "Os bancos atendem das 9h às 11h no dia 24 e não abrem no dia 25, segundo a Febraban. O comércio de rua abre das 9h às 18h no dia 24 e fecha no dia 25."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto / ACidade ON / Febraban",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/natal-em-ribeirao-preto-veja-o-que-abre-e-fecha-na-cidade/",
+      "imagem": "",
+      "foto": "midia/2026-12-23/natal-em-ribeirao-o-que-abre-e-o-que-fecha-nos-dias-24-e-25-foto.jpg",
+      "credito_foto": "Terminal Jerônimo Gonçalves (arquivo): Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 4.0",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-22-botafogo-estreia-no-paulistao-2027-em-10-de-janeiro-contra-o",
       "data": "2026-12-22",
       "editoria": "ESPORTE",
