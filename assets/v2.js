@@ -189,6 +189,11 @@
     document.querySelectorAll(".v2-revela").forEach((el) => io.observe(el));
     // paralaxe leve na manchete
     const g = document.querySelector(".v2-sobre.gigante .v2-img img");
+    // foto desfocada atrás da tarja (usada no celular pelo capa.css)
+    if (g) {
+      const fundo = g.closest(".v2-sobre").querySelector(".v2-grad");
+      if (fundo) fundo.style.backgroundImage = `url("${g.getAttribute("src")}")`;
+    }
     if (g)
       addEventListener(
         "scroll",
