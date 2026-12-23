@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-maior-superlua-desde-2019-aparece-nesta-quarta-da-para-ver-d",
+      "data": "2026-12-23",
+      "editoria": "LAZER",
+      "titulo": "Maior superlua desde 2019 aparece nesta quarta; dá para ver de Ribeirão",
+      "resumo": "Lua deve parecer até 14% maior e 30% mais brilhante; fase cheia começa às 22h28",
+      "texto": [
+        "Lua deve parecer até 14% maior e 30% mais brilhante; fase cheia começa às 22h28",
+        "Quem olhar para o céu na noite desta quarta-feira (23) vai poder ver a maior superlua desde fevereiro de 2019. Segundo o Observatório Nacional, o fenômeno é visível a olho nu em todo o Brasil, inclusive em Ribeirão Preto, e faz a Lua parecer até 14% maior e 30% mais brilhante do que quando está no ponto mais distante da órbita.",
+        "A fase cheia começa às 22h28 (horário de Brasília), e a maior aproximação da Terra será às 5h29 de quinta-feira (24), a cerca de 356,6 mil quilômetros. A recomendação é olhar para o horizonte leste logo depois do pôr do sol, nesta quarta e também no fim da tarde da véspera de Natal."
+      ],
+      "fonte": "Observatório Nacional / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/maior-superlua-desde-2019-ilumina-o-ceu-antes-do-natal-veja-horario/",
+      "imagem": "",
+      "foto": "midia/2026-12-23/maior-superlua-desde-2019-aparece-nesta-quarta-da-para-ver-d-foto.jpg",
+      "credito_foto": "Imagem ilustrativa: superlua de 2014, Marcello Casal Jr/Agência Brasil, CC BY 3.0"
+    },
+    {
       "id": "2026-12-23-agentes-de-transito-da-rp-mobi-aprovam-greve-a-partir-do-nat",
       "data": "2026-12-23",
       "editoria": "CIDADE",
