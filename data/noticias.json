@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-bosque-de-ribeirao-da-comida-congelada-aos-animais-para-enfr",
+      "data": "2026-12-23",
+      "editoria": "CIDADE",
+      "titulo": "Bosque de Ribeirão dá comida congelada aos animais para enfrentar o calor",
+      "resumo": "Onças, macacos e lontras receberam frutas, peixes e carnes gelados no primeiro dia da onda de calor",
+      "texto": [
+        "Onças, macacos e lontras receberam frutas, peixes e carnes gelados no primeiro dia da onda de calor",
+        "O Bosque Zoológico Fábio Barreto reforçou os cuidados com os animais por causa da onda de calor que deve durar até 1º de janeiro em Ribeirão Preto, com máximas acima de 35°C. Nesta quarta-feira (23), a equipe ofereceu alimentos congelados preparados de acordo com a dieta de cada espécie.",
+        "Os macacos receberam versões feitas com peixe, e as onças e lontras ganharam preparações à base de carne, além de frutas. Segundo o zoológico, a ação ajuda os bichos a suportar as altas temperaturas e faz parte do programa de enriquecimento ambiental, que estimula o comportamento natural dos animais."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/zoo-de-ribeirao-muda-alimentacao-de-animais-durante-onda-de-calor/",
+      "imagem": "",
+      "foto": "midia/2026-12-23/bosque-de-ribeirao-da-comida-congelada-aos-animais-para-enfr-foto.jpg",
+      "credito_foto": "Recinto do Bosque Fábio Barreto, out/2026 (Marlinhuuu/Wikimedia Commons, CC0)"
+    },
+    {
       "id": "2026-12-23-inmet-poe-ribeirao-em-alerta-vermelho-de-calor-ate-segunda-f",
       "data": "2026-12-23",
       "editoria": "CIDADE",
