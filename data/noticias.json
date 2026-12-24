@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-natal-na-estrada-rodovias-da-regiao-esperam-quase-meio-milha",
+      "data": "2026-12-24",
+      "editoria": "SERVICO",
+      "titulo": "Natal na estrada: rodovias da região esperam quase meio milhão de veículos",
+      "resumo": "ViaPaulista prevê pico a partir das 16h nesta quinta; sexta deve ter tráfego abaixo do normal",
+      "texto": [
+        "ViaPaulista prevê pico a partir das 16h nesta quinta; sexta deve ter tráfego abaixo do normal",
+        "As concessionárias que administram as rodovias da região de Ribeirão Preto preveem movimento intenso no feriado de Natal. Só nos trechos regionais da Entrevias, que incluem a Anhanguera (SP-330), a Attílio Balbo (SP-322), a Alexandre Balbo (SP-328) e a Abrão Assed (SP-351), a estimativa é de 461.513 veículos entre quarta (23) e segunda-feira (28). A Arteris ViaPaulista espera 725.883 veículos na Anhanguera de 23 de dezembro a 4 de janeiro.",
+        "Segundo a ViaPaulista, o pico desta quinta (24) começa às 16h. Na sexta (25), o tráfego deve ficar abaixo do normal; no sábado (26), o movimento cresce a partir das 17h e, no domingo (27), a partir das 14h. Antes de viajar, confira pneus, freios, óleo, água e combustível."
+      ],
+      "fonte": "ACidade ON / concessionárias",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/movimento-nas-rodovias-aumenta-a-partir-desta-quarta-veja-horarios-de-pico/",
+      "imagem": "",
+      "foto": "midia/2026-12-24/natal-na-estrada-rodovias-da-regiao-esperam-quase-meio-milha-foto.jpg",
+      "credito_foto": "Rodovia Anhanguera em Ribeirão Preto, 2010 (Marco Aurélio Esparza/Wikimedia Commons, CC BY-SA 3.0)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-24-tce-suspende-licitacao-de-r-31-milhoes-para-manutencao-das-e",
       "data": "2026-12-24",
       "editoria": "CIDADE",
