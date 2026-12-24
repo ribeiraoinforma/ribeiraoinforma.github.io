@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-vespera-de-natal-comercio-e-shoppings-de-ribeirao-abrem-ate",
+      "data": "2026-12-24",
+      "editoria": "SERVICO",
+      "titulo": "Véspera de Natal: comércio e shoppings de Ribeirão abrem até as 18h",
+      "resumo": "Iguatemi abre as lojas às 10h; no dia 25, as lojas ficam fechadas",
+      "texto": [
+        "Iguatemi abre as lojas às 10h; no dia 25, as lojas ficam fechadas",
+        "O comércio de rua de Ribeirão Preto funciona das 9h às 18h nesta quinta-feira (24), véspera de Natal. Nos shoppings, o horário também termina às 18h: o Ribeirão Shopping abre lojas e alimentação às 9h; o Iguatemi abre as lojas às 10h e a alimentação às 11h; o Santa Úrsula abre as lojas às 9h e a alimentação às 11h; o Novo Shopping, lojas às 9h e alimentação às 10h; e o Santa Maria Outlet, em Cravinhos, lojas às 9h e praça de alimentação às 11h.",
+        "No Natal (25), as lojas dos shoppings fecham, e a abertura de alimentação e lazer é facultativa. Nas estradas, a ViaPaulista prevê o maior movimento a partir das 16h desta quinta. E quem perdeu a superlua ainda pode vê-la no fim da tarde, no horizonte leste."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/comercio-e-shoppings-tem-horarios-especiais-para-o-natal/",
+      "imagem": "",
+      "foto": "midia/2026-12-24/vespera-de-natal-comercio-e-shoppings-de-ribeirao-abrem-ate-foto.jpg",
+      "credito_foto": "Shopping Iguatemi Ribeirão Preto, 2014 (Marco Aurélio Esparza/Wikimedia Commons, CC BY-SA 3.0)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-23-bosque-de-ribeirao-da-comida-congelada-aos-animais-para-enfr",
       "data": "2026-12-23",
       "editoria": "CIDADE",
