@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-tce-suspende-licitacao-de-r-31-milhoes-para-manutencao-das-e",
+      "data": "2026-12-24",
+      "editoria": "CIDADE",
+      "titulo": "TCE suspende licitação de R$ 31 milhões para manutenção das escolas municipais",
+      "resumo": "Tribunal questiona o modelo de contratação; Secretaria de Educação diz que a suspensão é preventiva",
+      "texto": [
+        "Tribunal questiona o modelo de contratação; Secretaria de Educação diz que a suspensão é preventiva",
+        "O Tribunal de Contas do Estado de São Paulo (TCE-SP) suspendeu a licitação de R$ 31,1 milhões que a Prefeitura de Ribeirão Preto abriu para contratar uma empresa de manutenção dos prédios da rede municipal de ensino. A decisão cautelar, assinada na terça-feira (22) pelo conselheiro Marco Aurélio Bertaiolli, atende a uma representação do vereador André Rodini (Novo). O edital reunia 1.152 itens em um único lote, e as propostas seriam abertas em 5 de janeiro.",
+        "O Tribunal quer explicações sobre o uso do registro de preços, já que o edital inclui serviços complexos como demolição de concreto e estruturas de aço, além da quantidade de materiais e de exigências feitas às empresas. Em nota, a Secretaria Municipal de Educação afirmou que a suspensão é temporária, para esclarecimentos ao TCE, e que a medida não significa, por si só, que houve irregularidade."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/tce-sp-suspende-licitacao-de-r-31-milhoes-para-manutencao-de-escolas-da-cidade/",
+      "imagem": "",
+      "foto": "midia/2026-12-24/tce-suspende-licitacao-de-r-31-milhoes-para-manutencao-das-e-foto.jpg",
+      "credito_foto": "Palácio Rio Branco, sede da Prefeitura (Leandro Maranghetti Lourenço/Wikimedia Commons, CC BY-SA 3.0)"
+    },
+    {
       "id": "2026-12-24-vespera-de-natal-comercio-e-shoppings-de-ribeirao-abrem-ate",
       "data": "2026-12-24",
       "editoria": "SERVICO",
