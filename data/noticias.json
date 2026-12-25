@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-25-natal-em-ribeirao-parques-abertos-upas-24h-e-onibus-com-hora",
+      "data": "2026-12-25",
+      "editoria": "SERVIÇO",
+      "titulo": "Natal em Ribeirão: parques abertos, UPAs 24h e ônibus com horário de domingo",
+      "resumo": "Lojas, UBS, coleta de lixo e Bosque param nesta sexta (25)",
+      "texto": [
+        "Lojas, UBS, coleta de lixo e Bosque param nesta sexta (25)",
+        "Nesta sexta-feira (25), Natal, as UPAs de Ribeirão Preto funcionam 24 horas e os parques municipais abrem das 6h às 21h (o Parque Luiz Roberto Jábali fecha às 20h). Os ônibus circulam com horário de domingo. Nos shoppings, as lojas ficam fechadas, e a abertura de alimentação e lazer é facultativa. O Saerp atende em plantão pelo 0800 115 0115.",
+        "Ficam fechados o comércio de rua, as UBS, USF e CAPS, os ecopontos, os bancos e o Poupatempo. A coleta de lixo está suspensa. O Bosque e Zoológico Fábio Barreto reabre no sábado (26) e no domingo (27), das 9h às 16h30; os ecopontos voltam no sábado, das 13h às 19h."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto / ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/natal-em-ribeirao-preto-veja-o-que-abre-e-fecha-na-cidade/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-25/foto-parque-jabali.jpg",
+      "credito_foto": "Parque Prefeito Luiz Roberto Jábali: Viajante / Wikimedia Commons, CC BY-SA 3.0",
+      "destaque": true
+    },
+    {
       "id": "2026-12-24-natal-na-estrada-rodovias-da-regiao-esperam-quase-meio-milha",
       "data": "2026-12-24",
       "editoria": "SERVICO",

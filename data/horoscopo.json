@@ -1,65 +1,65 @@
 {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "signos": [
     {
       "nome": "Áries",
       "emoji": "♈",
-      "texto": "Véspera de Natal pede calma: resolva o que falta cedo e aproveite a noite."
+      "texto": "Dia de descanso: deixe a agenda leve e aproveite quem está por perto."
     },
     {
       "nome": "Touro",
       "emoji": "♉",
-      "texto": "Uma mesa simples e boa companhia valem mais que tudo hoje."
+      "texto": "O almoço de Natal rende boas conversas. Saboreie sem pressa."
     },
     {
       "nome": "Gêmeos",
       "emoji": "♊",
-      "texto": "Dia de mandar mensagem para quem está longe. Uma ligação pode alegrar alguém."
+      "texto": "Uma mensagem para alguém distante pode virar o melhor presente do dia."
     },
     {
       "nome": "Câncer",
       "emoji": "♋",
-      "texto": "A casa cheia combina com você. Deixe as tarefas divididas e curta a família."
+      "texto": "Casa cheia e afeto em dobro. Curta cada momento em família."
     },
     {
       "nome": "Leão",
       "emoji": "♌",
-      "texto": "Seu jeito animado ajuda a reunir todo mundo. Só não esqueça de descansar."
+      "texto": "Seu brilho anima a festa. Divida a alegria com quem precisa."
     },
     {
       "nome": "Virgem",
       "emoji": "♍",
-      "texto": "Organizar a ceia com antecedência deixa a noite mais leve."
+      "texto": "Hoje vale soltar o controle e só aproveitar."
     },
     {
       "nome": "Libra",
       "emoji": "♎",
-      "texto": "Bom dia para fazer as pazes e começar o Natal de coração tranquilo."
+      "texto": "Clima de harmonia: bom dia para fazer as pazes."
     },
     {
       "nome": "Escorpião",
       "emoji": "♏",
-      "texto": "Um gesto discreto de carinho vai marcar a noite de alguém."
+      "texto": "Um gesto simples pode emocionar alguém querido."
     },
     {
       "nome": "Sagitário",
       "emoji": "♐",
-      "texto": "Se for pegar estrada, saia cedo e com paciência. A festa espera."
+      "texto": "Um passeio ao ar livre faz bem ao corpo e à cabeça."
     },
     {
       "nome": "Capricórnio",
       "emoji": "♑",
-      "texto": "Hora de deixar o trabalho de lado e aproveitar quem está perto."
+      "texto": "Pause os planos de 2027 por um dia e celebre o que já conquistou."
     },
     {
       "nome": "Aquário",
       "emoji": "♒",
-      "texto": "Uma conversa diferente na ceia pode render boas risadas."
+      "texto": "Uma conversa diferente pode trazer uma ideia boa para o ano novo."
     },
     {
       "nome": "Peixes",
       "emoji": "♓",
-      "texto": "Noite de emoção e lembranças. Deixe o coração falar."
+      "texto": "Sensibilidade em alta: aproveite a música e o carinho do dia."
     }
   ]
 }
