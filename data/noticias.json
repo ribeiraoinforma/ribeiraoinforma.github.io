@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-fim-de-semana-em-ribeirao-bosque-e-zoologico-abrem-sabado-e",
+      "data": "2026-12-26",
+      "editoria": "SERVIÇO",
+      "titulo": "Fim de semana em Ribeirão: Bosque e Zoológico abrem sábado e domingo, e Ecopontos voltam a funcionar",
+      "resumo": "Parques municipais ficam abertos das 6h às 21h; na segunda (28) o Bosque fecha e Poupatempo e Clínica Meu Pet retomam o atendimento",
+      "texto": [
+        "Parques municipais ficam abertos das 6h às 21h; na segunda (28) o Bosque fecha e Poupatempo e Clínica Meu Pet retomam o atendimento",
+        "Depois do feriado de Natal, o Bosque e Zoológico Fábio Barreto recebe visitantes no sábado (26) e no domingo (27), das 9h às 16h30, com entrada gratuita, e fecha na segunda-feira (28). A Cava do Bosque segue fechada até domingo. Os parques municipais abrem das 6h às 21h; o Parque Prefeito Luiz Roberto Jábali fecha às 20h. Os Ecopontos funcionam no sábado das 13h às 19h e no domingo das 7h às 19h.",
+        "A Clínica Veterinária Meu Pet atende só urgências no sábado, e os agendamentos voltam na segunda. O Poupatempo, com os serviços municipais, fica fechado no sábado e reabre na segunda. As UPAs funcionam 24 horas, e a Saerp mantém plantão pelo 0800 115 0115. As informações são do calendário de fim de ano divulgado pela Prefeitura."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto, via ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/natal-em-ribeirao-preto-veja-o-que-abre-e-fecha-na-cidade/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-26/foto-jardim-japones-bosque.jpg",
+      "credito_foto": "Jardim Japonês do Bosque Fábio Barreto: Anderson Bueno Pereira/Wikimedia Commons (domínio público)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-25-chuva-de-natal-deixa-pocos-sem-energia-e-afeta-abastecimento",
       "data": "2026-12-25",
       "editoria": "SERVIÇO",
