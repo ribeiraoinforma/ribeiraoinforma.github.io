@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-inmet-coloca-ribeirao-em-alerta-de-tempestade-poco-ciane-dei",
+      "data": "2026-12-26",
+      "editoria": "TEMPO",
+      "titulo": "Inmet coloca Ribeirão em alerta de tempestade; Poço Cianê deixa bairros com água intermitente até a noite",
+      "resumo": "Previsão é de até 50 mm de chuva no dia, ventos de 40 a 60 km/h e risco de granizo; Saerp troca bomba e prevê retorno gradual a partir das 21h",
+      "texto": [
+        "Previsão é de até 50 mm de chuva no dia, ventos de 40 a 60 km/h e risco de granizo; Saerp troca bomba e prevê retorno gradual a partir das 21h",
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu neste sábado (26) um alerta amarelo, de perigo potencial, para tempestade em várias regiões do interior paulista, entre elas a de Ribeirão Preto. O aviso prevê chuva de 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e possibilidade de granizo, com risco de queda de galhos, cortes de energia e alagamentos. A instabilidade vem com a frente fria ligada a um ciclone extratropical, que deve chegar no domingo (27).",
+        "Também neste sábado, a Saerp faz a troca emergencial da bomba submersa do Poço Cianê, o que pode deixar trechos dos bairros Campos Elíseos, Ipiranga e Alto do Ipiranga com abastecimento intermitente. A previsão é concluir o serviço às 21h, com retorno gradual da água. Quem precisar pode pedir caminhão-pipa pelo 0800 115 0 115."
+      ],
+      "fonte": "ACidade ON (Inmet e Saerp)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/interior-de-sp-esta-em-alerta-para-tempestade-veja-se-sua-cidade-esta-na-lista/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-26/foto-raio-tempestade.jpg",
+      "credito_foto": "Imagem ilustrativa: Nikolai Vorobiev/Pexels"
+    },
+    {
       "id": "2026-12-26-calor-segue-forte-em-ribeirao-sabado-chega-a-38c-e-chuva-pod",
       "data": "2026-12-26",
       "editoria": "TEMPO",
