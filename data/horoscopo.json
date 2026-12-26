@@ -1,65 +1,13 @@
-{
-  "data": "2026-12-25",
-  "signos": [
-    {
-      "nome": "Áries",
-      "emoji": "♈",
-      "texto": "Dia de descanso: deixe a agenda leve e aproveite quem está por perto."
-    },
-    {
-      "nome": "Touro",
-      "emoji": "♉",
-      "texto": "O almoço de Natal rende boas conversas. Saboreie sem pressa."
-    },
-    {
-      "nome": "Gêmeos",
-      "emoji": "♊",
-      "texto": "Uma mensagem para alguém distante pode virar o melhor presente do dia."
-    },
-    {
-      "nome": "Câncer",
-      "emoji": "♋",
-      "texto": "Casa cheia e afeto em dobro. Curta cada momento em família."
-    },
-    {
-      "nome": "Leão",
-      "emoji": "♌",
-      "texto": "Seu brilho anima a festa. Divida a alegria com quem precisa."
-    },
-    {
-      "nome": "Virgem",
-      "emoji": "♍",
-      "texto": "Hoje vale soltar o controle e só aproveitar."
-    },
-    {
-      "nome": "Libra",
-      "emoji": "♎",
-      "texto": "Clima de harmonia: bom dia para fazer as pazes."
-    },
-    {
-      "nome": "Escorpião",
-      "emoji": "♏",
-      "texto": "Um gesto simples pode emocionar alguém querido."
-    },
-    {
-      "nome": "Sagitário",
-      "emoji": "♐",
-      "texto": "Um passeio ao ar livre faz bem ao corpo e à cabeça."
-    },
-    {
-      "nome": "Capricórnio",
-      "emoji": "♑",
-      "texto": "Pause os planos de 2027 por um dia e celebre o que já conquistou."
-    },
-    {
-      "nome": "Aquário",
-      "emoji": "♒",
-      "texto": "Uma conversa diferente pode trazer uma ideia boa para o ano novo."
-    },
-    {
-      "nome": "Peixes",
-      "emoji": "♓",
-      "texto": "Sensibilidade em alta: aproveite a música e o carinho do dia."
-    }
-  ]
-}
+{"data":"2026-12-26","signos":[
+{"nome":"Áries","emoji":"♈","texto":"Depois da festa, um dia mais calmo ajuda a recarregar. Comece devagar."},
+{"nome":"Touro","emoji":"♉","texto":"Bom momento para arrumar a casa e guardar as lembranças do Natal."},
+{"nome":"Gêmeos","emoji":"♊","texto":"Uma conversa leve com amigos rende risadas e boas ideias para o Ano Novo."},
+{"nome":"Câncer","emoji":"♋","texto":"O clima ainda é de família. Aproveite a companhia de quem você gosta."},
+{"nome":"Leão","emoji":"♌","texto":"Sua energia volta aos poucos. Escolha um programa simples e prazeroso."},
+{"nome":"Virgem","emoji":"♍","texto":"Organizar a lista do que quer para 2027 traz clareza e ânimo."},
+{"nome":"Libra","emoji":"♎","texto":"Gentilezas pequenas fazem diferença hoje. Um recado carinhoso aproxima."},
+{"nome":"Escorpião","emoji":"♏","texto":"Dia bom para descansar a cabeça e ouvir mais do que falar."},
+{"nome":"Sagitário","emoji":"♐","texto":"Vontade de passear? Um passeio curto pela cidade pode renovar o humor."},
+{"nome":"Capricórnio","emoji":"♑","texto":"Pausa merecida: deixe as pendências para segunda e curta o sábado."},
+{"nome":"Aquário","emoji":"♒","texto":"Uma ideia criativa aparece no meio do descanso. Anote para não esquecer."},
+{"nome":"Peixes","emoji":"♓","texto":"Música, filme e sofá: o sábado pede aconchego e boas lembranças."}]}

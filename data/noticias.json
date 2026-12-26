@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-25-chuva-de-natal-deixa-pocos-sem-energia-e-afeta-abastecimento",
+      "data": "2026-12-25",
+      "editoria": "SERVIÇO",
+      "titulo": "Chuva de Natal deixa poços sem energia e afeta abastecimento de água em bairros de Ribeirão",
+      "resumo": "Saerp diz que a água volta assim que a energia for religada; quem precisar pode pedir caminhão-pipa pelo 0800 115 0 115",
+      "texto": [
+        "Saerp diz que a água volta assim que a energia for religada; quem precisar pode pedir caminhão-pipa pelo 0800 115 0 115",
+        "A chuva forte da noite de sexta-feira (25) deixou sem energia três poços da Saerp e provocou intermitência no abastecimento em vários bairros. O poço Santa Iria afeta o bairro de mesmo nome; o Recreio Internacional atende Parque dos Lagos, Jardim Interlagos, Jardim Juliana, Parque dos Servidores e Jardim das Palmeiras I e II; e o Invernada abastece os condomínios Royal Park, Reserva Domaine, Terras de Florença, Terras de Siena, Praças do Sul, Vivendas do Sul, Recantos do Sul e Quinta dos Ventos. A CPFL foi acionada, e a Saerp informou que o fornecimento será normalizado depois que a energia voltar, sem horário previsto.",
+        "O temporal também derrubou árvores pela cidade, segundo a RP Mobi: houve quedas nas avenidas Luzitana e Adelmo Perdizza, galhos na avenida Professor João Fiúsa e interdição total da rua Maria da Conceição Quintela da Cunha, no Parque dos Lagos, onde a Defesa Civil foi chamada. Quem ficar sem água pode pedir caminhão-pipa à Saerp pelo telefone 0800 115 0 115."
+      ],
+      "fonte": "ACidade ON (Saerp e RP Mobi)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-deixa-pocos-sem-energia-e-afeta-abastecimento-de-agua-em-diversos-bairros/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-26/foto-torneira.jpg",
+      "credito_foto": "Imagem ilustrativa: PS Photography/Pexels",
+      "destaque": true
+    },
+    {
       "id": "2026-12-25-natal-em-ribeirao-parques-abertos-upas-24h-e-onibus-com-hora",
       "data": "2026-12-25",
       "editoria": "SERVIÇO",
