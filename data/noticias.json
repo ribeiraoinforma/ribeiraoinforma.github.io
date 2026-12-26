@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-temporal-de-natal-teve-rajada-de-76-7-km-h-em-ribeirao-arvor",
+      "data": "2026-12-26",
+      "editoria": "CIDADE",
+      "titulo": "Temporal de Natal teve rajada de 76,7 km/h em Ribeirão; árvores ainda bloqueiam ruas neste sábado",
+      "resumo": "Defesa Civil do Estado registrou o vento na tarde de sexta; Parque dos Lagos e Parque dos Servidores tiveram coberturas arrancadas e motos derrubadas",
+      "texto": [
+        "Defesa Civil do Estado registrou o vento na tarde de sexta; Parque dos Lagos e Parque dos Servidores tiveram coberturas arrancadas e motos derrubadas",
+        "A Defesa Civil do Estado de São Paulo informou que Ribeirão Preto teve rajada de vento de 76,7 km/h no fim da tarde de sexta-feira (25), durante o temporal de Natal. No estado, a maior rajada foi de 117 km/h, em Piraju, e Campinas chegou a 96,3 km/h. Na cidade, condomínios do Parque dos Lagos tiveram coberturas metálicas de estacionamento arrancadas, com dois carros danificados, e no Parque dos Servidores motos foram derrubadas. Ninguém se feriu, e a energia, que caiu no Parque dos Servidores, já foi religada.",
+        "Segundo a RP Mobi, na tarde deste sábado (26) ainda havia interdição por queda de árvores na avenida Dom Bernardo José Bueno Miele, na estrada Ribeirão–Guatapará e na rua Marcelo Sarti, no Residencial Florida, esta com bloqueio total. As avenidas Luzitana e Independência já foram liberadas."
+      ],
+      "fonte": "ACidade ON (Defesa Civil do Estado e RP Mobi)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-registra-ventos-de-quase-80-km-h-durante-temporal/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-26/foto-arvore-caida.jpg",
+      "credito_foto": "Imagem ilustrativa: Mike Bird/Pexels"
+    },
+    {
       "id": "2026-12-26-inmet-coloca-ribeirao-em-alerta-de-tempestade-poco-ciane-dei",
       "data": "2026-12-26",
       "editoria": "TEMPO",
