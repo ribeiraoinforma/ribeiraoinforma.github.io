@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-calor-segue-forte-em-ribeirao-sabado-chega-a-38c-e-chuva-pod",
+      "data": "2026-12-26",
+      "editoria": "TEMPO",
+      "titulo": "Calor segue forte em Ribeirão: sábado chega a 38°C, e chuva pode voltar no domingo",
+      "resumo": "Climatempo prevê 75% de chance de pancadas no domingo (27); semana da virada continua quente, com máximas de 38°C a 39°C",
+      "texto": [
+        "Climatempo prevê 75% de chance de pancadas no domingo (27); semana da virada continua quente, com máximas de 38°C a 39°C",
+        "O sábado (26) em Ribeirão Preto deve ser de sol e calor forte, com mínima de 23°C, máxima de 38°C e sensação térmica de até 39°C, sem previsão de chuva, segundo a Climatempo. No domingo (27), a máxima fica em 37°C, e a chance de chuva sobe para 75%, com pancadas rápidas ao longo do dia e à noite.",
+        "Na segunda (28) e na terça (29), as máximas seguem perto de 38°C, com possibilidade de pancadas à noite. A quarta (30) também chega a 38°C, e a virada do ano, na quinta (31) e na sexta (1º), deve ter sol e até 39°C, com pouca ou nenhuma chuva. Uma frente fria ligada a um ciclone extratropical pode trazer rajadas de vento e granizo a algumas áreas do estado, mas os maiores volumes de chuva estão previstos para o Rio Grande do Sul."
+      ],
+      "fonte": "ACidade ON (Climatempo e Meteored)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/calorao-continua-mas-chuva-pode-chegar-a-ribeirao-veja-previsao/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-26/foto-por-do-sol-lago-usp.jpg",
+      "credito_foto": "Pôr do sol no lago da USP Ribeirão Preto: Sandra Regina de Castro Tales de Oliveira/Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
       "id": "2026-12-26-fim-de-semana-em-ribeirao-bosque-e-zoologico-abrem-sabado-e",
       "data": "2026-12-26",
       "editoria": "SERVIÇO",
