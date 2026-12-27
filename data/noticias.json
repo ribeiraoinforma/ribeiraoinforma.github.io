@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-granizo-e-vento-forte-derrubam-arvores-e-deixam-fios-baixos",
+      "data": "2026-12-27",
+      "editoria": "TEMPO",
+      "titulo": "Granizo e vento forte derrubam árvores e deixam fios baixos em Ribeirão neste domingo",
+      "resumo": "Temporal chegou no fim da tarde, depois de mais um dia de calor; zona Leste teve queda de granizo e houve relatos de alagamentos",
+      "texto": [
+        "Temporal chegou no fim da tarde, depois de mais um dia de calor; zona Leste teve queda de granizo e houve relatos de alagamentos",
+        "A chuva com granizo e ventos fortes causou estragos em Ribeirão Preto no fim da tarde deste domingo (27). Moradores da zona Leste registraram a queda de granizo, e houve relatos de alagamentos e de árvores caídas em vários pontos, como na Ribeirânia. A Defesa Civil já havia alertado para o risco de temporais com raios, rajadas de vento e granizo entre domingo e segunda-feira (28).",
+        "Segundo a RP Mobi, agentes de trânsito foram enviados a duas ocorrências: fios baixos no cruzamento da rua Valentina Lanzone Senteleghe com a avenida Eduardo Andrea Matarazzo, na Vila Albertina, com risco de acidente, e uma árvore caída sobre a avenida Bandeirantes, na altura do número 3.900, perto do campus da USP e do Jardim Recreio. Em emergências, ligue para a Defesa Civil (199) ou para os Bombeiros (193)."
+      ],
+      "fonte": "ACidade ON (RP Mobi)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-granizo-e-vento-forte-causam-estragos-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-27/foto-granizo.jpg",
+      "credito_foto": "Imagem ilustrativa (Kristina Kutlesa/Pexels)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-27-onda-de-calor-segue-ate-quinta-31-em-sp-ribeirao-pode-chegar",
       "data": "2026-12-27",
       "editoria": "TEMPO",
