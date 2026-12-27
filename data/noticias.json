@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-onda-de-calor-segue-ate-quinta-31-em-sp-ribeirao-pode-chegar",
+      "data": "2026-12-27",
+      "editoria": "TEMPO",
+      "titulo": "Onda de calor segue até quinta (31) em SP; Ribeirão pode chegar a 38°C neste domingo",
+      "resumo": "Defesa Civil prevê máximas de pelo menos 35°C no estado, com picos de até 42°C, e temporais com raios e granizo entre domingo e segunda",
+      "texto": [
+        "Defesa Civil prevê máximas de pelo menos 35°C no estado, com picos de até 42°C, e temporais com raios e granizo entre domingo e segunda",
+        "A Defesa Civil do Estado de São Paulo divulgou um boletim especial que vale de domingo (27) a quinta-feira (31): a onda de calor continua em todo o estado, com máximas de pelo menos 35°C e possibilidade de chegar a 42°C em pontos isolados. Entre domingo e segunda-feira (28), a passagem de uma frente fria traz risco de temporais com raios, rajadas de vento e granizo; depois, a previsão é de pancadas isoladas, que podem ser fortes no fim da tarde.",
+        "Em Ribeirão Preto, a previsão do Climatempo para este domingo é de até 38°C, com sensação térmica de 39°C, sol entre nuvens e aumento da nebulosidade à tarde. À noite, a chance de pancadas de chuva é de 70%. Em caso de emergência, a Defesa Civil atende pelo 199."
+      ],
+      "fonte": "ACidade ON (Defesa Civil do Estado e Climatempo)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/onda-de-calor-continua-e-temperaturas-podem-chegar-a-42c-diz-defesa-civil/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-27/foto-sol-ceu-calor.jpg",
+      "credito_foto": "Imagem ilustrativa (Tugba/Pexels)"
+    },
+    {
       "id": "2026-12-27-onibus-bosque-e-poupatempo-o-que-abre-e-fecha-em-ribeirao-at",
       "data": "2026-12-27",
       "editoria": "SERVIÇO",
