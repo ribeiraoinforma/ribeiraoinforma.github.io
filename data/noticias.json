@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-fogos-com-estampido-prefeitura-de-ribeirao-anuncia-fiscaliza",
+      "data": "2026-12-27",
+      "editoria": "CIDADE",
+      "titulo": "Fogos com estampido: Prefeitura de Ribeirão anuncia fiscalização a partir de segunda, com multa de até R$ 20 mil para o comércio",
+      "resumo": "Quem usar fogos com barulho pode ser multado em até R$ 10 mil; denúncias com vídeo vão pela GCM (153), PM (190) e WhatsApp da Fiscalização",
+      "texto": [
+        "Quem usar fogos com barulho pode ser multado em até R$ 10 mil; denúncias com vídeo vão pela GCM (153), PM (190) e WhatsApp da Fiscalização",
+        "A Prefeitura de Ribeirão Preto anunciou neste domingo (27) uma operação para fazer cumprir as leis que proíbem vender e usar fogos de artifício com estampido na cidade. Segundo o prefeito Ricardo Silva (PSD), a fiscalização começa na segunda-feira (28) e vai até a virada do ano, com GCM, Fiscalização Geral, Secretaria do Meio Ambiente e Polícia Militar. O uso pode render multa de até R$ 10 mil; para lojas que venderem esses produtos, a multa prevista é de R$ 20 mil, com punição crescente em caso de reincidência, que pode chegar à suspensão das atividades, à perda do alvará e à interdição.",
+        "Moradores podem denunciar e mandar vídeos de quem vende ou solta fogos com estampido: GCM pelo 153, PM pelo 190 e Fiscalização Geral pelo WhatsApp (16) 99416-0134. Na noite do Réveillon, haverá equipes nas ruas, e a GCM vai usar drones no monitoramento."
+      ],
+      "fonte": "ACidade ON (Prefeitura de Ribeirão Preto)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/fogos-com-estampido-podem-gerar-multa-de-ate-r-20-mil-entenda/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-27/foto-fogos-coloridos.jpg",
+      "credito_foto": "Imagem ilustrativa (rovenimages.com/Pexels)"
+    },
+    {
       "id": "2026-12-27-granizo-e-vento-forte-derrubam-arvores-e-deixam-fios-baixos",
       "data": "2026-12-27",
       "editoria": "TEMPO",
