@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-onibus-bosque-e-poupatempo-o-que-abre-e-fecha-em-ribeirao-at",
+      "data": "2026-12-27",
+      "editoria": "SERVIÇO",
+      "titulo": "Ônibus, Bosque e Poupatempo: o que abre e fecha em Ribeirão até a virada do ano",
+      "resumo": "Recarga do cartão de ônibus funciona hoje no Terminal Dra. Evangelina e no RibeirãoShopping; repartições e Poupatempo voltam na segunda (28)",
+      "texto": [
+        "Recarga do cartão de ônibus funciona hoje no Terminal Dra. Evangelina e no RibeirãoShopping; repartições e Poupatempo voltam na segunda (28)",
+        "Neste domingo (27), a recarga do cartão de ônibus funciona no Terminal Dra. Evangelina de Carvalho Passig, das 6h às 20h, e no RibeirãoShopping, das 6h às 14h; postos de bairro e as Centrais da rua Tibiriçá, 600, ficam fechados. O Bosque Zoológico abre das 9h às 16h30 e os Ecopontos, das 7h às 19h. A central de atendimento do transporte (0800 16 16 001) atende das 7h às 19h. Na segunda (28), repartições, Poupatempo e os agendamentos do Meu Pet voltam, e o Bosque fecha para manutenção (reabre 29 e 30).",
+        "Na quinta (31), as repartições funcionam até 12h, o Poupatempo fecha, a recarga vai das 6h às 18h no Evangelina e das 6h às 14h no Shopping, e os Ecopontos abrem das 7h às 13h; a coleta de lixo é normal e as UBS atendem até 12h. No 1º de janeiro, só o Evangelina faz recarga (6h às 18h), os ônibus rodam com tabela de domingo, a coleta é suspensa e Bosque, Ecopontos e UBS fecham. As UPAs ficam abertas 24 horas."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-27/foto-fogos-virada.jpg",
+      "credito_foto": "Imagem ilustrativa (Raghavendra C/Pexels)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-26-temporal-de-natal-teve-rajada-de-76-7-km-h-em-ribeirao-arvor",
       "data": "2026-12-26",
       "editoria": "CIDADE",
