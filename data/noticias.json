@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-vaga-em-escola-e-creche-de-ribeirao-para-2027-inscricoes-com",
+      "data": "2026-12-28",
+      "editoria": "SERVIÇO",
+      "titulo": "Vaga em escola e creche de Ribeirão para 2027: inscrições começam em 4 de janeiro",
+      "resumo": "Ensino fundamental abre no dia 4 e educação infantil no dia 7; pedido pode ser feito em escolas, no Poupatempo ou pela internet",
+      "texto": [
+        "Ensino fundamental abre no dia 4 e educação infantil no dia 7; pedido pode ser feito em escolas, no Poupatempo ou pela internet",
+        "A Prefeitura de Ribeirão Preto divulgou o calendário de inscrições para vagas na rede pública em 2027. Para o ensino fundamental, os pedidos começam em 4 de janeiro e ficam abertos o ano todo, para alunos fora da rede pública, para quem mudou de endereço e para quem quer trocar de escola por opção. A inscrição pode ser feita em qualquer escola municipal ou estadual, no posto da Gestão de Vagas no Poupatempo ou pela Secretaria Escolar Digital (SED).",
+        "Para creches e pré-escolas (crianças de 4 meses a 5 anos), as inscrições voltam em 7 de janeiro, inclusive para quem perdeu o prazo de agosto. O pedido pode ser feito em escola municipal, no Poupatempo, na Secretaria da Educação ou no portal da Educação, com certidão de nascimento da criança, comprovante de endereço atualizado e telefone. O sistema indica até três unidades perto de casa."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/como-pedir-vaga-em-creches-e-escolas-de-ribeirao-preto-para-2027-veja-prazos-e-locais/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-28/foto-canetas-escolar.jpg",
+      "credito_foto": "Imagem ilustrativa (Kaboompics/Pexels)"
+    },
+    {
       "id": "2026-12-28-duarte-nogueira-aceita-convite-de-kassab-para-o-ministerio-d",
       "data": "2026-12-28",
       "editoria": "CIDADE",
