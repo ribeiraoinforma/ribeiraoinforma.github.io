@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-bom-prato-serve-almoco-de-ano-novo-por-r-1-nesta-quinta-31-e",
+      "data": "2026-12-28",
+      "editoria": "SERVIÇO",
+      "titulo": "Bom Prato serve almoço de Ano-Novo por R$ 1 nesta quinta (31) em Ribeirão",
+      "resumo": "As duas unidades da cidade abrem a partir das 10h30 com cardápio de festa, pelo preço de sempre",
+      "texto": [
+        "As duas unidades da cidade abrem a partir das 10h30 com cardápio de festa, pelo preço de sempre",
+        "O Bom Prato vai servir um almoço especial de Ano-Novo nesta quinta-feira (31) nas duas unidades de Ribeirão Preto, a partir das 10h30. A refeição custa R$ 1, o mesmo valor cobrado todos os dias, e no dia 31 o atendimento é só para o almoço especial.",
+        "Na unidade do Centro (rua Lafaiete, 100), o cardápio tem tender ao molho de laranja, caponata de berinjela e salada tropical. Na unidade do HC (avenida Governador Lucas Nogueira Garcez, 500, Cidade Universitária), serão servidos coxa e sobrecoxa assada ao molho de castanhas, farofa, salada coleslaw e pudim de leite."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/bom-prato-tera-almoco-de-ano-novo-por-r-1-veja-cardapios/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-28/foto-prato-tender.jpg",
+      "credito_foto": "Imagem ilustrativa (Nano Erdozain/Pexels)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-28-michel-telo-traz-bem-sertanejo-o-musical-a-ribeirao-preto-em",
       "data": "2026-12-28",
       "editoria": "CULTURA",
