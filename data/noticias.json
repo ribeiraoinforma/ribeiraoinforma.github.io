@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-michel-telo-traz-bem-sertanejo-o-musical-a-ribeirao-preto-em",
+      "data": "2026-12-28",
+      "editoria": "CULTURA",
+      "titulo": "Michel Teló traz \"Bem Sertanejo – O Musical\" a Ribeirão Preto em 2027",
+      "resumo": "Espetáculo sobre a história da música sertaneja terá sessões de 27 de abril a 1º de maio, no Multiplan; ingressos a partir de R$ 50",
+      "texto": [
+        "Espetáculo sobre a história da música sertaneja terá sessões de 27 de abril a 1º de maio, no Multiplan; ingressos a partir de R$ 50",
+        "O cantor Michel Teló volta a Ribeirão Preto com \"Bem Sertanejo – O Musical\", que conta a trajetória da música sertaneja brasileira e chega à sexta temporada. As apresentações estão marcadas de 27 de abril a 1º de maio de 2027, no Multiplan, de terça a sábado, sempre às 20h.",
+        "Os ingressos já estão à venda pela internet, a partir de R$ 50. Ribeirão é uma das cinco cidades da nova temporada, ao lado de Campo Grande (MS), Cuiabá (MT), Porto Velho (RO) e Belo Horizonte (MG). O elenco tem ainda Lilian Menezes, Sérgio Dalcin, Cláudio Lins e outros artistas."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/michel-telo-volta-a-ribeirao-com-musical-sobre-a-historia-da-musica-sertaneja/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-28/foto-violao-rustico.jpg",
+      "credito_foto": "Imagem ilustrativa (Alexander Mass/Pexels)"
+    },
+    {
       "id": "2026-12-27-fogos-com-estampido-prefeitura-de-ribeirao-anuncia-fiscaliza",
       "data": "2026-12-27",
       "editoria": "CIDADE",
