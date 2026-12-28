@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-duarte-nogueira-aceita-convite-de-kassab-para-o-ministerio-d",
+      "data": "2026-12-28",
+      "editoria": "CIDADE",
+      "titulo": "Duarte Nogueira aceita convite de Kassab para o Ministério das Cidades",
+      "resumo": "Ex-prefeito de Ribeirão Preto deve ocupar a secretaria-executiva da pasta no governo Lula; \"Assumo esse novo desafio com entusiasmo\", disse",
+      "texto": [
+        "Ex-prefeito de Ribeirão Preto deve ocupar a secretaria-executiva da pasta no governo Lula; \"Assumo esse novo desafio com entusiasmo\", disse",
+        "O ex-prefeito de Ribeirão Preto Duarte Nogueira (PSD) confirmou nesta segunda-feira (28) que aceitou o convite de Gilberto Kassab (PSD), futuro ministro das Cidades, para integrar a equipe da pasta no governo Lula. Segundo o site PlatôBR, Kassab escolheu Nogueira para a secretaria-executiva, o segundo cargo mais importante do ministério.",
+        "Em nota, Nogueira agradeceu a confiança e disse que recebe o convite como uma missão e uma oportunidade de colocar a experiência administrativa a serviço do país. O Ministério das Cidades cuida de áreas como habitação, saneamento e mobilidade urbana."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/nevio-archibald/ex-prefeito-de-ribeirao-escolhido-por-kassab-para-secretaria-executiva-em-ministerio/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-28/foto-duarte-nogueira-abr.jpg",
+      "credito_foto": "Foto de arquivo: José Cruz/Agência Brasil (CC BY 3.0 BR)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-28-bom-prato-serve-almoco-de-ano-novo-por-r-1-nesta-quinta-31-e",
       "data": "2026-12-28",
       "editoria": "SERVIÇO",
