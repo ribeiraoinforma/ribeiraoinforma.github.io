@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-autorizacao-de-viagem-para-menores-pode-ser-feita-pela-inter",
+      "data": "2026-12-29",
+      "editoria": "SERVIÇO",
+      "titulo": "Autorização de viagem para menores pode ser feita pela internet; Ribeirão já soma 132 em 2026",
+      "resumo": "Documento digital é emitido pela plataforma e-Notariado, com videoconferência com o tabelião",
+      "texto": [
+        "Documento digital é emitido pela plataforma e-Notariado, com videoconferência com o tabelião",
+        "Com as férias, aumentam as viagens de crianças e adolescentes sem os pais. Os Cartórios de Notas de Ribeirão Preto já emitiram 132 Autorizações Eletrônicas de Viagem em 2026, segundo levantamento do Colégio Notarial do Brasil. O documento é feito sem sair de casa, pela plataforma nacional e-Notariado, e no embarque basta mostrar a autorização no celular, com QR Code para conferência.",
+        "O passo a passo: entrar na área Cidadão do e-Notariado, preencher os dados da viagem e do menor, escolher o atendimento por videoconferência com um tabelião e assinar com certificado digital ICP-Brasil ou com o Certificado Digital Notarizado, feito de graça nos cartórios. A versão em papel continua disponível nos Cartórios de Notas."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/casa-da-vovo-a-vista-como-emitir-a-autorizacao-de-viagem-sem-ir-ao-cartorio/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/viagem-malas-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Palu Malerba/Pexels)"
+    },
+    {
+      "id": "2026-12-29-tce-suspende-licitacao-de-r-32-milhoes-para-compra-de-remedi",
+      "data": "2026-12-29",
+      "editoria": "CIDADE",
+      "titulo": "TCE suspende licitação de R$ 32 milhões para compra de remédios em Ribeirão",
+      "resumo": "Prefeitura tem 10 dias úteis para explicar o edital; Saúde diz que não há risco de falta de medicamentos",
+      "texto": [
+        "Prefeitura tem 10 dias úteis para explicar o edital; Saúde diz que não há risco de falta de medicamentos",
+        "O Tribunal de Contas do Estado de São Paulo (TCE-SP) suspendeu na segunda-feira (28) o pregão eletrônico da Prefeitura de Ribeirão Preto para comprar medicamentos e insumos para a rede municipal de saúde. A compra, estimada em R$ 32 milhões, teria as propostas abertas em 5 de janeiro. A decisão, em regime de plantão, é do conselheiro Dimas Ramalho, após representação do vereador André Rodini (Novo), que questiona quantidades 45% acima do consumo apurado e a origem dos preços.",
+        "A Prefeitura informou que vai suspender o pregão e enviar os esclarecimentos ao Tribunal. O município tem 10 dias úteis para mandar a cópia do edital e as explicações. A Secretaria Municipal da Saúde afirma que não há risco de faltar remédio na rede."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/32-milhoes-tce-sp-suspende-compra-de-remedios-em-ribeirao/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/palacio-rio-branco-commons.jpg",
+      "credito_foto": "Foto: Leandro Maranghetti Lourenço/Wikimedia Commons (CC BY-SA 3.0)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-29-concurso-da-pm-com-2-mil-vagas-de-soldado-tem-inscricoes-pro",
       "data": "2026-12-29",
       "editoria": "ESTADO",
