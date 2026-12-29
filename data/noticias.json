@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-calor-de-ate-38c-e-trovoadas-a-noite-ribeirao-segue-em-alert",
+      "data": "2026-12-29",
+      "editoria": "CIDADE",
+      "titulo": "Calor de até 38°C e trovoadas à noite: Ribeirão segue em alerta de onda de calor nesta terça (29)",
+      "resumo": "Aviso do Inmet tem grau de grande perigo, com temperaturas 5°C acima da média, e vale até as 23h59",
+      "texto": [
+        "Aviso do Inmet tem grau de grande perigo, com temperaturas 5°C acima da média, e vale até as 23h59",
+        "Ribeirão Preto deve ter sol, calor de até 38°C e pancadas de chuva com trovoadas à noite nesta terça-feira (29), segundo a Climatempo. A mínima prevista é de 24°C.",
+        "A cidade segue sob o aviso de onda de calor do Inmet, classificado como grande perigo, que vale até as 23h59 de hoje. Nos dias de calor intenso, a orientação é beber bastante água, evitar o sol nas horas mais quentes e redobrar o cuidado com crianças, idosos e animais."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/calor-de-ate-38c-e-trovoadas-a-noite-veja-a-previsao-para-ribeirao-preto-nesta-terca-29/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/foto-termometro-madeira.jpg",
+      "credito_foto": "Imagem ilustrativa (Nicole Queiroz/Pexels)"
+    },
+    {
       "id": "2026-12-28-troca-de-bomba-pode-deixar-4-bairros-da-zona-norte-sem-agua",
       "data": "2026-12-28",
       "editoria": "SERVIÇO",
