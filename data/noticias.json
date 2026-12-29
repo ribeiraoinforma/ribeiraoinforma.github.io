@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-theatro-pedro-ii-recebeu-mais-de-129-mil-pessoas-em-2026",
+      "data": "2026-12-29",
+      "editoria": "CULTURA",
+      "titulo": "Theatro Pedro II recebeu mais de 129 mil pessoas em 2026",
+      "resumo": "Foram 226 apresentações no ano, 106 delas com entrada gratuita",
+      "texto": [
+        "Foram 226 apresentações no ano, 106 delas com entrada gratuita",
+        "O Theatro Pedro II teve 129.047 espectadores em 2026, segundo balanço da Prefeitura de Ribeirão Preto. Desse total, 48.435 pessoas assistiram aos espetáculos de graça. Ao longo do ano foram 226 apresentações, das quais 106 gratuitas, numa programação que marcou os 170 anos de Ribeirão e os 96 anos do Theatro.",
+        "As ações de acesso incluíram parcerias como a da Fundação Dom Pedro II com o Sesc, que levou dez espetáculos gratuitos ao palco, além de iniciativas para diferentes públicos e linguagens artísticas."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/theatro-pedro-ii-recebe-mais-de-129-mil-espectadores-em-2026-e-amplia-acesso-a-cultura",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/theatro-vista-2022.jpg",
+      "credito_foto": "Foto: Mtvdanilo/Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "id": "2026-12-29-bolsa-atleta-2027-inscricoes-abrem-na-segunda-4-em-ribeirao",
+      "data": "2026-12-29",
+      "editoria": "ESPORTE",
+      "titulo": "Bolsa Atleta 2027: inscrições abrem na segunda (4) em Ribeirão",
+      "resumo": "Prazo vai até 28 de fevereiro, com formulário on-line e documentos dos resultados de 2026",
+      "texto": [
+        "Prazo vai até 28 de fevereiro, com formulário on-line e documentos dos resultados de 2026",
+        "A Prefeitura de Ribeirão Preto, pela Secretaria Municipal de Esportes, abre na segunda-feira (4) as inscrições para o Programa Bolsa Atleta 2027. O prazo vai até 28 de fevereiro, com preenchimento de formulário eletrônico e envio da documentação. O programa dá incentivo financeiro a atletas do município para treinos e competições; em 2026 ganhou mais recursos, mais modalidades, reforço para paratletas e a inclusão de skate e patins.",
+        "São seis categorias: Internacional A, Internacional B, Nacional, Estadual, Municipal e Base. Os resultados de 2026 precisam ser comprovados pela confederação (Internacional e Nacional), pela federação (Estadual) ou pelo clube ou entidade (Municipal). A categoria Base segue indicação técnica. O link do formulário está na notícia oficial da Prefeitura."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-abre-inscricoes-para-o-programa-bolsa-atleta-2027",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/bolsa-atleta-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Adenir Figueiredo Carvalho/Pexels)",
+      "notificar": true,
+      "destaque": true
+    },
+    {
       "id": "2026-12-29-calor-de-ate-38c-e-trovoadas-a-noite-ribeirao-segue-em-alert",
       "data": "2026-12-29",
       "editoria": "CIDADE",
