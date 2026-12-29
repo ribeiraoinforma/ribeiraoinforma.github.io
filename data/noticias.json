@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-fogos-com-estampido-rendem-r-40-mil-em-multas-a-cinco-lojas",
+      "data": "2026-12-29",
+      "editoria": "CIDADE",
+      "titulo": "Fogos com estampido rendem R$ 40 mil em multas a cinco lojas de Ribeirão",
+      "resumo": "Fiscalização da Prefeitura apreendeu mais de 16 caixas entre segunda (28) e terça (29)",
+      "texto": [
+        "Fiscalização da Prefeitura apreendeu mais de 16 caixas entre segunda (28) e terça (29)",
+        "A Prefeitura de Ribeirão Preto multou em R$ 40 mil cinco estabelecimentos flagrados vendendo fogos de artifício com estampido. As autuações foram na segunda (28) e na terça-feira (29), com a apreensão de mais de 16 caixas. Uma das multas foi de R$ 20 mil e as outras quatro, de R$ 5 mil cada.",
+        "O balanço foi divulgado pelo prefeito Ricardo Silva (PSD) na tarde desta terça. A fiscalização segue a lei municipal que proíbe fogos com barulho e continua até a virada do ano."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/fogos-barulhentos-rendem-40-mil-em-multas-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/fogos-vermelhos-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Wes Guild/Pexels)"
+    },
+    {
+      "id": "2026-12-29-reparo-no-poco-branca-sales-deixa-bairros-da-zona-oeste-sem",
+      "data": "2026-12-29",
+      "editoria": "SERVIÇO",
+      "titulo": "Reparo no Poço Branca Sales deixa bairros da zona Oeste sem água até as 22h",
+      "resumo": "Saerp oferece caminhão-pipa pelo 0800 115 0 115 durante o serviço",
+      "texto": [
+        "Saerp oferece caminhão-pipa pelo 0800 115 0 115 durante o serviço",
+        "A Saerp (Secretaria de Água e Esgoto de Ribeirão Preto) faz nesta terça-feira (29) um reparo emergencial de válvulas e registros no Poço Branca Sales, na zona Oeste. O serviço pode causar falta de água ou intermitência no Parque Ribeirão, Jardim Maria da Graça, Jardim Monte Carlo, Jardim Piratininga e imediações.",
+        "A previsão é terminar às 22h, e depois o abastecimento volta aos poucos. Quem precisar de água durante a manutenção pode pedir caminhão-pipa pelo telefone 0800 115 0 115. A Saerp diz que avisa se houver imprevisto."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/reparo-da-saerp-deixa-bairros-de-ribeirao-sem-agua-ate-22h/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/torneira-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Mathias Reding/Pexels)"
+    },
+    {
       "id": "2026-12-29-autorizacao-de-viagem-para-menores-pode-ser-feita-pela-inter",
       "data": "2026-12-29",
       "editoria": "SERVIÇO",
