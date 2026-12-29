@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-troca-de-bomba-pode-deixar-4-bairros-da-zona-norte-sem-agua",
+      "data": "2026-12-28",
+      "editoria": "SERVIÇO",
+      "titulo": "Troca de bomba pode deixar 4 bairros da zona Norte sem água nesta terça (29)",
+      "resumo": "Saerp troca a bomba do Poço Vila Augusta das 8h às 18h; caminhão-pipa pode ser pedido pelo 0800 115 0115",
+      "texto": [
+        "Saerp troca a bomba do Poço Vila Augusta das 8h às 18h; caminhão-pipa pode ser pedido pelo 0800 115 0115",
+        "A Saerp faz nesta terça-feira (29), das 8h às 18h, a troca programada da bomba do Poço Vila Augusta, na zona Norte de Ribeirão Preto. O serviço é para aumentar a vazão e melhorar o abastecimento da região, mas pode causar falta de água ou oscilação na Vila Augusta, no Jardim José Sampaio, na Vila Albertina e em parte do Ipiranga.",
+        "Segundo a Saerp, o abastecimento volta aos poucos depois do reparo, e novos avisos serão dados em caso de imprevisto. Quem precisar de água durante a interrupção pode pedir caminhão-pipa pelo telefone 0800 115 0115."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/troca-de-bomba-pode-deixar-4-bairros-de-ribeirao-preto-sem-agua-nesta-terca-29/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-28/foto-torneira-rustica.jpg",
+      "credito_foto": "Imagem ilustrativa (Raymond Petrik/Pexels)"
+    },
+    {
       "id": "2026-12-28-vaga-em-escola-e-creche-de-ribeirao-para-2027-inscricoes-com",
       "data": "2026-12-28",
       "editoria": "SERVIÇO",
