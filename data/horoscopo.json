@@ -1,65 +1,65 @@
 {
- "data": "2026-12-28",
+ "data": "2026-12-29",
  "signos": [
   {
    "nome": "Áries",
    "emoji": "♈",
-   "texto": "Segunda de recomeço: organize a semana cedo e escolha uma prioridade só."
+   "texto": "Terça de energia boa para resolver o que ficou pendente. Comece pelo mais simples."
   },
   {
    "nome": "Touro",
    "emoji": "♉",
-   "texto": "Bom dia para resolver pendências práticas antes da virada. Vá com calma."
+   "texto": "Organize as compras da virada com calma e sem pressa."
   },
   {
    "nome": "Gêmeos",
    "emoji": "♊",
-   "texto": "Uma conversa simples pode destravar um plano de fim de ano."
+   "texto": "Boas conversas abrem caminho para um plano divertido no fim do ano."
   },
   {
    "nome": "Câncer",
    "emoji": "♋",
-   "texto": "Cuide da casa e de quem está por perto; pequenos gestos contam muito hoje."
+   "texto": "Dia de acolher a família e preparar a casa para receber quem você gosta."
   },
   {
    "nome": "Leão",
    "emoji": "♌",
-   "texto": "Sua energia puxa o grupo. Use isso para animar os planos do Réveillon."
+   "texto": "Você brilha ao incentivar os outros. Use isso a seu favor hoje."
   },
   {
    "nome": "Virgem",
    "emoji": "♍",
-   "texto": "Listas ajudam: anote o que falta fechar antes de 31 e risque um item por vez."
+   "texto": "Uma checagem final na lista de tarefas traz tranquilidade para a semana."
   },
   {
    "nome": "Libra",
    "emoji": "♎",
-   "texto": "Dia bom para fazer as pazes com algo que ficou pendente no ano."
+   "texto": "Momento leve para reencontros e trocas sinceras."
   },
   {
    "nome": "Escorpião",
    "emoji": "♏",
-   "texto": "Foque no que você controla e deixe o resto para depois do feriado."
+   "texto": "Confie na sua intuição para fechar o ano com foco no que importa."
   },
   {
    "nome": "Sagitário",
    "emoji": "♐",
-   "texto": "Vontade de passear? Programe algo leve e aproveite o fim de tarde."
+   "texto": "A vontade de viajar fala alto: planeje com antecedência e aproveite."
   },
   {
    "nome": "Capricórnio",
    "emoji": "♑",
-   "texto": "Seu aniversário pede balanço do ano: reconheça o quanto você caminhou."
+   "texto": "Reconheça suas conquistas do ano antes de pensar nas metas de 2027."
   },
   {
    "nome": "Aquário",
    "emoji": "♒",
-   "texto": "Uma ideia diferente para a virada pode agradar a família inteira."
+   "texto": "Ideias criativas animam a turma. Proponha algo diferente para a virada."
   },
   {
    "nome": "Peixes",
    "emoji": "♓",
-   "texto": "Escute a intuição, mas confira os detalhes antes de decidir."
+   "texto": "Um momento de descanso recarrega as energias para o novo ciclo."
   }
  ]
 }
