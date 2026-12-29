@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-concurso-da-pm-com-2-mil-vagas-de-soldado-tem-inscricoes-pro",
+      "data": "2026-12-29",
+      "editoria": "ESTADO",
+      "titulo": "Concurso da PM com 2 mil vagas de soldado tem inscrições prorrogadas até 7 de janeiro",
+      "resumo": "Cargo exige ensino médio e paga salário inicial de R$ 5.482,51; taxa é de R$ 110",
+      "texto": [
+        "Cargo exige ensino médio e paga salário inicial de R$ 5.482,51; taxa é de R$ 110",
+        "A Polícia Militar de São Paulo prorrogou as inscrições do concurso para 2 mil vagas de aluno-soldado PM do Quadro de Praças, para candidatos homens e mulheres. O prazo, que acabaria em 22 de dezembro, agora vai até as 23h59 de 7 de janeiro, pelo site da Vunesp.",
+        "O cargo pede ensino médio completo e oferece salário inicial de R$ 5.482,51. A taxa de inscrição é de R$ 110. As provas serão aplicadas em 51 municípios do estado; o edital completo está no site da Vunesp."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/concurso-da-pm-com-2-mil-vagas-tem-inscricoes-prorrogadas/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/concurso-caderno-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Pavel Mudarra/Pexels)"
+    },
+    {
+      "id": "2026-12-29-alerta-vermelho-de-calor-e-prorrogado-ate-quarta-feira-30",
+      "data": "2026-12-29",
+      "editoria": "CIDADE",
+      "titulo": "Alerta vermelho de calor é prorrogado até quarta-feira (30)",
+      "resumo": "Inmet mantém o nível de grande perigo em todo o estado de São Paulo, incluindo Ribeirão Preto",
+      "texto": [
+        "Inmet mantém o nível de grande perigo em todo o estado de São Paulo, incluindo Ribeirão Preto",
+        "O Inmet (Instituto Nacional de Meteorologia) prorrogou o alerta vermelho de onda de calor, o nível máximo, para todo o estado de São Paulo. O aviso começou no domingo (27) e terminaria nesta terça (29), mas agora vale pelo menos até as 23h59 de quarta-feira (30), com temperaturas 5°C acima da média por vários dias seguidos.",
+        "A região de Ribeirão Preto está na lista das áreas afetadas. Segundo a Climatempo, um sistema de alta pressão sobre o interior do país mantém o calor forte e pode trazer novos recordes até 31 de dezembro. Beba água, evite o sol entre 10h e 16h e cuide de idosos, crianças e animais."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-prorroga-alerta-vermelho-de-calor-no-estado-de-sp/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-29/fotos/calor-palmeira-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Taís Silva/Pexels)"
+    },
+    {
       "id": "2026-12-29-theatro-pedro-ii-recebeu-mais-de-129-mil-pessoas-em-2026",
       "data": "2026-12-29",
       "editoria": "CULTURA",
