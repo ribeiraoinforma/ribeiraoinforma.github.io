@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-vaga-na-rede-publica-em-2027-pedidos-para-o-ensino-fundament",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Vaga na rede pública em 2027: pedidos para o ensino fundamental abrem dia 4 e para creches dia 7",
+      "resumo": "Inscrição pode ser feita em qualquer escola, no Poupatempo ou pela internet; transferência por opção na educação infantil começa em 4 de fevereiro",
+      "texto": [
+        "Inscrição pode ser feita em qualquer escola, no Poupatempo ou pela internet; transferência por opção na educação infantil começa em 4 de fevereiro",
+        "A Prefeitura de Ribeirão Preto abre em 4 de janeiro as inscrições para o ensino fundamental de 2027, para quem está fora da rede pública, para quem mudou de endereço e precisa trocar de escola e para quem quer outra escola por opção (a \"intenção de transferência\"). O pedido pode ser feito em qualquer escola municipal ou estadual, no posto da Gestão de Vagas, no Poupatempo ou pela Secretaria Escolar Digital, do Estado.",
+        "Para creches e pré-escolas, as inscrições voltam em 7 de janeiro, para crianças de 4 meses a 5 anos fora da rede, inclusive quem perdeu o prazo de agosto. O sistema indica até três escolas perto de casa. É preciso levar certidão de nascimento da criança, comprovante de endereço e telefone. A troca de unidade por opção na educação infantil começa em 4 de fevereiro, primeiro dia de aula."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/prefeitura-divulga-inscricoes-para-educacao-infantil-e-ensino-fundamental-em-2027",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/mochilas-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Katerina Holmes/Pexels)"
+    },
+    {
       "id": "2026-12-30-sem-coleta-de-lixo-no-dia-1o-veja-horarios-de-coleta-ecopont",
       "data": "2026-12-30",
       "editoria": "SERVIÇO",
