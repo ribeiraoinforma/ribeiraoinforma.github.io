@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-bom-prato-serve-almoco-de-ano-novo-por-r-1-nesta-quinta-em-r",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Bom Prato serve almoço de Ano-Novo por R$ 1 nesta quinta em Ribeirão",
+      "resumo": "Unidades do Centro e do HC terão tender, coxa e sobrecoxa, brigadeirão e pudim a partir das 10h30",
+      "texto": [
+        "Unidades do Centro e do HC terão tender, coxa e sobrecoxa, brigadeirão e pudim a partir das 10h30",
+        "As duas unidades do Bom Prato em Ribeirão Preto servem um almoço especial de Ano-Novo nesta quinta-feira (31), a partir das 10h30, pelo preço de sempre, R$ 1. No dia, o atendimento é só do almoço especial. No Centro (Rua Lafaiete, 100), o cardápio tem tender ao molho de laranja, caponata de berinjela e salada brisa tropical, com brigadeirão de sobremesa.",
+        "Na unidade do HC (Avenida Governador Lucas Nogueira Garcez, 500, Cidade Universitária), o prato é coxa com sobrecoxa assada ao molho de castanhas, farofa e salada coleslaw, com pudim de leite. O almoço especial sai em 71 unidades fixas do programa no estado."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/bom-prato-tera-almoco-de-ano-novo-por-r-1-veja-cardapios/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/frango-pixabay.jpg",
+      "credito_foto": "Imagem ilustrativa (lawjr/Pixabay)"
+    },
+    {
       "id": "2026-12-30-bosque-fecha-no-ano-novo-veja-o-que-muda-nos-servicos-de-rib",
       "data": "2026-12-30",
       "editoria": "SERVIÇO",
