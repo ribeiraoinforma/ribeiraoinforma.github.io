@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-troca-de-bomba-no-poco-cdhu-pode-deixar-bairros-da-zona-sul",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Troca de bomba no Poço CDHU pode deixar bairros da zona Sul sem água até as 20h",
+      "resumo": "Serviço da Saerp vai das 8h às 20h desta quarta; caminhão-pipa pelo 0800 115 0 115",
+      "texto": [
+        "Serviço da Saerp vai das 8h às 20h desta quarta; caminhão-pipa pelo 0800 115 0 115",
+        "A Saerp (Secretaria de Água e Esgoto de Ribeirão Preto) troca nesta quarta-feira (30) a bomba do Poço CDHU, das 8h às 20h, para aumentar a vazão e melhorar o abastecimento na zona Sul. O impacto direto é no Jardim Nova Aliança, Aliança Sul, Jardim João Rossi e imediações.",
+        "Pode haver oscilação também em bairros do Sistema Sumaré: Alto da Boa Vista, Sumaré, Vila Seixas e Centro. A água volta aos poucos depois do serviço. Quem precisar de atendimento emergencial pode pedir caminhão-pipa pelo 0800 115 0 115."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-bairros-de-ribeirao-que-podem-ficar-sem-agua-na-quarta/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/regador-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Guilherme Xac/Pexels)"
+    },
+    {
+      "id": "2026-12-30-ribeirao-tem-maxima-de-37c-nesta-quarta-sem-chuva-e-com-aler",
+      "data": "2026-12-30",
+      "editoria": "CIDADE",
+      "titulo": "Ribeirão tem máxima de 37°C nesta quarta, sem chuva e com alerta de ar seco",
+      "resumo": "Inmet mantém aviso de onda de calor (grande perigo) até as 23h59 e emite alerta de baixa umidade",
+      "texto": [
+        "Inmet mantém aviso de onda de calor (grande perigo) até as 23h59 e emite alerta de baixa umidade",
+        "Ribeirão Preto deve chegar a 37°C nesta quarta-feira (30), com sensação térmica de até 38°C, segundo a Climatempo. A mínima prevista é de 23°C, e não há previsão de chuva. O dia tem sol de manhã e algumas nuvens à tarde e à noite.",
+        "A cidade segue sob dois alertas do Inmet: o de onda de calor, de grande perigo, válido até as 23h59 desta quarta, e o de baixa umidade do ar, de perigo potencial, a partir das 10h. Beba bastante água, evite exercícios e sol forte entre 10h e 16h e redobre o cuidado com idosos, crianças e animais."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/sob-alerta-de-onda-de-calor-ribeirao-pode-ter-sensacao-de-38c-nesta-quarta/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/copo-agua-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Volker Thimm/Pexels)"
+    },
+    {
       "id": "2026-12-29-fogos-com-estampido-rendem-r-40-mil-em-multas-a-cinco-lojas",
       "data": "2026-12-29",
       "editoria": "CIDADE",
