@@ -1,6 +1,40 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-hc-de-ribeirao-preto-faz-nova-cirurgia-de-separacao-de-gemea",
+      "data": "2026-12-30",
+      "editoria": "CIDADE",
+      "titulo": "HC de Ribeirão Preto faz nova cirurgia de separação de gêmeas",
+      "resumo": "Irmãs de três meses, do Maranhão, nasceram unidas pelo abdômen e já estão aptas a voltar para casa",
+      "texto": [
+        "Irmãs de três meses, do Maranhão, nasceram unidas pelo abdômen e já estão aptas a voltar para casa",
+        "O Hospital das Clínicas (HC) de Ribeirão Preto fez mais uma cirurgia de separação de gêmeas. As irmãs, de três meses, nasceram prematuras em 25 de setembro, no Maranhão, unidas pelo abdômen e com o fígado compartilhado. A equipe decidiu dividir o órgão entre as duas, em vez de um transplante, e ainda contornou uma perfuração intestinal em uma delas, ligada à prematuridade.",
+        "Segundo o chefe da equipe médica, Fábio Volpe, as gêmeas estão bem e têm a volta para casa, no interior do Maranhão, marcada para o sábado (2). A união pegava parte do abdômen e o fim do tórax, o que exigiu atenção a estruturas como fígado, coração e diafragma."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/hc-de-ribeirao-preto-realiza-nova-separacao-de-gemeas/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/hc-campus-commons.jpg",
+      "credito_foto": "Foto: Anderson Bueno Pereira/Wikimedia Commons (domínio público)"
+    },
+    {
+      "id": "2026-12-30-rede-rompida-pode-deixar-sete-bairros-da-zona-oeste-sem-agua",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Rede rompida pode deixar sete bairros da zona Oeste sem água até as 15h",
+      "resumo": "Saerp faz reparo emergencial na avenida Rene Oliva Strang; caminhão-pipa pelo 0800 115 0 115",
+      "texto": [
+        "Saerp faz reparo emergencial na avenida Rene Oliva Strang; caminhão-pipa pelo 0800 115 0 115",
+        "A Saerp (Secretaria de Água e Esgoto de Ribeirão Preto) faz nesta quarta-feira (30) um reparo emergencial em uma rede rompida na avenida Rene Oliva Strang, na zona Oeste. O sistema está parado e a previsão é terminar às 15h. Podem ficar sem água o Jardim Seme Cury, Jardim Arlindo Laguna, Jardim Paiva, Jardim Paulo Gomes Romeo, Residencial Liliane Tenuto Rossi, Portal do Alto e Engenheiro Lacerda Chaves.",
+        "Depois do conserto, a água volta aos poucos. Quem precisar pode pedir caminhão-pipa à Saerp pelo telefone 0800 115 0 115."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-os-bairros-de-ribeirao-preto-que-podem-ficar-sem-agua/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/torneira-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Sanket Photography/Pexels)"
+    },
+    {
       "id": "2026-12-30-vaga-na-rede-publica-em-2027-pedidos-para-o-ensino-fundament",
       "data": "2026-12-30",
       "editoria": "SERVIÇO",
