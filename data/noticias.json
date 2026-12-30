@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-virada-de-2026-para-2027-em-ribeirao-deve-ser-quente-e-sem-c",
+      "data": "2026-12-30",
+      "editoria": "CIDADE",
+      "titulo": "Virada de 2026 para 2027 em Ribeirão deve ser quente e sem chuva",
+      "resumo": "Quinta-feira (31) tem previsão de 23°C a 37°C, com sensação de até 38°C e céu com muitas nuvens à noite",
+      "texto": [
+        "Quinta-feira (31) tem previsão de 23°C a 37°C, com sensação de até 38°C e céu com muitas nuvens à noite",
+        "A passagem de ano em Ribeirão Preto deve ser sem chuva e ainda sob a onda de calor que atinge o Sudeste. Segundo a Climatempo, a quinta-feira (31) terá mínima de 23°C e máxima de 37°C, com sensação térmica que pode chegar a 38°C e umidade do ar entre 32% e 71%.",
+        "O dia deve ter sol com muitas nuvens, e a noite da virada segue com céu carregado, mas sem previsão de chuva na cidade. Uma frente fria avança pelo Sul do país e deve chegar ao litoral paulista no dia 31, onde pode trazer chuva fraca."
+      ],
+      "fonte": "ACidade ON (Climatempo)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/calor-ou-chuva-na-hora-da-virada-veja-a-previsao-para-a-chegada-de-2027/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/ceu-pexels-4847959.jpg",
+      "credito_foto": "Imagem ilustrativa (Stanislav Kondratiev/Pexels)"
+    },
+    {
       "id": "2026-12-30-setor-de-fogos-critica-fiscalizacao-em-ribeirao-apos-r-40-mi",
       "data": "2026-12-30",
       "editoria": "CIDADE",
