@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-setor-de-fogos-critica-fiscalizacao-em-ribeirao-apos-r-40-mi",
+      "data": "2026-12-30",
+      "editoria": "CIDADE",
+      "titulo": "Setor de fogos critica fiscalização em Ribeirão após R$ 40 mil em multas",
+      "resumo": "Entidades pedem regras claras para a lei municipal de fogos com estampido, que ainda não foi regulamentada",
+      "texto": [
+        "Entidades pedem regras claras para a lei municipal de fogos com estampido, que ainda não foi regulamentada",
+        "Entidades do setor de pirotecnia divulgaram nesta quarta-feira (30) uma nota com críticas à operação da Prefeitura de Ribeirão Preto contra fogos de artifício. A nota saiu um dia depois de a Prefeitura informar R$ 40 mil em multas a cinco lojas e a apreensão de mais de 16 caixas de produtos.",
+        "O grupo, que reúne a Aliança Brasileira da Pirotecnia, a Assobrapi e o Sindiemg, pede regras mais claras para a Lei Municipal nº 15.199/2026, sancionada em março, e diz que o texto ainda não foi regulamentado. Segundo as entidades, sem regra local os lojistas seguem o decreto estadual que permite fogos de efeito visual com até 120 decibéis, e a fiscalização tem apreendido também esse tipo de produto. Elas alertam que as apreensões perto do Réveillon podem empurrar compradores para o mercado ilegal."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/apos-40-mil-em-multas-setor-de-fogos-critica-operacao-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/fogos-pexels-1503520.jpg",
+      "credito_foto": "Imagem ilustrativa (Craig Adderley/Pexels)"
+    },
+    {
       "id": "2026-12-30-hc-de-ribeirao-preto-faz-nova-cirurgia-de-separacao-de-gemea",
       "data": "2026-12-30",
       "editoria": "CIDADE",
