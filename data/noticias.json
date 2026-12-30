@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-sem-coleta-de-lixo-no-dia-1o-veja-horarios-de-coleta-ecopont",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Sem coleta de lixo no dia 1º: veja horários de coleta, ecopontos e recarga na virada",
+      "resumo": "Na quinta (31), a coleta é das 6h às 14h e das 16h às 22h; ônibus rodam com horário de domingo no feriado",
+      "texto": [
+        "Na quinta (31), a coleta é das 6h às 14h e das 16h às 22h; ônibus rodam com horário de domingo no feriado",
+        "A coleta de lixo em Ribeirão Preto funciona normalmente na quinta-feira (31), em dois períodos: das 6h às 14h e das 16h às 22h. Na sexta (1º de janeiro), o serviço é suspenso. Os ecopontos abrem na quinta das 7h às 13h, ficam fechados no dia 1º, abrem no sábado (2) das 13h às 19h e no domingo (3) das 7h às 19h.",
+        "Na sexta (1º), os ônibus circulam com horário de domingo. Os postos de recarga funcionam na quinta assim: Dra. Evangelina das 6h às 18h, RibeirãoShopping das 6h às 14h e postos dos bairros das 8h às 12h. No dia 1º, só o posto Dra. Evangelina abre, das 6h às 18h. As centrais de benefícios e vendas (Rua Tibiriçá, 600) atendem na quinta das 7h às 13h."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/lixo-pexels.jpg",
+      "credito_foto": "Imagem ilustrativa (Ghasiq Anjum/Pexels)"
+    },
+    {
       "id": "2026-12-30-bom-prato-serve-almoco-de-ano-novo-por-r-1-nesta-quinta-em-r",
       "data": "2026-12-30",
       "editoria": "SERVIÇO",
