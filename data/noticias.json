@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-bosque-fecha-no-ano-novo-veja-o-que-muda-nos-servicos-de-rib",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Bosque fecha no Ano-Novo; veja o que muda nos serviços de Ribeirão",
+      "resumo": "Quarta (30) é o último dia de visitas antes do feriado; Cava do Bosque e Poupatempo também param",
+      "texto": [
+        "Quarta (30) é o último dia de visitas antes do feriado; Cava do Bosque e Poupatempo também param",
+        "O Bosque e Zoológico Dr. Fábio Barreto fecha na quinta-feira (31) e na sexta (1º de janeiro). A visitação volta no sábado (2), das 9h às 16h30. A Cava do Bosque fica totalmente fechada de 1º a 3 de janeiro. Os parques municipais abrem todo o feriado, das 6h às 21h; o Parque Luiz Roberto Jábali fecha às 20h.",
+        "O Poupatempo fecha em 31/12, 1º e 2/1 e volta na segunda (4). A clínica veterinária Meu Pet fecha nos dias 31 e 1º. Repartições, UBSs e USFs atendem só até as 12h de quinta, e as UPAs funcionam 24 horas. Na sexta (1º), os ônibus rodam com horário de domingo."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-30/fotos/fonte-bosque-commons.jpg",
+      "credito_foto": "Foto: Rogerio Cetrulo/Wikimedia Commons (CC BY 3.0)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-30-troca-de-bomba-no-poco-cdhu-pode-deixar-bairros-da-zona-sul",
       "data": "2026-12-30",
       "editoria": "SERVIÇO",
