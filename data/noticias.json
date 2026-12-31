@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-dia-31-reparticoes-ubss-e-escolas-de-ribeirao-so-funcionam-a",
+      "data": "2026-12-31",
+      "editoria": "SERVIÇO",
+      "titulo": "Dia 31: repartições, UBSs e escolas de Ribeirão só funcionam até o meio-dia",
+      "resumo": "Bosque, Meu Pet e Poupatempo estão fechados; UPAs seguem 24 horas e parques abrem das 6h às 21h",
+      "texto": [
+        "Bosque, Meu Pet e Poupatempo estão fechados; UPAs seguem 24 horas e parques abrem das 6h às 21h",
+        "Nesta quinta-feira (31), as repartições administrativas da Prefeitura de Ribeirão Preto atendem só até as 12h. O mesmo horário vale para as UBSs, USFs e CAPS e para as escolas municipais e a Secretaria da Educação. Os postos de recarga dos bairros abrem das 8h às 12h, e os ecopontos e as Centrais de Benefícios e de Vendas (Rua Tibiriçá, 600), das 7h às 13h. Na sexta-feira (1º) não há expediente, e o atendimento volta na segunda-feira (4).",
+        "Ficam fechados no dia 31 o Bosque e Zoológico Fábio Barreto (volta no sábado, das 9h às 16h30), a Clínica Veterinária Meu Pet (urgências no sábado), o Poupatempo (até o dia 2) e o atendimento presencial da RP Mobi. As UPAs Leste, Norte, Oeste e Sul funcionam 24 horas, e os parques municipais abrem das 6h às 21h (o Parque Luiz Roberto Jábali fecha às 20h)."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-31/fotos/relogio-pexels-15407301.jpg",
+      "credito_foto": "Imagem ilustrativa (Aysenaz Bilgin/Pexels)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-30-virada-de-2026-para-2027-em-ribeirao-deve-ser-quente-e-sem-c",
       "data": "2026-12-30",
       "editoria": "CIDADE",
