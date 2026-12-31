@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-onda-de-calor-em-ribeirao-deve-durar-ate-pelo-menos-7-de-jan",
+      "data": "2026-12-31",
+      "editoria": "CIDADE",
+      "titulo": "Onda de calor em Ribeirão deve durar até pelo menos 7 de janeiro",
+      "resumo": "Climatempo diz que o episódio, iniciado em 23 de dezembro, foi prolongado no norte do estado",
+      "texto": [
+        "Climatempo diz que o episódio, iniciado em 23 de dezembro, foi prolongado no norte do estado",
+        "A onda de calor que começou em 23 de dezembro foi prolongada e segue atingindo o norte do estado de São Paulo, incluindo a região de Ribeirão Preto. Segundo a Climatempo, as temperaturas extremas devem continuar pelo menos até 7 de janeiro de 2027.",
+        "O calor é causado por um sistema de alta pressão que reduz a umidade do ar e dificulta a chuva. Mesmo assim, pancadas típicas de verão não estão descartadas, principalmente no fim da tarde. A orientação é beber bastante água e evitar o sol nas horas mais quentes."
+      ],
+      "fonte": "ACidade ON (Climatempo)",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/onda-de-calor-tem-data-para-ir-embora-veja-previsao/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-31/fotos/sol-pexels-31054632.jpg",
+      "credito_foto": "Imagem ilustrativa (Tugba/Pexels)"
+    },
+    {
       "id": "2026-12-31-recarga-do-cartao-de-onibus-em-ribeirao-veja-onde-abre-na-vi",
       "data": "2026-12-31",
       "editoria": "SERVIÇO",
