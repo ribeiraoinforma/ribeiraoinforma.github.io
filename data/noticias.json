@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-parques-de-ribeirao-ficam-abertos-no-feriado-de-ano-novo-bos",
+      "data": "2026-12-31",
+      "editoria": "LAZER",
+      "titulo": "Parques de Ribeirão ficam abertos no feriado de Ano-Novo; Bosque reabre só no sábado",
+      "resumo": "Os parques municipais de Ribeirão Preto funcionam durante todo o feriado de Ano-Novo, das 6h às 21h, inclusive nesta sexta-feira (1º). A exceção é o Parque Prefeito Luiz Roberto Jábali, que fecha às 20h.",
+      "texto": [
+        "Os parques municipais de Ribeirão Preto funcionam durante todo o feriado de Ano-Novo, das 6h às 21h, inclusive nesta sexta-feira (1º). A exceção é o Parque Prefeito Luiz Roberto Jábali, que fecha às 20h.",
+        "O Bosque Municipal Fábio Barreto fica fechado nesta quinta (31) e na sexta (1º) e reabre no sábado (2), das 9h às 16h30. A Cava do Bosque não abre de sexta a domingo (1º a 3 de janeiro).",
+        "Em caso de emergência, a Guarda Civil Municipal atende pelo 153 e a Defesa Civil, pelo 199. As informações são da Prefeitura de Ribeirão Preto."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-31/fotos/parques-feriado.jpg",
+      "credito_foto": "Imagem ilustrativa (Jakeline Guimarães de Lucena/Pexels)"
+    },
+    {
       "id": "2026-12-31-onda-de-calor-em-ribeirao-deve-durar-ate-pelo-menos-7-de-jan",
       "data": "2026-12-31",
       "editoria": "CIDADE",
