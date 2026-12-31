@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-recarga-do-cartao-de-onibus-em-ribeirao-veja-onde-abre-na-vi",
+      "data": "2026-12-31",
+      "editoria": "SERVIÇO",
+      "titulo": "Recarga do cartão de ônibus em Ribeirão: veja onde abre na virada",
+      "resumo": "No dia 1º, só o posto Dra. Evangelina funciona, das 6h às 18h, e os ônibus circulam com horário de domingo",
+      "texto": [
+        "No dia 1º, só o posto Dra. Evangelina funciona, das 6h às 18h, e os ônibus circulam com horário de domingo",
+        "Nesta quinta-feira (31), o posto de recarga Dra. Evangelina abre das 6h às 18h, o do RibeirãoShopping das 6h às 14h e os postos dos bairros das 8h às 12h. Na sexta-feira (1º), só a Dra. Evangelina funciona, das 6h às 18h, e os ônibus rodam com horário de domingo.",
+        "No sábado (2), Dra. Evangelina e RibeirãoShopping abrem das 6h às 20h. No domingo (3), a Dra. Evangelina vai das 6h às 20h e o RibeirãoShopping das 6h às 14h. Os postos dos bairros ficam fechados no fim de semana. A Central de Atendimento (0800 16 16 001) atende das 6h às 19h no dia 31 e das 6h às 12h no dia 1º. Emergências de trânsito: 118 ou (16) 3934-9500."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-31/fotos/onibus-pexels-15595485.jpg",
+      "credito_foto": "Imagem ilustrativa (Pramod Tiwari/Pexels)"
+    },
+    {
       "id": "2026-12-31-supermercados-de-ribeirao-fecham-entre-17h-e-20h-na-vespera",
       "data": "2026-12-31",
       "editoria": "ECONOMIA",
