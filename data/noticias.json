@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-supermercados-de-ribeirao-fecham-entre-17h-e-20h-na-vespera",
+      "data": "2026-12-31",
+      "editoria": "ECONOMIA",
+      "titulo": "Supermercados de Ribeirão fecham entre 17h e 20h na véspera de Ano-Novo",
+      "resumo": "Na sexta-feira (1º), todas as redes ficam fechadas; veja o horário de cada uma nesta quinta (31)",
+      "texto": [
+        "Na sexta-feira (1º), todas as redes ficam fechadas; veja o horário de cada uma nesta quinta (31)",
+        "As principais redes de supermercados e atacados de Ribeirão Preto têm horário especial nesta quinta-feira (31). Savegnago, Pague Menos, Gricki, Pão de Açúcar, Aloé, Atacadão e Tenda abrem das 7h às 18h (a loja 47 do Savegnago fecha às 17h). Jaú Serve e Amarelinha vão das 7h às 19h, o Mialich das 7h30 às 20h e o Big Compra até as 20h. O Paulistão abre das 8h às 18h, Carrefour e Tonin funcionam até as 18h e o Assaí, das 7h às 17h.",
+        "Na sexta-feira (1º de janeiro), todas essas unidades ficam fechadas."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/veja-horarios-de-supermercados-e-atacados-no-ano-novo-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2026-12-31/fotos/carrinhos-pexels-31266794.jpg",
+      "credito_foto": "Imagem ilustrativa (Ramon Karolan/Pexels)"
+    },
+    {
       "id": "2026-12-31-dia-31-reparticoes-ubss-e-escolas-de-ribeirao-so-funcionam-a",
       "data": "2026-12-31",
       "editoria": "SERVIÇO",
