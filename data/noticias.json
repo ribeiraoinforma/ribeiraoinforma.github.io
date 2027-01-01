@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-primeiro-dia-de-2027-tem-calor-forte-e-tempo-seco-em-ribeira",
+      "data": "2027-01-01",
+      "editoria": "CIDADE",
+      "titulo": "Primeiro dia de 2027 tem calor forte e tempo seco em Ribeirão Preto",
+      "resumo": "Ribeirão Preto começa 2027 com calor intenso. A previsão da Climatempo para esta sexta-feira (1º) indica temperaturas entre 23°C e 36°C, com sensação térmica de 37°C, sol com poucas nuvens e nenhuma chuva. À noite o céu fica mais nublado, mas sem chuva.",
+      "texto": [
+        "Ribeirão Preto começa 2027 com calor intenso. A previsão da Climatempo para esta sexta-feira (1º) indica temperaturas entre 23°C e 36°C, com sensação térmica de 37°C, sol com poucas nuvens e nenhuma chuva. À noite o céu fica mais nublado, mas sem chuva.",
+        "A umidade do ar pode cair a 31% à tarde. Enquanto uma frente fria traz chuva ao litoral e ao sul do estado, a tendência na região de Ribeirão é de tempo firme. A recomendação é beber bastante água e evitar o sol forte no meio do dia."
+      ],
+      "fonte": "ACidade ON / Climatempo",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-a-previsao-do-tempo-para-o-1o-dia-de-2027-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-01/fotos/calor-1jan.jpg",
+      "credito_foto": "Imagem ilustrativa (Pixabay/Pexels)"
+    },
+    {
       "id": "2027-01-01-feriado-de-ano-novo-veja-o-que-funciona-nesta-sexta-em-ribei",
       "data": "2027-01-01",
       "editoria": "SERVIÇO",
