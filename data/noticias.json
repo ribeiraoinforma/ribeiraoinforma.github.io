@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-bosque-fabio-barreto-reabre-neste-sabado-em-ribeirao-cava-se",
+      "data": "2027-01-01",
+      "editoria": "LAZER",
+      "titulo": "Bosque Fábio Barreto reabre neste sábado em Ribeirão; Cava segue fechada",
+      "resumo": "O Bosque Municipal Fábio Barreto, em Ribeirão Preto, volta a abrir neste sábado (2), das 9h às 16h30, depois de ficar fechado na quinta (31) e na sexta (1º) por causa do feriado de Ano-Novo. A Cava do Bosque continua fechada até domingo (3).",
+      "texto": [
+        "O Bosque Municipal Fábio Barreto, em Ribeirão Preto, volta a abrir neste sábado (2), das 9h às 16h30, depois de ficar fechado na quinta (31) e na sexta (1º) por causa do feriado de Ano-Novo. A Cava do Bosque continua fechada até domingo (3).",
+        "Os parques municipais seguem abertos das 6h às 21h no fim de semana, e o Parque Prefeito Luiz Roberto Jábali fecha às 20h. Com o calor forte previsto para os próximos dias, a dica é levar água e protetor solar."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-01/fotos/bosque-trilha.jpg",
+      "credito_foto": "Foto: Marlinhuuu/Wikimedia Commons (CC0)"
+    },
+    {
       "id": "2027-01-01-primeiro-dia-de-2027-tem-calor-forte-e-tempo-seco-em-ribeira",
       "data": "2027-01-01",
       "editoria": "CIDADE",
