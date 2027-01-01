@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-feriado-de-ano-novo-veja-o-que-funciona-nesta-sexta-em-ribei",
+      "data": "2027-01-01",
+      "editoria": "SERVIÇO",
+      "titulo": "Feriado de Ano-Novo: veja o que funciona nesta sexta em Ribeirão Preto",
+      "resumo": "As quatro UPAs de Ribeirão Preto (Leste, Norte, Oeste e Sul) atendem 24 horas neste feriado de 1º de janeiro. Repartições da Prefeitura, UBSs, USFs e CAPS ficam fechados de sexta a domingo e voltam a funcionar na segunda-feira (4). A coleta de lixo está suspensa nesta sexta, e os ecopontos abrem no sábado (2), das 13h às 19h.",
+      "texto": [
+        "As quatro UPAs de Ribeirão Preto (Leste, Norte, Oeste e Sul) atendem 24 horas neste feriado de 1º de janeiro. Repartições da Prefeitura, UBSs, USFs e CAPS ficam fechados de sexta a domingo e voltam a funcionar na segunda-feira (4). A coleta de lixo está suspensa nesta sexta, e os ecopontos abrem no sábado (2), das 13h às 19h.",
+        "A recarga do cartão do ônibus funciona só no posto Dra. Evangelina, das 6h às 18h, e os ônibus rodam com horário de domingo. Os parques municipais abrem das 6h às 21h. Em emergência, a GCM atende pelo 153 e a Defesa Civil, pelo 199."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-01/fotos/feriado-ano-novo.jpg",
+      "credito_foto": "Imagem ilustrativa (Yvan Janet/Pexels)",
+      "destaque": true
+    },
+    {
       "id": "2026-12-31-parques-de-ribeirao-ficam-abertos-no-feriado-de-ano-novo-bos",
       "data": "2026-12-31",
       "editoria": "LAZER",
