@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-recarga-do-cartao-de-onibus-em-ribeirao-so-dois-postos-abrem",
+      "data": "2027-01-02",
+      "editoria": "SERVIÇO",
+      "titulo": "Recarga do cartão de ônibus em Ribeirão: só dois postos abrem no fim de semana",
+      "resumo": "Neste fim de semana, a recarga do cartão do transporte coletivo de Ribeirão Preto só funciona em dois postos. No sábado (2), o Terminal Dra. Evangelina e o RibeirãoShopping atendem das 6h às 20h. No domingo (3), o Terminal Dra. Evangelina abre das 6h às 20h e o RibeirãoShopping, das 6h às 14h. Os postos dos bairros ficam fechados nos dois dias.",
+      "texto": [
+        "Neste fim de semana, a recarga do cartão do transporte coletivo de Ribeirão Preto só funciona em dois postos. No sábado (2), o Terminal Dra. Evangelina e o RibeirãoShopping atendem das 6h às 20h. No domingo (3), o Terminal Dra. Evangelina abre das 6h às 20h e o RibeirãoShopping, das 6h às 14h. Os postos dos bairros ficam fechados nos dois dias.",
+        "As centrais de benefícios e de vendas da Rua Tibiriçá, 600, também estão fechadas até domingo. A Central de Atendimento (0800 16 16 001) funciona no sábado das 6h às 21h e no domingo das 7h às 19h. Emergências de trânsito podem ser informadas pelo 118 ou pelo (16) 3934-9500."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-02/fotos/terminal-evangelina.jpg",
+      "credito_foto": "Terminal Dra. Evangelina (Anderson Bueno Pereira/Wikimedia Commons, CC BY-SA 4.0)"
+    },
+    {
       "id": "2027-01-02-sabado-tem-calor-de-36c-e-previsao-de-chuva-com-trovoadas-em",
       "data": "2027-01-02",
       "editoria": "CIDADE",
