@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-sabado-tem-calor-de-36c-e-previsao-de-chuva-com-trovoadas-em",
+      "data": "2027-01-02",
+      "editoria": "CIDADE",
+      "titulo": "Sábado tem calor de 36°C e previsão de chuva com trovoadas em Ribeirão Preto",
+      "resumo": "Ribeirão Preto tem mais um dia quente neste sábado (2), com máxima de 36°C e sensação térmica de 37°C, segundo a Climatempo. A mínima prevista é de 23°C. A manhã tem sol entre nuvens, e a partir da tarde a previsão indica pancadas de chuva com trovoadas, que seguem à noite.",
+      "texto": [
+        "Ribeirão Preto tem mais um dia quente neste sábado (2), com máxima de 36°C e sensação térmica de 37°C, segundo a Climatempo. A mínima prevista é de 23°C. A manhã tem sol entre nuvens, e a partir da tarde a previsão indica pancadas de chuva com trovoadas, que seguem à noite.",
+        "A chance de chuva é de 83%, com volume estimado em 6,8 milímetros, e a umidade do ar varia entre 36% e 82%. A mudança vem de uma frente fria que avançou pelo litoral paulista na sexta-feira e trouxe ventos úmidos ao interior."
+      ],
+      "fonte": "ACidade ON / Climatempo",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-chega-a-36c-com-previsao-de-chuva-neste-sabado-2/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-02/fotos/nuvens-chuva.jpg",
+      "credito_foto": "Imagem ilustrativa (Nothing Ahead/Pexels)"
+    },
+    {
+      "id": "2027-01-02-fim-de-semana-em-ribeirao-ecopontos-bosque-e-parques-abertos",
+      "data": "2027-01-02",
+      "editoria": "SERVIÇO",
+      "titulo": "Fim de semana em Ribeirão: ecopontos, Bosque e parques abertos; repartições voltam na segunda",
+      "resumo": "Os ecopontos de Ribeirão Preto funcionam neste sábado (2) das 13h às 19h e, no domingo (3), no horário normal, das 7h às 19h. O Bosque e Zoológico Dr. Fábio Barreto recebe visitantes das 9h às 16h30, e os parques municipais ficam abertos das 6h às 21h (o Parque Luiz Roberto Jábali fecha às 20h). A Cava do Bosque segue totalmente fechada até domingo.",
+      "texto": [
+        "Os ecopontos de Ribeirão Preto funcionam neste sábado (2) das 13h às 19h e, no domingo (3), no horário normal, das 7h às 19h. O Bosque e Zoológico Dr. Fábio Barreto recebe visitantes das 9h às 16h30, e os parques municipais ficam abertos das 6h às 21h (o Parque Luiz Roberto Jábali fecha às 20h). A Cava do Bosque segue totalmente fechada até domingo.",
+        "As UPAs Leste, Norte, Oeste e Sul funcionam 24 horas. A Clínica Veterinária Pública Meu Pet faz só atendimentos de urgência e emergência no sábado. As repartições públicas e os agendamentos do Meu Pet voltam ao normal na segunda-feira (4)."
+      ],
+      "fonte": "Prefeitura de Ribeirão Preto",
+      "link": "https://www.ribeiraopreto.sp.gov.br/portal/noticia/confira-o-que-abre-e-o-que-fecha-em-ribeirao-preto-no-feriado-de-ano-novo",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-02/fotos/latas-reciclagem.jpg",
+      "credito_foto": "Imagem ilustrativa (cottonbro studio/Pexels)",
+      "destaque": true
+    },
+    {
       "id": "2027-01-01-moradores-do-alto-do-ipiranga-relatam-falta-d-agua-ha-dias-e",
       "data": "2027-01-01",
       "editoria": "CIDADE",
