@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-moradores-do-alto-do-ipiranga-relatam-falta-d-agua-ha-dias-e",
+      "data": "2027-01-01",
+      "editoria": "CIDADE",
+      "titulo": "Moradores do Alto do Ipiranga relatam falta d'água há dias em Ribeirão Preto",
+      "resumo": "Moradores do Alto do Ipiranga, na zona Oeste de Ribeirão Preto, reclamam de falta d'água em meio ao calor dos últimos dias. Há relatos de desabastecimento em ruas como Tapajós, Carlos de Campos e Monte Carmelo; em um dos casos, a casa está sem água desde o Natal, e em outros o fornecimento voltou sem pressão para encher a caixa.",
+      "texto": [
+        "Moradores do Alto do Ipiranga, na zona Oeste de Ribeirão Preto, reclamam de falta d'água em meio ao calor dos últimos dias. Há relatos de desabastecimento em ruas como Tapajós, Carlos de Campos e Monte Carmelo; em um dos casos, a casa está sem água desde o Natal, e em outros o fornecimento voltou sem pressão para encher a caixa.",
+        "A Saerp informou que mantém equipes no Ipiranga e no Alto do Ipiranga para achar a causa das oscilações e cita o calor e o consumo maior nas festas. A autarquia diz que tem plantão 24 horas, inclusive no feriado, com atendimento de emergência e caminhões-pipa para quem for afetado, por meio da Central Saerp."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/cotidiano/alto-do-ipiranga-sofre-com-falta-dagua-em-ribeirao-preto/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-02/fotos/torneira.jpg",
+      "credito_foto": "Imagem ilustrativa (Rajesh S Balouria/Pexels)"
+    },
+    {
+      "id": "2027-01-01-ribeirao-preto-tem-duas-apostas-premiadas-na-quina-da-mega-d",
+      "data": "2027-01-01",
+      "editoria": "ECONOMIA",
+      "titulo": "Ribeirão Preto tem duas apostas premiadas na quina da Mega da Virada",
+      "resumo": "Duas apostas feitas em Ribeirão Preto acertaram cinco dos seis números da Mega da Virada 2026, sorteada na manhã desta sexta-feira (1º). Cada bilhete da cidade vai receber R$ 20.358,90 pela quina do concurso 3.100. As dezenas sorteadas foram 05, 15, 35, 49, 54 e 59.",
+      "texto": [
+        "Duas apostas feitas em Ribeirão Preto acertaram cinco dos seis números da Mega da Virada 2026, sorteada na manhã desta sexta-feira (1º). Cada bilhete da cidade vai receber R$ 20.358,90 pela quina do concurso 3.100. As dezenas sorteadas foram 05, 15, 35, 49, 54 e 59.",
+        "As duas foram apostas simples: uma registrada pela internet, no Internet Banking da Caixa, e a outra feita de forma presencial na Lotérica Ipiranga. Além delas, outras 12 apostas de cidades da região também acertaram a quina."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/economia/ribeirao-preto-tem-2-apostas-premiadas-na-quina-da-mega-da-virada/",
+      "imagem": "",
+      "foto": "https://ribeiraoinforma.github.io/midia/2027-01-02/fotos/mega-quina.jpg",
+      "credito_foto": "Imagem ilustrativa (Daniel Dan/Pexels)",
+      "destaque": true
+    },
+    {
       "id": "2027-01-01-bosque-fabio-barreto-reabre-neste-sabado-em-ribeirao-cava-se",
       "data": "2027-01-01",
       "editoria": "LAZER",

@@ -1,65 +1,65 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "signos": [
   {
    "nome": "Áries",
    "emoji": "♈",
-   "texto": "Ano novo, energia nova: escolha uma meta simples e dê o primeiro passo hoje."
+   "texto": "Sábado bom para resolver pendências pequenas da casa. Comece pelo que está mais à vista."
   },
   {
    "nome": "Touro",
    "emoji": "♉",
-   "texto": "Dia de descanso merecido. Curta a casa e as pessoas de perto."
+   "texto": "Dia de ritmo calmo. Uma conversa tranquila com alguém próximo rende mais do que parece."
   },
   {
    "nome": "Gêmeos",
    "emoji": "♊",
-   "texto": "Boas conversas marcam o primeiro dia do ano. Responda aquela mensagem."
+   "texto": "Curiosidade em alta: um passeio ou uma leitura nova pode trazer boas ideias para o ano."
   },
   {
    "nome": "Câncer",
    "emoji": "♋",
-   "texto": "O clima é de acolhimento. Um almoço em família rende boas lembranças."
+   "texto": "Bom momento para organizar planos de janeiro com carinho e sem pressa."
   },
   {
    "nome": "Leão",
    "emoji": "♌",
-   "texto": "Seu brilho aparece nos planos para 2027. Anote as ideias que surgirem."
+   "texto": "Sua energia contagia quem está por perto. Aproveite para reunir a turma."
   },
   {
    "nome": "Virgem",
    "emoji": "♍",
-   "texto": "Comece o ano sem pressa: organize a semana com calma e leveza."
+   "texto": "Arrumar um canto da casa traz sensação de começo novo. Vá aos poucos."
   },
   {
    "nome": "Libra",
    "emoji": "♎",
-   "texto": "Harmonia em alta. Um passeio ao ar livre ajuda a renovar o ânimo."
+   "texto": "Equilíbrio é a palavra do dia: reserve um tempo só para você."
   },
   {
    "nome": "Escorpião",
    "emoji": "♏",
-   "texto": "Bom dia para deixar para trás o que pesou em 2026 e seguir em frente."
+   "texto": "Intuição afiada. Confie no que sente ao escolher o programa do fim de semana."
   },
   {
    "nome": "Sagitário",
    "emoji": "♐",
-   "texto": "O desejo de novidade cresce. Que tal planejar uma viagem para o ano?"
+   "texto": "Vontade de sair e conhecer lugares. Um passeio ao ar livre cai bem."
   },
   {
    "nome": "Capricórnio",
    "emoji": "♑",
-   "texto": "Seus objetivos ficam mais claros. Um pequeno plano hoje vale muito."
+   "texto": "Seu mês começa com foco. Anote três metas simples e comemore cada passo."
   },
   {
    "nome": "Aquário",
    "emoji": "♒",
-   "texto": "Amizades ganham destaque. Mande um abraço a quem fez falta no ano."
+   "texto": "Ideias criativas aparecem em conversas informais. Fique de ouvidos abertos."
   },
   {
    "nome": "Peixes",
    "emoji": "♓",
-   "texto": "Sensibilidade e inspiração no primeiro dia. Um bom filme ou música cai bem."
+   "texto": "Dia sensível e inspirado. Música e boas companhias deixam tudo mais leve."
   }
  ]
 }
